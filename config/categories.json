@@ -1,0 +1,101 @@
+{
+  "emulator": {
+    "name": "Emulators",
+    "allowedTagGroups": [
+      "multi",
+      "console",
+      "arcade",
+      "computer",
+      "features"
+    ],
+    "requireAnyTagGroup": [
+      "multi",
+      "console",
+      "arcade",
+      "computer"
+    ],
+    "groupBy": {
+      "groups": {
+        "multi": "Multi-system",
+        "console": "Consoles",
+        "arcade": "Arcade",
+        "computer": "Computers"
+      }
+    }
+  },
+  "recomps": {
+    "name": "Recomps & Ports",
+    "allowedTagGroups": [
+      "multi",
+      "console",
+      "arcade",
+      "computer",
+      "features"
+    ],
+    "requireAnyTagGroup": [
+      "multi",
+      "console",
+      "arcade",
+      "computer"
+    ]
+  },
+  "frontend": {
+    "name": "Frontends",
+    "allowedTagGroups": [
+      "features"
+    ]
+  },
+  "pc-gaming": {
+    "name": "PC Gaming",
+    "allowedTagGroups": [
+      "os",
+      "features"
+    ],
+    "requireAnyTagGroup": [
+      "os"
+    ]
+  },
+  "streaming": {
+    "name": "Streaming",
+    "allowedTagGroups": [
+      "features"
+    ]
+  },
+  "tools": {
+    "name": "Tools",
+    "allowedTagGroups": [
+      "devices",
+      "features"
+    ],
+    "groupBy": {
+      "tags": "devices",
+      "ungrouped": "General",
+      "sortByName": true
+    }
+  },
+  "drivers": {
+    "name": "Drivers",
+    "allowedTagGroups": [
+      "drivers",
+      "features"
+    ],
+    "requireAnyTagGroup": [
+      "drivers"
+    ],
+    "groupBy": {
+      "tags": "drivers"
+    }
+  },
+  "addons": {
+    "name": "Add-ons",
+    "allowedTagGroups": [
+      "features"
+    ]
+  },
+  "resources": {
+    "name": "Resources",
+    "allowedTagGroups": [
+      "features"
+    ]
+  }
+}

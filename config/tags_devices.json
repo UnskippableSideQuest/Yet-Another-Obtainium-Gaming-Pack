@@ -1,0 +1,12 @@
+{
+  "devices": {
+    "ayaneo": "AYANEO",
+    "ayn": "AYN",
+    "ayn-odin": "AYN Odin",
+    "ayn-thor": "AYN Thor",
+    "retroid": "Retroid",
+    "retroid-pocket": "Retroid Pocket",
+    "retroid-pocket-duo": "Retroid Pocket Duo",
+    "retroid-pocket-nova": "Retroid Pocket Nova"
+  }
+}
