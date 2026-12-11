@@ -1,0 +1,94 @@
+{# SPDX-FileCopyrightText: UnskippableSideQuest -#}
+{# SPDX-License-Identifier: GPL-3.0-or-later -#}
+
+{% macro title(row) -%}
+{{ row.name|project_link(row.homepage) }}
+{%- if row.alternative %} <span title="Cannot be installed alongside the preferred version">🔄</span>{% endif %}
+{%- if row.track_only %} <span title="Release notifications only. No installation.">🔔</span>{% endif %}
+{%- if row.archived %} <span title="Discontinued. Downloads are still available.">🗄️</span>{% endif %}
+{%- endmacro -%}
+
+{% macro report(row) -%}
+{% if row.vt -%}
+{{ row.vt|badge(row.sha256, row.filename, 'brightgreen' if row.alerts == 0 else 'orange' if row.alerts <= 10 else 'red', 6) }}
+{%- else %}-{% endif %}
+{%- endmacro -%}
+
+{% macro mark(enabled) -%}
+{% if enabled %}✓{% else %}-{% endif %}
+{%- endmacro -%}
+
+# {{ project.name|heading }}
+
+## 📖 About
+
+{{ project.description|markdown }}
+
+<a name="import-the-pack"></a>
+
+## 📥 Import the pack
+
+1. Install [Obtainium](https://github.com/ImranR98/Obtainium/releases/latest).
+2. On your device download the **{{ packs.standard.name|download(packs.standard.url) }}** pack.
+3. In Obtainium open **Import/Export**, choose **Obtainium Import** and select the file.
+
+## 🎮 Catalog
+
+Use **Add to Obtainium** for individual apps or download the **{{ packs.full.name|download(packs.full.url) }}** pack for extra versions like nightly builds.
+
+- **In pack** - Included in the Standard pack.
+- **Dual Screen** - Supports dual-screen devices.
+- **🔄 Alternative version** - Install this version instead of the regular one. You can't have both installed at the same time.
+- **🔔 Track only** - Not installable through Obtainium. Update notifications only.
+- **🗄️ Archived** - No longer maintained but still available for download.
+
+<details>
+<summary>About the packs</summary>
+
+- A fresh install of Obtainium is recommended.
+- Obtainium will notify you when a new pack version is available.
+- Obtainium updates apps independently of pack releases.
+- Hover over shortened versions to see their full names. All dates are in UTC.
+
+</details>
+
+### VirusTotal
+
+Click any badge to view the full report.
+
+> [!IMPORTANT]
+> Zero detections do not guarantee that an app is safe. Always verify the source before installing.
+
+<details>
+<summary>How VirusTotal reports work</summary>
+
+- **Detections** - We count vendors that flag the file as malicious or suspicious. Counts can change or differ from VirusTotal. Outages can delay updates.
+- **File** - We check the first file that meets the configured filters. We select APKs before filtering by architecture, so your device may use a different APK.
+- **SHA-256** - A published hash lets us reuse a report without downloading the file. Badges show the first six characters. Compare the full hash in the report with the SHA-256 of your download.
+
+VirusTotal data is subject to its own terms of service.
+
+</details>
+{% for category in categories %}
+{% if category.name %}### {{ category.name|heading }}
+
+{% endif %}{% for group in category.groups %}{% if group.name %}#### {{ group.name|heading }}
+
+{% endif %}| Project | In pack | Dual Screen | Import | Version | VirusTotal |
+|---|:---:|:---:|:---:|:---:|:---:|{% for row in group.rows %}
+| {{ title(row) }} | {{ mark('standard' in row.packs) }} | {{ mark('dual-screen' in row.tags) }} | {{ 'Add to Obtainium'|import_link(row.import_url) }} | {% if row.version %}{{ row.version|version(12, 4) }}{% else %}-{% endif %} | {{ report(row) }} |{% endfor %}
+{% if not loop.last %}
+{% endif %}{% endfor %}{% endfor %}
+## 💡 Acknowledgment
+
+Inspired by [Obtainium Emulation Pack](https://github.com/RJNY/Obtainium-Emulation-Pack) by RJNY.
+
+## 🤖 Use of AI
+
+AI helps us write code, tests and CI workflows, research APK sources and review security issues. A person reviews every change before it is merged.
+
+## 📄 License
+
+The project's source code, catalog, JSON schema, documentation and generated packs are licensed under [GPL-3.0-or-later](LICENSE).
+
+Third-party applications and resources remain subject to their respective licenses.
