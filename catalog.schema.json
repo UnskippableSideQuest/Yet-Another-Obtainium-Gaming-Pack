@@ -1,0 +1,1745 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "Channel": {
+      "additionalProperties": false,
+      "properties": {
+        "resolver": {
+          "const": "obtainium",
+          "description": "Release resolver for this channel.",
+          "title": "resolver",
+          "type": "string"
+        },
+        "artifact": {
+          "description": "Expected file format, such as apk or img.gz.",
+          "pattern": "^[a-z0-9]+([.-][a-z0-9]+)*$",
+          "title": "artifact",
+          "type": "string",
+          "not": {
+            "pattern": "\\s"
+          }
+        },
+        "mode": {
+          "default": "analyze",
+          "description": "Version only, report lookup, or analysis with eligible submission.",
+          "enum": [
+            "track",
+            "lookup",
+            "analyze"
+          ],
+          "title": "mode",
+          "type": "string"
+        },
+        "packageId": {
+          "description": "Actual Android application ID. Required for APKs.",
+          "pattern": "^[A-Za-z][A-Za-z0-9_]*(\\.[A-Za-z][A-Za-z0-9_]*)+$",
+          "title": "packageId",
+          "type": "string",
+          "not": {
+            "pattern": "\\s"
+          }
+        },
+        "url": {
+          "description": "HTTP(S) source URL without user information.",
+          "format": "iri",
+          "not": {
+            "pattern": "[\\x00-\\x20\\x7f-\\x9f\\ufdd0-\\ufdef\\ufffe\\uffff]|%(?![0-9A-Fa-f]{2})|#[^#]*#|^[^:]+://[^/?#]*%(?:[01][0-9a-fA-F]|2[035fF]|3[aAcCeEfF]|40|5[b-eB-E]|7[cCfF])"
+          },
+          "pattern": "^[Hh][Tt][Tt][Pp][Ss]?://(?:[^:/?#@\\[\\]\\s\\\\<>^|]+|\\[(?:(?:[0-9A-Fa-f]{1,4}:){6}(?:[0-9A-Fa-f]{1,4}:[0-9A-Fa-f]{1,4}|(?:[0-9]{1,3}\\.){3}[0-9]{1,3})|(?:[0-9A-Fa-f]{1,4}(?::[0-9A-Fa-f]{1,4}){0,6})?::(?:(?:[0-9A-Fa-f]{1,4}:){0,6}(?:[0-9A-Fa-f]{1,4}|(?:[0-9]{1,3}\\.){3}[0-9]{1,3}))?)\\])(?::0*(?:[0-9]{1,4}|[1-5][0-9]{4}|6[0-4][0-9]{3}|65[0-4][0-9]{2}|655[0-2][0-9]|6553[0-5])?)?(?:[/?#][^\\\\\\[\\]\"<>^\\x60{|}]*)?$",
+          "title": "url",
+          "type": "string"
+        },
+        "packs": {
+          "description": "Selected distribution packs. An empty list selects individual import only.",
+          "items": {
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+            "type": "string",
+            "enum": [
+              "standard",
+              "full"
+            ]
+          },
+          "title": "packs",
+          "type": "array",
+          "uniqueItems": true
+        },
+        "preferred": {
+          "const": true,
+          "description": "Select exactly one channel for each shared Android package.",
+          "title": "preferred",
+          "type": "boolean"
+        },
+        "notes": {
+          "$ref": "#/$defs/Notes",
+          "description": "Internal notes for this channel.",
+          "title": "notes"
+        },
+        "obtainium": {
+          "$ref": "#/$defs/Obtainium",
+          "description": "Native settings for this channel only.",
+          "title": "obtainium"
+        }
+      },
+      "required": [
+        "resolver",
+        "artifact",
+        "url",
+        "packs"
+      ],
+      "title": "Channel",
+      "type": "object",
+      "dependentRequired": {
+        "preferred": [
+          "packageId"
+        ]
+      },
+      "if": {
+        "properties": {
+          "artifact": {
+            "const": "apk"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "packageId"
+        ]
+      }
+    },
+    "IntermediateLink": {
+      "additionalProperties": false,
+      "properties": {
+        "customLinkFilterRegex": {
+          "description": "Pattern selecting the next page to visit.",
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "customLinkFilterRegex",
+          "type": "string"
+        },
+        "filterByLinkText": {
+          "description": "Match the visible link text instead of the URL.",
+          "title": "filterByLinkText",
+          "type": "boolean"
+        },
+        "matchLinksOutsideATags": {
+          "description": "Include URLs found outside HTML anchor tags.",
+          "title": "matchLinksOutsideATags",
+          "type": "boolean"
+        },
+        "skipSort": {
+          "description": "Keep links in document order.",
+          "title": "skipSort",
+          "type": "boolean"
+        },
+        "reverseSort": {
+          "description": "Reverse the link order.",
+          "title": "reverseSort",
+          "type": "boolean"
+        },
+        "sortByLastLinkSegment": {
+          "description": "Sort by the text after the last slash, including the query string. Ignore trailing slashes.",
+          "title": "sortByLastLinkSegment",
+          "type": "boolean"
+        },
+        "autoLinkFilterByArch": {
+          "description": "Let Obtainium select links for the device architecture.",
+          "title": "autoLinkFilterByArch",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "customLinkFilterRegex"
+      ],
+      "title": "IntermediateLink",
+      "type": "object"
+    },
+    "Notes": {
+      "additionalProperties": false,
+      "minProperties": 1,
+      "properties": {
+        "general": {
+          "description": "Rationale for non-obvious decisions about this entry.",
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "general",
+          "type": "string"
+        },
+        "resolution": {
+          "description": "How to locate the intended release or file.",
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "resolution",
+          "type": "string"
+        }
+      },
+      "title": "Notes",
+      "type": "object"
+    },
+    "Obtainium": {
+      "additionalProperties": false,
+      "properties": {
+        "overrideSource": {
+          "description": "Obtainium source identifier. Omit to infer the source from the URL.",
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "overrideSource",
+          "type": "string"
+        },
+        "includePrereleases": {
+          "description": "Include prereleases when looking for updates.",
+          "title": "includePrereleases",
+          "type": "boolean"
+        },
+        "fallbackToOlderReleases": {
+          "description": "Check earlier releases if the latest has no matching assets.",
+          "title": "fallbackToOlderReleases",
+          "type": "boolean"
+        },
+        "filterReleaseTitlesByRegEx": {
+          "description": "Regular expression selecting release titles.",
+          "title": "filterReleaseTitlesByRegEx",
+          "type": "string"
+        },
+        "verifyLatestTag": {
+          "description": "Check the latest tag against the release list.",
+          "title": "verifyLatestTag",
+          "type": "boolean"
+        },
+        "intermediateLink": {
+          "description": "Ordered steps to reach the final page.",
+          "items": {
+            "$ref": "#/$defs/IntermediateLink"
+          },
+          "title": "intermediateLink",
+          "type": "array"
+        },
+        "customLinkFilterRegex": {
+          "description": "Regular expression selecting links on the final page.",
+          "title": "customLinkFilterRegex",
+          "type": "string"
+        },
+        "filterByLinkText": {
+          "description": "Match the visible link text instead of the URL.",
+          "title": "filterByLinkText",
+          "type": "boolean"
+        },
+        "matchLinksOutsideATags": {
+          "description": "Include URLs found outside HTML anchor tags.",
+          "title": "matchLinksOutsideATags",
+          "type": "boolean"
+        },
+        "skipSort": {
+          "description": "Keep links in document order.",
+          "title": "skipSort",
+          "type": "boolean"
+        },
+        "reverseSort": {
+          "description": "Reverse the link order.",
+          "title": "reverseSort",
+          "type": "boolean"
+        },
+        "sortByLastLinkSegment": {
+          "description": "Sort by the text after the last slash, including the query string. Ignore trailing slashes.",
+          "title": "sortByLastLinkSegment",
+          "type": "boolean"
+        },
+        "apkFilterRegEx": {
+          "description": "Regular expression that filters APK candidates or preselects the first matching file for a tracked resource.",
+          "title": "apkFilterRegEx",
+          "type": "string"
+        },
+        "versionExtractionRegEx": {
+          "description": "Regular expression extracting a version from the source.",
+          "title": "versionExtractionRegEx",
+          "type": "string"
+        },
+        "matchGroupToUse": {
+          "description": "Version template with capture references, such as $1 or $1-vanilla.",
+          "title": "matchGroupToUse",
+          "type": "string"
+        },
+        "versionExtractWholePage": {
+          "description": "Search the entire response for the version.",
+          "title": "versionExtractWholePage",
+          "type": "boolean"
+        },
+        "releaseTitleAsVersion": {
+          "description": "Use the release title as the version.",
+          "title": "releaseTitleAsVersion",
+          "type": "boolean"
+        },
+        "releaseDateAsVersion": {
+          "description": "Use the release date as the version.",
+          "title": "releaseDateAsVersion",
+          "type": "boolean"
+        },
+        "useLatestAssetDateAsReleaseDate": {
+          "description": "Use the newest asset date as the release date.",
+          "title": "useLatestAssetDateAsReleaseDate",
+          "type": "boolean"
+        },
+        "defaultPseudoVersioningMethod": {
+          "description": "Obtainium's versioning method when no version pattern is configured.",
+          "enum": [
+            "partialAPKHash",
+            "APKLinkHash",
+            "ETag"
+          ],
+          "title": "defaultPseudoVersioningMethod",
+          "type": "string"
+        },
+        "preferredApkIndex": {
+          "description": "Zero-based index of the preferred APK after Obtainium filters candidates for the device architecture.",
+          "minimum": 0,
+          "title": "preferredApkIndex",
+          "type": "integer"
+        },
+        "versionDetection": {
+          "description": "Enable Obtainium's installed version detection.",
+          "title": "versionDetection",
+          "type": "boolean"
+        },
+        "useVersionCodeAsOSVersion": {
+          "description": "Use Android's version code for the installed version.",
+          "title": "useVersionCodeAsOSVersion",
+          "type": "boolean"
+        },
+        "autoApkFilterByArch": {
+          "description": "Let Obtainium filter APKs by device architecture.",
+          "title": "autoApkFilterByArch",
+          "type": "boolean"
+        },
+        "exemptFromBackgroundUpdates": {
+          "description": "Skip background update checks for this app.",
+          "title": "exemptFromBackgroundUpdates",
+          "type": "boolean"
+        },
+        "skipUpdateNotifications": {
+          "description": "Suppress update notifications for this app.",
+          "title": "skipUpdateNotifications",
+          "type": "boolean"
+        },
+        "appName": {
+          "description": "Display name override in Obtainium.",
+          "title": "appName",
+          "type": "string"
+        },
+        "appAuthor": {
+          "description": "Author override in Obtainium.",
+          "title": "appAuthor",
+          "type": "string"
+        },
+        "about": {
+          "description": "Description shown in Obtainium.",
+          "title": "about",
+          "type": "string"
+        },
+        "trackOnly": {
+          "description": "Notify without installation in Obtainium, independently of analysis mode.",
+          "title": "trackOnly",
+          "type": "boolean"
+        }
+      },
+      "title": "Obtainium",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "description": "Catalog project file.",
+  "properties": {
+    "$schema": {
+      "description": "Optional JSON Schema reference for editors.",
+      "minLength": 1,
+      "pattern": "\\S",
+      "title": "$schema",
+      "type": "string"
+    },
+    "id": {
+      "description": "Stable project ID matching the file name without .json.",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "title": "id",
+      "type": "string",
+      "not": {
+        "pattern": "\\s"
+      }
+    },
+    "name": {
+      "description": "Public project name.",
+      "minLength": 1,
+      "pattern": "\\S",
+      "title": "name",
+      "type": "string"
+    },
+    "author": {
+      "description": "Project author or organization.",
+      "minLength": 1,
+      "pattern": "\\S",
+      "title": "author",
+      "type": "string"
+    },
+    "description": {
+      "description": "Short description, used when the channel omits about.",
+      "title": "description",
+      "type": "string"
+    },
+    "category": {
+      "description": "Registered category controlling order and the export label.",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "title": "category",
+      "type": "string",
+      "enum": [
+        "emulator",
+        "recomps",
+        "frontend",
+        "pc-gaming",
+        "streaming",
+        "tools",
+        "drivers",
+        "addons",
+        "resources"
+      ]
+    },
+    "tags": {
+      "description": "Registered tags for validation and presentation.",
+      "items": {
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+        "type": "string",
+        "enum": [
+          "multi",
+          "1292-advanced-programmable-video-system",
+          "3do",
+          "3ds",
+          "64dd",
+          "advanced-pico-beena",
+          "amiga-cd32",
+          "apple-pippin",
+          "arcadia-2001",
+          "arduboy",
+          "astrocade",
+          "atari-jaguar-cd",
+          "atari2600",
+          "atari5200",
+          "atari7800",
+          "ay-3-8603",
+          "ay-3-8605",
+          "ay-3-8606",
+          "ay-3-8607",
+          "ay-3-8710",
+          "ay-3-8760",
+          "blu-ray-player",
+          "casio-loopy",
+          "colecovision",
+          "dc",
+          "digiblast",
+          "dvd-player",
+          "epoch-cassette-vision",
+          "epoch-super-cassette-vision",
+          "evercade",
+          "fairchild-channel-f",
+          "famicom",
+          "fds",
+          "g-and-w",
+          "gamate",
+          "game-dot-com",
+          "gamegear",
+          "gb",
+          "gba",
+          "gbc",
+          "gear-vr",
+          "genesis-slash-megadrive",
+          "gizmondo",
+          "gx4000",
+          "hyperscan",
+          "intellivision",
+          "intellivision-amico",
+          "jaguar",
+          "laseractive",
+          "leapster",
+          "leapster-explorer-slash-leadpad-explorer",
+          "leaptv",
+          "lynx",
+          "mega-duck-slash-cougar-boy",
+          "meta-quest-2",
+          "meta-quest-3",
+          "microvision",
+          "n64",
+          "nds",
+          "neo-geo-cd",
+          "neo-geo-pocket",
+          "neo-geo-pocket-color",
+          "neogeo",
+          "neogeoaes",
+          "nes",
+          "new-3ds",
+          "ngage",
+          "ngc",
+          "nintendo-dsi",
+          "nuon",
+          "oculus-go",
+          "oculus-quest",
+          "oculus-rift",
+          "odyssey",
+          "ouya",
+          "panasonic-jungle",
+          "panasonic-m2",
+          "pc-50x-family",
+          "pc-fx",
+          "philips-cdi",
+          "playdate",
+          "playdia",
+          "pokemon-mini",
+          "polymega",
+          "ps",
+          "ps2",
+          "ps3",
+          "ps4",
+          "ps5",
+          "psp",
+          "psvita",
+          "psvr",
+          "psvr2",
+          "r-zone",
+          "satellaview",
+          "saturn",
+          "sega-cd",
+          "sega-cd-32x",
+          "sega-pico",
+          "sega32",
+          "series-x-s",
+          "sfam",
+          "sg1000",
+          "sms",
+          "snes",
+          "super-acan",
+          "super-nes-cd-rom-system",
+          "supergrafx",
+          "swancrystal",
+          "switch",
+          "switch-2",
+          "terebikko-slash-see-n-say-video-phone",
+          "turbografx16",
+          "uzebox",
+          "vc-4000",
+          "vectrex",
+          "virtualboy",
+          "vsmile",
+          "watara-slash-quickshot-supervision",
+          "wii",
+          "wiiu",
+          "wonderswan",
+          "wonderswan-color",
+          "xbox",
+          "xbox360",
+          "xboxone",
+          "zeebo",
+          "zod",
+          "arcade",
+          "atomiswave",
+          "hyper-neo-geo-64",
+          "naomi",
+          "naomi2",
+          "neogeomvs",
+          "stv",
+          "triforce",
+          "acorn-archimedes",
+          "acorn-electron",
+          "acpc",
+          "amiga",
+          "amiga1200",
+          "amiga600",
+          "apcw",
+          "apple-iigs",
+          "appleii",
+          "atari-st",
+          "atari800",
+          "atari8bit",
+          "ay-3-8500",
+          "ay-3-8610",
+          "bbcmicro",
+          "c-plus-4",
+          "c16",
+          "c64",
+          "call-a-computer",
+          "cdccyber70",
+          "commodore-cdtv",
+          "cpet",
+          "donner30",
+          "dragon-32-slash-64",
+          "edsac",
+          "elektor-tv-games-computer",
+          "exidy-sorcerer",
+          "flash",
+          "fm-7",
+          "fm-towns",
+          "hp2100",
+          "hp3000",
+          "legacy-computer",
+          "msx",
+          "msx2",
+          "nec-pc-6000-series",
+          "nimrod",
+          "odyssey-2-slash-videopac-g7000",
+          "pc",
+          "pc-8800-series",
+          "pc-9800-series",
+          "pdp-8",
+          "pdp1",
+          "pdp10",
+          "pdp11",
+          "plato",
+          "sdssigma7",
+          "sharp-mz-2200",
+          "sharp-x68000",
+          "sinclair-ql",
+          "sinclair-zx81",
+          "sol-20",
+          "tatung-einstein",
+          "thomson-mo5",
+          "ti-99",
+          "tomy-tutor-slash-pyuta-slash-grandstand-tutor",
+          "trs-80",
+          "trs-80-color-computer",
+          "turbografx-16-slash-pc-engine-cd",
+          "vic-20",
+          "x1",
+          "zxs",
+          "windows",
+          "linux",
+          "ayaneo",
+          "ayn",
+          "ayn-odin",
+          "ayn-thor",
+          "retroid",
+          "retroid-pocket",
+          "retroid-pocket-duo",
+          "retroid-pocket-nova",
+          "adreno",
+          "mali",
+          "dual-screen"
+        ]
+      },
+      "title": "tags",
+      "type": "array",
+      "uniqueItems": true
+    },
+    "homepage": {
+      "description": "HTTP(S) project website without user information.",
+      "format": "iri",
+      "not": {
+        "pattern": "[\\x00-\\x20\\x7f-\\x9f\\ufdd0-\\ufdef\\ufffe\\uffff]|%(?![0-9A-Fa-f]{2})|#[^#]*#|^[^:]+://[^/?#]*%(?:[01][0-9a-fA-F]|2[035fF]|3[aAcCeEfF]|40|5[b-eB-E]|7[cCfF])"
+      },
+      "pattern": "^[Hh][Tt][Tt][Pp][Ss]?://(?:[^:/?#@\\[\\]\\s\\\\<>^|]+|\\[(?:(?:[0-9A-Fa-f]{1,4}:){6}(?:[0-9A-Fa-f]{1,4}:[0-9A-Fa-f]{1,4}|(?:[0-9]{1,3}\\.){3}[0-9]{1,3})|(?:[0-9A-Fa-f]{1,4}(?::[0-9A-Fa-f]{1,4}){0,6})?::(?:(?:[0-9A-Fa-f]{1,4}:){0,6}(?:[0-9A-Fa-f]{1,4}|(?:[0-9]{1,3}\\.){3}[0-9]{1,3}))?)\\])(?::0*(?:[0-9]{1,4}|[1-5][0-9]{4}|6[0-4][0-9]{3}|65[0-4][0-9]{2}|655[0-2][0-9]|6553[0-5])?)?(?:[/?#][^\\\\\\[\\]\"<>^\\x60{|}]*)?$",
+      "title": "homepage",
+      "type": "string"
+    },
+    "status": {
+      "default": "active",
+      "description": "Maintenance status. Closed and banned projects are hidden.",
+      "enum": [
+        "active",
+        "archived",
+        "closed",
+        "banned"
+      ],
+      "title": "status",
+      "type": "string"
+    },
+    "notes": {
+      "$ref": "#/$defs/Notes",
+      "description": "Internal notes. Banned projects require a general note.",
+      "title": "notes"
+    },
+    "channels": {
+      "description": "Independent distribution channels, including main.",
+      "patternProperties": {
+        "^[a-z0-9]+(-[a-z0-9]+)*$": {
+          "$ref": "#/$defs/Channel"
+        }
+      },
+      "propertyNames": {
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+        "not": {
+          "pattern": "\\s"
+        }
+      },
+      "required": [
+        "main"
+      ],
+      "title": "channels",
+      "type": "object"
+    }
+  },
+  "required": [
+    "id",
+    "name",
+    "author",
+    "channels",
+    "category"
+  ],
+  "title": "Project",
+  "type": "object",
+  "allOf": [
+    {
+      "if": {
+        "required": [
+          "status"
+        ],
+        "properties": {
+          "status": {
+            "const": "banned"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "notes"
+        ],
+        "properties": {
+          "notes": {
+            "required": [
+              "general"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "channels": {
+            "maxProperties": 1
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "channels": {
+            "properties": {
+              "main": {
+                "properties": {
+                  "preferred": false
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "category": {
+            "const": "emulator"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "tags": {
+            "items": {
+              "enum": [
+                "multi",
+                "1292-advanced-programmable-video-system",
+                "3do",
+                "3ds",
+                "64dd",
+                "advanced-pico-beena",
+                "amiga-cd32",
+                "apple-pippin",
+                "arcadia-2001",
+                "arduboy",
+                "astrocade",
+                "atari-jaguar-cd",
+                "atari2600",
+                "atari5200",
+                "atari7800",
+                "ay-3-8603",
+                "ay-3-8605",
+                "ay-3-8606",
+                "ay-3-8607",
+                "ay-3-8710",
+                "ay-3-8760",
+                "blu-ray-player",
+                "casio-loopy",
+                "colecovision",
+                "dc",
+                "digiblast",
+                "dvd-player",
+                "epoch-cassette-vision",
+                "epoch-super-cassette-vision",
+                "evercade",
+                "fairchild-channel-f",
+                "famicom",
+                "fds",
+                "g-and-w",
+                "gamate",
+                "game-dot-com",
+                "gamegear",
+                "gb",
+                "gba",
+                "gbc",
+                "gear-vr",
+                "genesis-slash-megadrive",
+                "gizmondo",
+                "gx4000",
+                "hyperscan",
+                "intellivision",
+                "intellivision-amico",
+                "jaguar",
+                "laseractive",
+                "leapster",
+                "leapster-explorer-slash-leadpad-explorer",
+                "leaptv",
+                "lynx",
+                "mega-duck-slash-cougar-boy",
+                "meta-quest-2",
+                "meta-quest-3",
+                "microvision",
+                "n64",
+                "nds",
+                "neo-geo-cd",
+                "neo-geo-pocket",
+                "neo-geo-pocket-color",
+                "neogeo",
+                "neogeoaes",
+                "nes",
+                "new-3ds",
+                "ngage",
+                "ngc",
+                "nintendo-dsi",
+                "nuon",
+                "oculus-go",
+                "oculus-quest",
+                "oculus-rift",
+                "odyssey",
+                "ouya",
+                "panasonic-jungle",
+                "panasonic-m2",
+                "pc-50x-family",
+                "pc-fx",
+                "philips-cdi",
+                "playdate",
+                "playdia",
+                "pokemon-mini",
+                "polymega",
+                "ps",
+                "ps2",
+                "ps3",
+                "ps4",
+                "ps5",
+                "psp",
+                "psvita",
+                "psvr",
+                "psvr2",
+                "r-zone",
+                "satellaview",
+                "saturn",
+                "sega-cd",
+                "sega-cd-32x",
+                "sega-pico",
+                "sega32",
+                "series-x-s",
+                "sfam",
+                "sg1000",
+                "sms",
+                "snes",
+                "super-acan",
+                "super-nes-cd-rom-system",
+                "supergrafx",
+                "swancrystal",
+                "switch",
+                "switch-2",
+                "terebikko-slash-see-n-say-video-phone",
+                "turbografx16",
+                "uzebox",
+                "vc-4000",
+                "vectrex",
+                "virtualboy",
+                "vsmile",
+                "watara-slash-quickshot-supervision",
+                "wii",
+                "wiiu",
+                "wonderswan",
+                "wonderswan-color",
+                "xbox",
+                "xbox360",
+                "xboxone",
+                "zeebo",
+                "zod",
+                "arcade",
+                "atomiswave",
+                "hyper-neo-geo-64",
+                "naomi",
+                "naomi2",
+                "neogeomvs",
+                "stv",
+                "triforce",
+                "acorn-archimedes",
+                "acorn-electron",
+                "acpc",
+                "amiga",
+                "amiga1200",
+                "amiga600",
+                "apcw",
+                "apple-iigs",
+                "appleii",
+                "atari-st",
+                "atari800",
+                "atari8bit",
+                "ay-3-8500",
+                "ay-3-8610",
+                "bbcmicro",
+                "c-plus-4",
+                "c16",
+                "c64",
+                "call-a-computer",
+                "cdccyber70",
+                "commodore-cdtv",
+                "cpet",
+                "donner30",
+                "dragon-32-slash-64",
+                "edsac",
+                "elektor-tv-games-computer",
+                "exidy-sorcerer",
+                "flash",
+                "fm-7",
+                "fm-towns",
+                "hp2100",
+                "hp3000",
+                "legacy-computer",
+                "msx",
+                "msx2",
+                "nec-pc-6000-series",
+                "nimrod",
+                "odyssey-2-slash-videopac-g7000",
+                "pc",
+                "pc-8800-series",
+                "pc-9800-series",
+                "pdp-8",
+                "pdp1",
+                "pdp10",
+                "pdp11",
+                "plato",
+                "sdssigma7",
+                "sharp-mz-2200",
+                "sharp-x68000",
+                "sinclair-ql",
+                "sinclair-zx81",
+                "sol-20",
+                "tatung-einstein",
+                "thomson-mo5",
+                "ti-99",
+                "tomy-tutor-slash-pyuta-slash-grandstand-tutor",
+                "trs-80",
+                "trs-80-color-computer",
+                "turbografx-16-slash-pc-engine-cd",
+                "vic-20",
+                "x1",
+                "zxs",
+                "dual-screen"
+              ]
+            },
+            "contains": {
+              "enum": [
+                "multi",
+                "1292-advanced-programmable-video-system",
+                "3do",
+                "3ds",
+                "64dd",
+                "advanced-pico-beena",
+                "amiga-cd32",
+                "apple-pippin",
+                "arcadia-2001",
+                "arduboy",
+                "astrocade",
+                "atari-jaguar-cd",
+                "atari2600",
+                "atari5200",
+                "atari7800",
+                "ay-3-8603",
+                "ay-3-8605",
+                "ay-3-8606",
+                "ay-3-8607",
+                "ay-3-8710",
+                "ay-3-8760",
+                "blu-ray-player",
+                "casio-loopy",
+                "colecovision",
+                "dc",
+                "digiblast",
+                "dvd-player",
+                "epoch-cassette-vision",
+                "epoch-super-cassette-vision",
+                "evercade",
+                "fairchild-channel-f",
+                "famicom",
+                "fds",
+                "g-and-w",
+                "gamate",
+                "game-dot-com",
+                "gamegear",
+                "gb",
+                "gba",
+                "gbc",
+                "gear-vr",
+                "genesis-slash-megadrive",
+                "gizmondo",
+                "gx4000",
+                "hyperscan",
+                "intellivision",
+                "intellivision-amico",
+                "jaguar",
+                "laseractive",
+                "leapster",
+                "leapster-explorer-slash-leadpad-explorer",
+                "leaptv",
+                "lynx",
+                "mega-duck-slash-cougar-boy",
+                "meta-quest-2",
+                "meta-quest-3",
+                "microvision",
+                "n64",
+                "nds",
+                "neo-geo-cd",
+                "neo-geo-pocket",
+                "neo-geo-pocket-color",
+                "neogeo",
+                "neogeoaes",
+                "nes",
+                "new-3ds",
+                "ngage",
+                "ngc",
+                "nintendo-dsi",
+                "nuon",
+                "oculus-go",
+                "oculus-quest",
+                "oculus-rift",
+                "odyssey",
+                "ouya",
+                "panasonic-jungle",
+                "panasonic-m2",
+                "pc-50x-family",
+                "pc-fx",
+                "philips-cdi",
+                "playdate",
+                "playdia",
+                "pokemon-mini",
+                "polymega",
+                "ps",
+                "ps2",
+                "ps3",
+                "ps4",
+                "ps5",
+                "psp",
+                "psvita",
+                "psvr",
+                "psvr2",
+                "r-zone",
+                "satellaview",
+                "saturn",
+                "sega-cd",
+                "sega-cd-32x",
+                "sega-pico",
+                "sega32",
+                "series-x-s",
+                "sfam",
+                "sg1000",
+                "sms",
+                "snes",
+                "super-acan",
+                "super-nes-cd-rom-system",
+                "supergrafx",
+                "swancrystal",
+                "switch",
+                "switch-2",
+                "terebikko-slash-see-n-say-video-phone",
+                "turbografx16",
+                "uzebox",
+                "vc-4000",
+                "vectrex",
+                "virtualboy",
+                "vsmile",
+                "watara-slash-quickshot-supervision",
+                "wii",
+                "wiiu",
+                "wonderswan",
+                "wonderswan-color",
+                "xbox",
+                "xbox360",
+                "xboxone",
+                "zeebo",
+                "zod",
+                "arcade",
+                "atomiswave",
+                "hyper-neo-geo-64",
+                "naomi",
+                "naomi2",
+                "neogeomvs",
+                "stv",
+                "triforce",
+                "acorn-archimedes",
+                "acorn-electron",
+                "acpc",
+                "amiga",
+                "amiga1200",
+                "amiga600",
+                "apcw",
+                "apple-iigs",
+                "appleii",
+                "atari-st",
+                "atari800",
+                "atari8bit",
+                "ay-3-8500",
+                "ay-3-8610",
+                "bbcmicro",
+                "c-plus-4",
+                "c16",
+                "c64",
+                "call-a-computer",
+                "cdccyber70",
+                "commodore-cdtv",
+                "cpet",
+                "donner30",
+                "dragon-32-slash-64",
+                "edsac",
+                "elektor-tv-games-computer",
+                "exidy-sorcerer",
+                "flash",
+                "fm-7",
+                "fm-towns",
+                "hp2100",
+                "hp3000",
+                "legacy-computer",
+                "msx",
+                "msx2",
+                "nec-pc-6000-series",
+                "nimrod",
+                "odyssey-2-slash-videopac-g7000",
+                "pc",
+                "pc-8800-series",
+                "pc-9800-series",
+                "pdp-8",
+                "pdp1",
+                "pdp10",
+                "pdp11",
+                "plato",
+                "sdssigma7",
+                "sharp-mz-2200",
+                "sharp-x68000",
+                "sinclair-ql",
+                "sinclair-zx81",
+                "sol-20",
+                "tatung-einstein",
+                "thomson-mo5",
+                "ti-99",
+                "tomy-tutor-slash-pyuta-slash-grandstand-tutor",
+                "trs-80",
+                "trs-80-color-computer",
+                "turbografx-16-slash-pc-engine-cd",
+                "vic-20",
+                "x1",
+                "zxs"
+              ]
+            }
+          }
+        },
+        "required": [
+          "tags"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "category": {
+            "const": "recomps"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "tags": {
+            "items": {
+              "enum": [
+                "multi",
+                "1292-advanced-programmable-video-system",
+                "3do",
+                "3ds",
+                "64dd",
+                "advanced-pico-beena",
+                "amiga-cd32",
+                "apple-pippin",
+                "arcadia-2001",
+                "arduboy",
+                "astrocade",
+                "atari-jaguar-cd",
+                "atari2600",
+                "atari5200",
+                "atari7800",
+                "ay-3-8603",
+                "ay-3-8605",
+                "ay-3-8606",
+                "ay-3-8607",
+                "ay-3-8710",
+                "ay-3-8760",
+                "blu-ray-player",
+                "casio-loopy",
+                "colecovision",
+                "dc",
+                "digiblast",
+                "dvd-player",
+                "epoch-cassette-vision",
+                "epoch-super-cassette-vision",
+                "evercade",
+                "fairchild-channel-f",
+                "famicom",
+                "fds",
+                "g-and-w",
+                "gamate",
+                "game-dot-com",
+                "gamegear",
+                "gb",
+                "gba",
+                "gbc",
+                "gear-vr",
+                "genesis-slash-megadrive",
+                "gizmondo",
+                "gx4000",
+                "hyperscan",
+                "intellivision",
+                "intellivision-amico",
+                "jaguar",
+                "laseractive",
+                "leapster",
+                "leapster-explorer-slash-leadpad-explorer",
+                "leaptv",
+                "lynx",
+                "mega-duck-slash-cougar-boy",
+                "meta-quest-2",
+                "meta-quest-3",
+                "microvision",
+                "n64",
+                "nds",
+                "neo-geo-cd",
+                "neo-geo-pocket",
+                "neo-geo-pocket-color",
+                "neogeo",
+                "neogeoaes",
+                "nes",
+                "new-3ds",
+                "ngage",
+                "ngc",
+                "nintendo-dsi",
+                "nuon",
+                "oculus-go",
+                "oculus-quest",
+                "oculus-rift",
+                "odyssey",
+                "ouya",
+                "panasonic-jungle",
+                "panasonic-m2",
+                "pc-50x-family",
+                "pc-fx",
+                "philips-cdi",
+                "playdate",
+                "playdia",
+                "pokemon-mini",
+                "polymega",
+                "ps",
+                "ps2",
+                "ps3",
+                "ps4",
+                "ps5",
+                "psp",
+                "psvita",
+                "psvr",
+                "psvr2",
+                "r-zone",
+                "satellaview",
+                "saturn",
+                "sega-cd",
+                "sega-cd-32x",
+                "sega-pico",
+                "sega32",
+                "series-x-s",
+                "sfam",
+                "sg1000",
+                "sms",
+                "snes",
+                "super-acan",
+                "super-nes-cd-rom-system",
+                "supergrafx",
+                "swancrystal",
+                "switch",
+                "switch-2",
+                "terebikko-slash-see-n-say-video-phone",
+                "turbografx16",
+                "uzebox",
+                "vc-4000",
+                "vectrex",
+                "virtualboy",
+                "vsmile",
+                "watara-slash-quickshot-supervision",
+                "wii",
+                "wiiu",
+                "wonderswan",
+                "wonderswan-color",
+                "xbox",
+                "xbox360",
+                "xboxone",
+                "zeebo",
+                "zod",
+                "arcade",
+                "atomiswave",
+                "hyper-neo-geo-64",
+                "naomi",
+                "naomi2",
+                "neogeomvs",
+                "stv",
+                "triforce",
+                "acorn-archimedes",
+                "acorn-electron",
+                "acpc",
+                "amiga",
+                "amiga1200",
+                "amiga600",
+                "apcw",
+                "apple-iigs",
+                "appleii",
+                "atari-st",
+                "atari800",
+                "atari8bit",
+                "ay-3-8500",
+                "ay-3-8610",
+                "bbcmicro",
+                "c-plus-4",
+                "c16",
+                "c64",
+                "call-a-computer",
+                "cdccyber70",
+                "commodore-cdtv",
+                "cpet",
+                "donner30",
+                "dragon-32-slash-64",
+                "edsac",
+                "elektor-tv-games-computer",
+                "exidy-sorcerer",
+                "flash",
+                "fm-7",
+                "fm-towns",
+                "hp2100",
+                "hp3000",
+                "legacy-computer",
+                "msx",
+                "msx2",
+                "nec-pc-6000-series",
+                "nimrod",
+                "odyssey-2-slash-videopac-g7000",
+                "pc",
+                "pc-8800-series",
+                "pc-9800-series",
+                "pdp-8",
+                "pdp1",
+                "pdp10",
+                "pdp11",
+                "plato",
+                "sdssigma7",
+                "sharp-mz-2200",
+                "sharp-x68000",
+                "sinclair-ql",
+                "sinclair-zx81",
+                "sol-20",
+                "tatung-einstein",
+                "thomson-mo5",
+                "ti-99",
+                "tomy-tutor-slash-pyuta-slash-grandstand-tutor",
+                "trs-80",
+                "trs-80-color-computer",
+                "turbografx-16-slash-pc-engine-cd",
+                "vic-20",
+                "x1",
+                "zxs",
+                "dual-screen"
+              ]
+            },
+            "contains": {
+              "enum": [
+                "multi",
+                "1292-advanced-programmable-video-system",
+                "3do",
+                "3ds",
+                "64dd",
+                "advanced-pico-beena",
+                "amiga-cd32",
+                "apple-pippin",
+                "arcadia-2001",
+                "arduboy",
+                "astrocade",
+                "atari-jaguar-cd",
+                "atari2600",
+                "atari5200",
+                "atari7800",
+                "ay-3-8603",
+                "ay-3-8605",
+                "ay-3-8606",
+                "ay-3-8607",
+                "ay-3-8710",
+                "ay-3-8760",
+                "blu-ray-player",
+                "casio-loopy",
+                "colecovision",
+                "dc",
+                "digiblast",
+                "dvd-player",
+                "epoch-cassette-vision",
+                "epoch-super-cassette-vision",
+                "evercade",
+                "fairchild-channel-f",
+                "famicom",
+                "fds",
+                "g-and-w",
+                "gamate",
+                "game-dot-com",
+                "gamegear",
+                "gb",
+                "gba",
+                "gbc",
+                "gear-vr",
+                "genesis-slash-megadrive",
+                "gizmondo",
+                "gx4000",
+                "hyperscan",
+                "intellivision",
+                "intellivision-amico",
+                "jaguar",
+                "laseractive",
+                "leapster",
+                "leapster-explorer-slash-leadpad-explorer",
+                "leaptv",
+                "lynx",
+                "mega-duck-slash-cougar-boy",
+                "meta-quest-2",
+                "meta-quest-3",
+                "microvision",
+                "n64",
+                "nds",
+                "neo-geo-cd",
+                "neo-geo-pocket",
+                "neo-geo-pocket-color",
+                "neogeo",
+                "neogeoaes",
+                "nes",
+                "new-3ds",
+                "ngage",
+                "ngc",
+                "nintendo-dsi",
+                "nuon",
+                "oculus-go",
+                "oculus-quest",
+                "oculus-rift",
+                "odyssey",
+                "ouya",
+                "panasonic-jungle",
+                "panasonic-m2",
+                "pc-50x-family",
+                "pc-fx",
+                "philips-cdi",
+                "playdate",
+                "playdia",
+                "pokemon-mini",
+                "polymega",
+                "ps",
+                "ps2",
+                "ps3",
+                "ps4",
+                "ps5",
+                "psp",
+                "psvita",
+                "psvr",
+                "psvr2",
+                "r-zone",
+                "satellaview",
+                "saturn",
+                "sega-cd",
+                "sega-cd-32x",
+                "sega-pico",
+                "sega32",
+                "series-x-s",
+                "sfam",
+                "sg1000",
+                "sms",
+                "snes",
+                "super-acan",
+                "super-nes-cd-rom-system",
+                "supergrafx",
+                "swancrystal",
+                "switch",
+                "switch-2",
+                "terebikko-slash-see-n-say-video-phone",
+                "turbografx16",
+                "uzebox",
+                "vc-4000",
+                "vectrex",
+                "virtualboy",
+                "vsmile",
+                "watara-slash-quickshot-supervision",
+                "wii",
+                "wiiu",
+                "wonderswan",
+                "wonderswan-color",
+                "xbox",
+                "xbox360",
+                "xboxone",
+                "zeebo",
+                "zod",
+                "arcade",
+                "atomiswave",
+                "hyper-neo-geo-64",
+                "naomi",
+                "naomi2",
+                "neogeomvs",
+                "stv",
+                "triforce",
+                "acorn-archimedes",
+                "acorn-electron",
+                "acpc",
+                "amiga",
+                "amiga1200",
+                "amiga600",
+                "apcw",
+                "apple-iigs",
+                "appleii",
+                "atari-st",
+                "atari800",
+                "atari8bit",
+                "ay-3-8500",
+                "ay-3-8610",
+                "bbcmicro",
+                "c-plus-4",
+                "c16",
+                "c64",
+                "call-a-computer",
+                "cdccyber70",
+                "commodore-cdtv",
+                "cpet",
+                "donner30",
+                "dragon-32-slash-64",
+                "edsac",
+                "elektor-tv-games-computer",
+                "exidy-sorcerer",
+                "flash",
+                "fm-7",
+                "fm-towns",
+                "hp2100",
+                "hp3000",
+                "legacy-computer",
+                "msx",
+                "msx2",
+                "nec-pc-6000-series",
+                "nimrod",
+                "odyssey-2-slash-videopac-g7000",
+                "pc",
+                "pc-8800-series",
+                "pc-9800-series",
+                "pdp-8",
+                "pdp1",
+                "pdp10",
+                "pdp11",
+                "plato",
+                "sdssigma7",
+                "sharp-mz-2200",
+                "sharp-x68000",
+                "sinclair-ql",
+                "sinclair-zx81",
+                "sol-20",
+                "tatung-einstein",
+                "thomson-mo5",
+                "ti-99",
+                "tomy-tutor-slash-pyuta-slash-grandstand-tutor",
+                "trs-80",
+                "trs-80-color-computer",
+                "turbografx-16-slash-pc-engine-cd",
+                "vic-20",
+                "x1",
+                "zxs"
+              ]
+            }
+          }
+        },
+        "required": [
+          "tags"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "category": {
+            "const": "frontend"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "tags": {
+            "items": {
+              "enum": [
+                "dual-screen"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "category": {
+            "const": "pc-gaming"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "tags": {
+            "items": {
+              "enum": [
+                "windows",
+                "linux",
+                "dual-screen"
+              ]
+            },
+            "contains": {
+              "enum": [
+                "windows",
+                "linux"
+              ]
+            }
+          }
+        },
+        "required": [
+          "tags"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "category": {
+            "const": "streaming"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "tags": {
+            "items": {
+              "enum": [
+                "dual-screen"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "category": {
+            "const": "tools"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "tags": {
+            "items": {
+              "enum": [
+                "ayaneo",
+                "ayn",
+                "ayn-odin",
+                "ayn-thor",
+                "retroid",
+                "retroid-pocket",
+                "retroid-pocket-duo",
+                "retroid-pocket-nova",
+                "dual-screen"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "category": {
+            "const": "drivers"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "tags": {
+            "items": {
+              "enum": [
+                "adreno",
+                "mali",
+                "dual-screen"
+              ]
+            },
+            "contains": {
+              "enum": [
+                "adreno",
+                "mali"
+              ]
+            }
+          }
+        },
+        "required": [
+          "tags"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "category": {
+            "const": "addons"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "tags": {
+            "items": {
+              "enum": [
+                "dual-screen"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "category": {
+            "const": "resources"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "tags": {
+            "items": {
+              "enum": [
+                "dual-screen"
+              ]
+            }
+          }
+        }
+      }
+    }
+  ]
+}
