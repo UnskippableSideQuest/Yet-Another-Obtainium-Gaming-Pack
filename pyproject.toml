@@ -1,0 +1,83 @@
+[project]
+name = "yaogp"
+version = "0.1.0"
+description = "Yet Another Obtainium Gaming Pack"
+readme = "README.md"
+requires-python = ">=3.13"
+license = "GPL-3.0-or-later"
+license-files = ["LICENSE"]
+
+authors = [
+  { name = "UnskippableSideQuest", email = "359559956+UnskippableSideQuest@users.noreply.github.com" },
+]
+
+dependencies = [
+  # CORE
+  "pydantic==2.14.4",
+  # TERMINAL UI & CLI
+  "rich==15.0.0",
+  "click==8.5.1",
+  # NETWORK
+  "httpx2==2.18.0",
+  # OBTAINIUM
+  "html5lib==1.1",
+  "regex==2026.12.10",
+]
+
+[dependency-groups]
+dev = [
+  "pytest==9.2.0",
+  "ruff==0.17.7",
+  "ty==1.4.0"
+]
+
+[project.scripts]
+yaogp = "yaogp.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.13.14,<0.14"]
+build-backend = "uv_build"
+
+# --- pytest ---
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-s -v --import-mode=importlib"
+python_files = ["test_*.py"]
+
+# --- ruff ---
+
+[tool.ruff]
+line-length = 88
+src = ["src", "tests"]
+target-version = "py313"
+force-exclude = true
+
+[tool.ruff.lint]
+select = [
+  "E", # pycodestyle errors
+  "F", # pyflakes
+  "W", # pycodestyle warnings
+  "B", # flake8-bugbear
+  "I", # isort
+  "UP", # pyupgrade
+  "SIM", # flake8-simplify
+  "RUF", # ruff-specific rules
+  "N", # pep8-naming
+]
+ignore = [
+  "E501", # line too long
+  "W291", # trailing whitespace
+  "E203", # whitespace before ':'
+  "N812", # lowercase imported as non-lowercase
+]
+
+[tool.ruff.format]
+quote-style = "double"              # prefer "double quotes"
+indent-style = "space"              # spaces (not tabs)
+skip-magic-trailing-comma = false   # keep magic trailing comma behavior enabled
+
+# --- ty ---
+
+[tool.ty.src]
+include = ["src", "tests"]
