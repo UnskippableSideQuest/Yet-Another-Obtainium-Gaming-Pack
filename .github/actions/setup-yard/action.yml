@@ -1,0 +1,70 @@
+# SPDX-FileCopyrightText: UnskippableSideQuest
+# SPDX-License-Identifier: GPL-3.0-or-later
+
+name: Set up YARD
+description: Install the CLI from the approved tag.
+inputs:
+  repository:
+    description: Private GitHub repository
+    required: true
+  token:
+    description: Read-only access for retrieval
+    required: true
+  tag:
+    description: Approved YARD tag
+    required: true
+runs:
+  using: composite
+  steps:
+    - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      with:
+        version: '0.13.14'
+        enable-cache: false
+    - name: Clone YARD
+      shell: bash
+      env:
+        YARD_REPOSITORY: ${{ inputs.repository }}
+        GH_TOKEN: ${{ inputs.token }}
+        YARD_TAG: ${{ inputs.tag }}
+      run: |
+        set +x
+        set -euo pipefail
+        exec 3>&1 >/dev/null 2>&1
+        umask 077
+        export LC_ALL=C
+        export -n GH_TOKEN YARD_REPOSITORY
+        [[ $YARD_TAG =~ ^v[0-9]{4}\.([1-9]|1[0-2])\.(0|[1-9][0-9]*)$ ]]
+        [[ $GH_TOKEN =~ ^[[:graph:]]+$ ]]
+        [[ $YARD_REPOSITORY =~ ^[a-zA-Z0-9]([a-zA-Z0-9-]{0,37}[a-zA-Z0-9])?/[a-zA-Z0-9._-]{1,100}$ ]]
+        owner=${YARD_REPOSITORY%/*}
+        [[ $owner != *--* && $YARD_REPOSITORY != */. && $YARD_REPOSITORY != */.. && ${YARD_REPOSITORY,,} != *.git ]]
+        printf '::add-mask::%s\n' "$owner" >&3
+        exec 3>&-
+
+        YARD_TEMP=$(mktemp -d "$RUNNER_TEMP/tool.XXXXXXXX")
+        echo "YARD_TEMP=$YARD_TEMP" >> "$GITHUB_ENV"
+        YARD_URL="https://github.com/$YARD_REPOSITORY.git"
+        GH_TOKEN="$GH_TOKEN" GIT_TERMINAL_PROMPT=0 git \
+          -c http.followRedirects=false \
+          -c credential.helper= \
+          -c 'credential.helper=!gh auth git-credential' \
+          clone --depth 1 \
+          --revision="refs/tags/${YARD_TAG}" \
+          "$YARD_URL" "$YARD_TEMP/src"
+        rm -rf -- "$YARD_TEMP/src/.git" || true
+    - name: Install YARD
+      shell: bash
+      run: |
+        set +x
+        set -euo pipefail
+        exec >/dev/null 2>&1
+        umask 077
+        export TMPDIR="$YARD_TEMP" UV_PROJECT_ENVIRONMENT="$YARD_TEMP/venv"
+        export UV_PYTHON_INSTALL_DIR="$YARD_TEMP/python"
+        uv sync --directory "$YARD_TEMP/src" --python 3.13.13 --locked --no-default-groups --no-editable --no-cache
+        rm -rf -- "$YARD_TEMP/src" || true
+        entry="$UV_PROJECT_ENVIRONMENT/bin/yard"
+        [[ -f $entry && -x $entry ]]
+        mkdir "$YARD_TEMP/bin"
+        ln -s "$entry" "$YARD_TEMP/bin/yard"
+        echo "$YARD_TEMP/bin" >> "$GITHUB_PATH"
