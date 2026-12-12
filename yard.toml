@@ -1,0 +1,35 @@
+[project]
+name = "Yet Another Obtainium Gaming Pack"
+description = "An Obtainium gaming pack for Android with automatic version tracking and VirusTotal reports."
+repository = "UnskippableSideQuest/Yet-Another-Obtainium-Gaming-Pack"
+
+[catalog]
+directory = "catalog"
+schema = "catalog.schema.json"
+categories = "config/categories.json"
+tags = [
+    "config/tags_systems.json",
+    "config/tags_os.json",
+    "config/tags_devices.json",
+    "config/tags_drivers.json",
+    "config/tags_features.json",
+]
+
+[export.obtainium]
+directory = "dist"
+
+[export.obtainium.packs.standard]
+name = "Standard"
+description = "Recommended selection for most users."
+filename = "obtainium-gaming-pack-standard.json"
+
+[export.obtainium.packs.full]
+name = "Full"
+description = "Extended selection including alternative versions and nightly builds."
+filename = "obtainium-gaming-pack-full.json"
+
+[templates]
+readme = "templates/README.md.j2"
+release = "templates/release-notes.md.j2"
+tracking = "templates/tracking-summary.md.j2"
+tracking_commit = "templates/tracking-commit.txt.j2"

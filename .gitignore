@@ -1,92 +1,16 @@
-######################
-# Project / IDE      #
-######################
-**/.idea/
-**/.vscode/
-**/.ai-agents/
-**/.claude/
-**/.codex/
-**/.problems/
-**/*.code-workspace
+# Editors
+.idea/
+.vscode/
+.problems/
+*.code-workspace
 
-######################
-# OS generated files #
-######################
-**/.DS_Store*
-**/ehthumbs.db
-**/Icon?
-**/Thumbs.db
-
-######################
-# Python             #
-######################
-
-# Byte-compiled / optimized / DLL files
-**/__pycache__/
-**/*.py[cod]
-**/*$py.class
-
-# C extensions
-**/*.so
-
-# Distribution / packaging
-**/.Python
-**/.env
-**/.env.*
-**/env/
-**/.venv
-**/venv/
-**/ENV/
-**/build/
-**/develop-eggs/
-**/dist/
-**/downloads/
-**/eggs/
-**/.eggs/
-**/lib/
-**/lib64/
-**/parts/
-**/sdist/
-**/var/
-**/wheels/
-**/*.egg-info/
-**/.installed.cfg
-**/*.egg
-**/.uv/
-**/.uv-cache/
-
-# PyInstaller
-**/*.manifest
-**/*.spec
-
-# Installer logs
-**/pip-log.txt
-**/pip-delete-this-directory.txt
-
-# Unit test / coverage
-**/.pytest_cache/
-**/.hypothesis/
-**/.nox/
-**/.tox/
-**/.cache/
-**/.coverage
-**/.coverage.*
-**/coverage.xml
-**/htmlcov/
-
-# Type checking / linters
-**/.mypy_cache/
-**/.dmypy.json
-**/dmypy.json
-**/.ruff_cache/
-**/.pyright/
-
-# Translations
-**/*.mo
-**/*.pot
-
-# Logs
-**/*.log
-
-# pyenv
-**/.python-version
+# Local files
+.DS_Store*
+Thumbs.db
+.env
+.env.*
+.venv
+.cache/
+*.log
+dist/
+downloads/
