@@ -1,0 +1,26 @@
+# SPDX-FileCopyrightText: UnskippableSideQuest
+# SPDX-License-Identifier: GPL-3.0-or-later
+
+name: Update README
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+# Serialize publication and all README updates.
+concurrency:
+  group: writes
+  queue: max
+
+jobs:
+  readme:
+    if: github.ref == 'refs/heads/main'
+    permissions:
+      contents: write
+    uses: ./.github/workflows/readme-generate.yml
+    with:
+      origin: readme
+    secrets:
+      YARD_REPOSITORY: ${{ secrets.YARD_REPOSITORY }}
+      YARD_TOKEN: ${{ secrets.YARD_TOKEN }}
