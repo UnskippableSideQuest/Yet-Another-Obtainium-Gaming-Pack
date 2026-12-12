@@ -1,0 +1,125 @@
+# SPDX-FileCopyrightText: UnskippableSideQuest
+# SPDX-License-Identifier: GPL-3.0-or-later
+
+name: CI
+
+on:
+  pull_request:
+    types: [opened, reopened, synchronize]
+  push:
+    branches: [main]
+
+permissions: {}
+
+concurrency:
+  group: ci-${{ github.event_name == 'pull_request' && github.ref || github.sha }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  catalog:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-26.04
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          path: proposed
+          fetch-depth: 2
+          persist-credentials: false
+      - name: Select catalog data and the base schema
+        id: select
+        working-directory: proposed
+        shell: bash
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          export LC_ALL=C
+          parent=$(git rev-parse HEAD^1)
+          [[ $parent == "$BASE" ]]
+          work="$RUNNER_TEMP/catalog-pr"
+          mkdir "$work"
+          git diff --name-only --no-renames "$BASE" HEAD -- catalog > "$work/changes"
+          if [[ ! -s $work/changes ]]; then
+            echo "No catalog changes."
+            exit 0
+          fi
+          root=$(git ls-tree HEAD -- catalog)
+          if [[ -z $root ]]; then
+            echo "The proposed catalog is empty."
+            exit 0
+          fi
+          [[ $root == "040000 tree "* ]] || { echo "::error::Expected a catalog directory."; exit 1; }
+
+          # Read raw blobs outside the checkout, without proposed attributes or tool settings.
+          mkdir "$work/catalog"
+          git ls-tree -z HEAD:catalog > "$work/tree"
+          # An empty record ends the list. A failed read must stop the step.
+          printf '\0' >> "$work/tree"
+          while true; do
+            IFS= read -r -d '' entry
+            [[ -n $entry ]] || break
+            file=${entry#*$'\t'}
+            if [[ ! $entry =~ ^100(644|755)' blob ' || ! $file =~ ^[a-z0-9]+(-[a-z0-9]+)*\.json$ ]]; then
+              echo "::error::Only regular catalog/<id>.json files are allowed."
+              exit 1
+            fi
+            git cat-file blob "HEAD:catalog/$file" > "$work/catalog/$file"
+          done < "$work/tree"
+          git cat-file blob "$BASE:catalog.schema.json" > "$work/catalog.schema.json"
+          echo "validate=true" >> "$GITHUB_OUTPUT"
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        if: steps.select.outputs.validate == 'true'
+        with:
+          version: '0.13.14'
+          enable-cache: false
+      - name: Check JSON, schema and file names
+        if: steps.select.outputs.validate == 'true'
+        shell: bash
+        run: |
+          cd "$RUNNER_TEMP/catalog-pr"
+          export UV_NO_CONFIG=1
+          # Tool errors can contain arbitrary input. Only report safe locations.
+          if ! uvx --from pre-commit-hooks==6.0.0 check-json catalog/*.json > syntax.log 2>&1; then
+            echo "::error::Invalid JSON or duplicate keys."
+            sed -nE 's|^(catalog/[a-z0-9-]+\.json): Failed to json decode \((Duplicate key: [a-zA-Z0-9_-]+)?.*|\1 \2|p' syntax.log
+            exit 1
+          fi
+          # Enable the strict UTF-8 reader, including rejection of unpaired surrogates.
+          if ! uvx --with orjson==3.11.9 check-jsonschema@0.40.0 --force-filetype json --schemafile catalog.schema.json \
+              --output-format json catalog/*.json > report.json 2> schema.log; then
+            echo "::error::Catalog validation failed against the base schema."
+            jq -r '(.errors[], .parse_errors[]?) |
+              (if .message | endswith(" is a required property") then .message
+               elif .message | startswith("Additional properties") then "Unknown property"
+               else "Invalid value" end) as $reason |
+              "\(.filename) - \(.path // "JSON") - \($reason)" |
+              gsub("[^a-zA-Z0-9./$ _\\[\\]-]"; "")' report.json
+            exit 1
+          fi
+          for file in catalog/*.json; do
+            if ! jq -e --arg file "$file" '("catalog/" + .id + ".json") == $file' "$file" >/dev/null 2>&1; then
+              echo "::error file=$file::Expected id to match the filename exactly."
+              exit 1
+            fi
+          done
+
+  checks:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-26.04
+    permissions:
+      contents: read
+    environment: {name: production, deployment: false}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/setup-yard
+        with:
+          repository: ${{ secrets.YARD_REPOSITORY }}
+          token: ${{ secrets.YARD_TOKEN }}
+          tag: ${{ vars.YARD_TAG }}
+      - uses: ./.github/actions/validate
+      - name: Remove temporary installation
+        if: always() && env.YARD_TEMP != ''
+        run: rm -rf -- "$YARD_TEMP" >/dev/null 2>&1 || true

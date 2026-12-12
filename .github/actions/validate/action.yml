@@ -1,0 +1,70 @@
+# SPDX-FileCopyrightText: UnskippableSideQuest
+# SPDX-License-Identifier: GPL-3.0-or-later
+
+name: Validate the catalog
+description: Check the trusted inputs offline and prepare a normalized copy for release.
+runs:
+  using: composite
+  steps:
+    - name: Validate the catalog and check the published schema
+      shell: bash
+      run: |
+        set +x
+        yard --diagnostics-fd 3 catalog-validate 3>&2 >/dev/null 2>&1
+        yard --diagnostics-fd 3 schema-generate --output "$RUNNER_TEMP/catalog.schema.json" 3>&2 >/dev/null 2>&1
+        if ! cmp -s catalog.schema.json "$RUNNER_TEMP/catalog.schema.json"; then
+          echo "::error::Schema mismatch. Run just schema and commit the result."
+          exit 1
+        fi
+    - name: Generate the packs and preview the templates
+      shell: bash
+      run: |
+        set +x
+        yard --diagnostics-fd 3 pack-generate --output "$RUNNER_TEMP/packs" 3>&2 >/dev/null 2>&1
+        for pack in standard full; do
+          test -s "$RUNNER_TEMP/packs/obtainium-gaming-pack-$pack.json"
+        done
+        for preview in readme.md release.md tracking.md tracking_commit.txt; do
+          yard --diagnostics-fd 3 template-preview "${preview%.*}" --output "$RUNNER_TEMP/$preview" 3>&2 >/dev/null 2>&1
+          test -s "$RUNNER_TEMP/$preview"
+        done
+        IFS= read -r subject < "$RUNNER_TEMP/tracking_commit.txt"
+        [[ $subject == '[tracking] '[A-Z]* ]]
+    - name: Check formatting on a copy
+      shell: bash
+      run: |
+        set +x
+        mkdir "$RUNNER_TEMP/normalized"
+        normalized="$RUNNER_TEMP/normalized/catalog"
+        cp -R catalog "$normalized"
+        yard --diagnostics-fd 3 catalog-normalize --catalog "$normalized" 3>&2 >/dev/null 2>&1
+        if diff -qr catalog "$normalized"; then
+          exit 0
+        else
+          [[ $? == 1 ]] || exit 1
+          echo "::warning::The next release will normalize the catalog."
+        fi
+    - name: Check the contribution example
+      shell: bash
+      run: |
+        set +x
+        example=$(mktemp -d "$RUNNER_TEMP/example.XXXXXXXX")
+        mkdir "$example/catalog"
+        awk '/^```json$/ { n++; active = 1; next }
+             active && /^```$/ { active = 0; next }
+             active { print }
+             END { exit !(n == 1 && !active) }' CONTRIBUTING.md > "$example/entry.json"
+        id=$(jq -ers --slurpfile systems config/tags_systems.json '
+          select(length == 1) | .[0]
+          | select(type == "object" and has("$schema") and has("description") and has("homepage")
+              and (.channels | keys) == ["main"] and .channels.main.artifact == "apk"
+              and any(.tags[]; . as $t | any($systems[0][]; has($t))))
+          | .id | select(type == "string" and test("^[a-z0-9]+(-[a-z0-9]+)*\\z"))
+        ' "$example/entry.json" 2>/dev/null)
+        mv "$example/entry.json" "$example/catalog/$id.json"
+        yard --diagnostics-fd 3 catalog-normalize --catalog "$example/catalog" --check 3>&2 >/dev/null 2>&1
+        yard --diagnostics-fd 3 pack-generate --catalog "$example/catalog" --output "$example/packs" 3>&2 >/dev/null 2>&1
+        for pack in standard full; do
+          jq -es 'length == 1 and (.[0].apps | type == "array" and length == 1 and (.[0] | type == "object"))' \
+            "$example/packs/obtainium-gaming-pack-$pack.json" >/dev/null 2>&1
+        done
