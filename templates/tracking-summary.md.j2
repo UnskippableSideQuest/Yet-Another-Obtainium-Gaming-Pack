@@ -1,0 +1,47 @@
+{# SPDX-FileCopyrightText: UnskippableSideQuest -#}
+{# SPDX-License-Identifier: GPL-3.0-or-later -#}
+
+{% macro label(row) -%}
+{{ row.name|code }}
+{%- if row.added %} · added
+{%- elif row.removed %} · removed
+{%- else %}
+    {%- if row.report_changed %} · report changed{% endif %}
+    {%- if row.config_changed %} · configuration changed{% endif %}
+    {%- if row.filename_changed %} · filename changed{% endif %}
+    {%- if row.list_changed %} · candidate list changed{% endif %}
+{%- endif %}
+{%- endmacro -%}
+
+{% macro observation(version, raw, prefix) -%}
+{% if version %}{{ version|code }}{% else %}-{% endif %}
+{%- if raw %} ({{ raw|code }}){% endif %}
+{%- if prefix is not none %} ({% if prefix %}{{ prefix|cell }}{% else %}no hash{% endif %}){% endif %}
+{%- endmacro -%}
+
+{% macro report(row) -%}
+{% if row.resource or row.removed %}-
+{%- elif row.vt %}{{ row.vt|report_link(row.sha256, '🟢' if row.alerts == 0 else '🟠' if row.alerts <= 10 else '🔴') }}
+{%- elif row.sha256 %}⏳ Pending
+{%- else %}No hash
+{%- endif %}
+{%- endmacro -%}
+
+### Tracking summary
+
+| Metric | Result |
+|---|---:|
+| Duration | {{ duration|duration }} |{% for group in metrics.values() %}{% for name, value in group.items() %}
+| {{ name|cell }} | {% if value is integer %}{{ value }}{% else %}{{ value|cell }}{% endif %} |{% endfor %}{% endfor %}
+
+### Changes
+
+{% if changes %}| Application | Previous | Current | VirusTotal |
+|---|---|---|---|{% for row in changes %}
+| {{ label(row) }} | {{ observation(row.before, row.old_raw, row.old_prefix) }} | {{ observation(row.after, row.new_raw, row.new_prefix) }} | {{ report(row) }} |{% endfor %}
+{% else %}No changes.
+{% endif %}{% if warnings %}
+### Warnings
+{% for warning in warnings %}
+- {{ warning|code }}{% endfor %}
+{% endif -%}

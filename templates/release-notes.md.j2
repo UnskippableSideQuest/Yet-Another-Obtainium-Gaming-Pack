@@ -1,0 +1,51 @@
+{# SPDX-FileCopyrightText: UnskippableSideQuest -#}
+{# SPDX-License-Identifier: GPL-3.0-or-later -#}
+
+{% macro channels(names) -%}
+{% for name in names %}{{ name|code }}{% if not loop.last %}, {% endif %}{% endfor %}
+{%- endmacro -%}
+
+{% macro credits(users) -%}
+{% if users %} by {% for user in users %}@{{ user.login|login }}
+{%- if user.prs %} in {% for pr in user.prs %}#{{ pr }}{% if not loop.last %}, {% endif %}{% endfor %}{% endif %}
+{%- if not loop.last %}, {% endif %}{% endfor %}{% endif %}
+{%- endmacro -%}
+
+{% macro selection(ids) -%}
+{% for id in ids %}{{ packs[id].name|markdown }}{% if not loop.last %}, {% endif %}{% else %}Individual link only{% endfor %}
+{%- endmacro -%}
+
+| Pack | Entries | Description |
+|---|---:|---|{% for pack in packs.values() %}
+| 📥 **{{ pack.name|download(pack.url) }}** | {{ pack.count }} | {{ pack.description|cell }} |{% endfor %}
+
+New to Obtainium? See the {{ 'installation instructions'|link(project.url ~ '#import-the-pack') }}.
+{%- for title, entries in [('Added', added), ('Changed', changed), ('Removed', removed), ('Maintenance', maintenance)] %}
+{%- if entries %}
+
+## {{ title|markdown }}
+{% if title == 'Maintenance' %}
+Catalog changes that do not affect the packs.
+{% endif %}
+{%- for entry in entries %}
+- {% if entry.name %}{{ entry.name|markdown }} ({{ entry.id|code }}){{ credits(entry.credits) }}{% else %}{{ entry.id|code }}{% endif %}
+{%- if entry.settings %}
+  - Project settings changed{% endif %}
+{%- for name, ids in entry.added.items() %}
+  - Channel added {{ name|code }} ({{ selection(ids) }}){% endfor %}
+{%- if entry.changed %}
+  - Channels changed: {{ channels(entry.changed) }}{% endif %}
+{%- if entry.removed %}
+  - Channels removed: {{ channels(entry.removed) }}{% endif %}
+{%- for id, movement in entry.movements.items() %}
+  - {{ packs[id].name|markdown }}: {% if movement.added %}added {{ channels(movement.added) }}{% endif %}{% if movement.added and movement.removed %}, {% endif %}{% if movement.removed %}removed {{ channels(movement.removed) }}{% endif %}
+{%- endfor %}
+{%- endfor %}
+{%- endif %}
+{%- endfor %}
+{%- if contributors %}
+
+## Contributors
+{% for user in contributors %}
+- @{{ user.login|login }}{% endfor %}
+{%- endif %}

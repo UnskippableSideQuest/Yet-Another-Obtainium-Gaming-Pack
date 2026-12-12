@@ -1,0 +1,73 @@
+{# SPDX-FileCopyrightText: UnskippableSideQuest -#}
+{# SPDX-License-Identifier: GPL-3.0-or-later -#}
+
+{% macro subject() -%}
+  {% set labels = {
+    'added': 'new channel', 'removed': 'removed channel',
+    'version': 'application version', 'report': 'VirusTotal report',
+    'observation': 'observation'
+  } %}
+  {% set kinds = changes|map(attribute='kind')|unique|list %}
+  {% set summary -%}
+    [tracking] Update {% for kind in kinds -%}
+      {% set n = changes|selectattr('kind', 'eq', kind)|list|length -%}
+      {% if not loop.first %}{{ ((', and ' if kinds|length > 2 else ' and ') if loop.last else ', ')|plain }}{% endif %}
+      {{- n }} {{ labels[kind]|plain }}{% if n != 1 %}s{% endif %}
+    {%- endfor %}
+  {%- endset %}
+  {% if kinds|length == 1 and changes|length <= 2 %}
+    {% set kind = changes[0].kind %}
+    {% set names = changes|map(attribute='name')|join(' and ') %}
+    {% if kind == 'version' %}
+      {% set action = 'Update ' ~ names ~ ' to ' ~ changes[0].after if changes|length == 1
+                      else 'Update versions for ' ~ names %}
+    {% elif kind == 'report' %}
+      {% set action = 'Update VirusTotal report' ~ ('s' if changes|length > 1 else '') ~ ' for ' ~ names %}
+    {% else %}
+      {% set action = {'added':'Add', 'removed':'Remove',
+                       'observation':'Update observations for'}[kind] ~ ' ' ~ names %}
+    {% endif %}
+    {% set candidate = '[tracking] ' ~ action %}
+    {% if candidate|length <= 72 and '##[' not in candidate %}
+      {% set summary = candidate %}
+    {% endif %}
+  {% endif %}
+  {{- (summary if summary|length <= 72 else '[tracking] Update ' ~ changes|length ~ ' channels')|plain -}}
+{%- endmacro -%}
+
+{% macro detail(c) -%}
+  {% set parts = [] %}
+  {% if c.kind in ('added', 'removed') %}
+    {% set parts = ['added ' ~ c.after if c.kind == 'added' else 'removed ' ~ c.before] %}
+  {% elif c.old_raw is not none %}
+    {% set parts = ['rebuild within ' ~ c.after ~ ' (' ~ c.old_raw ~ ' -> ' ~ c.new_raw ~ ')'] %}
+  {% elif c.kind == 'version' %}
+    {% set parts = ['version ' ~ c.before ~ ' -> ' ~ c.after] %}
+  {% endif %}
+  {% if c.config_changed %}
+    {% set parts = parts + ['configuration changed'] %}
+  {% endif %}
+  {% if c.old_file != c.new_file %}
+    {% set parts = parts + ['filename ' ~ (c.old_file or 'none') ~ ' -> ' ~ (c.new_file or 'none')] %}
+  {% endif %}
+  {% if c.hash_changed %}
+    {% set parts = parts + ['SHA-256 changed'] %}
+  {% endif %}
+  {% if c.old_vt != c.new_vt %}
+    {% set parts = parts + ['VirusTotal ' ~ (c.old_vt or 'none') ~ ' -> ' ~ (c.new_vt or 'none')] %}
+  {% endif %}
+  {% if not parts and c.size_changed %}
+    {% set parts = ['artifact size changed'] %}
+  {% endif %}
+- {{ c.key|plain }}: {{ (parts|join(', ') or 'candidate list changed')|plain }}
+{%- endmacro -%}
+
+{% if changes %}
+{{ subject() }}
+
+{% for c in changes %}
+{{ detail(c) }}
+{% endfor %}
+{% else %}
+[tracking] Normalize snapshot
+{% endif %}
