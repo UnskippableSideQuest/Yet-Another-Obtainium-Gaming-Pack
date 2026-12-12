@@ -1,0 +1,92 @@
+# SPDX-FileCopyrightText: UnskippableSideQuest
+# SPDX-License-Identifier: GPL-3.0-or-later
+
+name: Prepare published catalog
+description: Pin published data alongside a trusted main checkout.
+outputs:
+  main:
+    description: Tooling revision
+    value: ${{ steps.pin.outputs.main }}
+  tag:
+    description: Latest release tag, empty before first publication
+    value: ${{ steps.pin.outputs.tag }}
+  release:
+    description: Published catalog commit
+    value: ${{ steps.pin.outputs.release }}
+  state:
+    description: Tracking commit, empty for an absent branch
+    value: ${{ steps.pin.outputs.state }}
+runs:
+  using: composite
+  steps:
+    - id: pin
+      shell: bash
+      env:
+        GH_TOKEN: ${{ github.token }}
+      run: |
+        repo="repos/$GITHUB_REPOSITORY"
+        response="$RUNNER_TEMP/latest-response"
+        if ! gh api --include "$repo/releases/latest" > "$response" 2>/dev/null; then
+          if ! head -1 "$response" | grep -Eq '^HTTP/[0-9.]+ 404([[:space:]]|$)'; then
+            echo "::error::Cannot query releases/latest. Check repository access and API limits."
+            exit 1
+          fi
+          if ! gh api --paginate --slurp "$repo/releases" 2>/dev/null | jq -es '
+            length == 1 and (.[0] | type == "array" and length > 0 and
+              all(.[]; type == "array" and all(.[];
+                (.draft | type == "boolean") and (.prerelease | type == "boolean")
+                and (.draft or .prerelease))))
+          ' >/dev/null 2>&1; then
+            echo "::error::Cannot confirm the absence of a published release."
+            exit 1
+          fi
+          echo "::notice::No published release yet."
+          exit 0
+        fi
+        if ! tag=$(sed '1,/^\r*$/d' "$response" | jq -ers '
+          select(length == 1) | .[0] | select(.draft == false and .prerelease == false) |
+          .tag_name | select(test("^v[0-9]{4}\\.([1-9]|1[0-2])\\.(0|[1-9][0-9]*)\\z"))
+        ' 2>/dev/null); then
+          echo "::error::Invalid published release metadata."
+          exit 1
+        fi
+        remote_git() {
+          git -c 'credential.helper=!gh auth git-credential' "$@"
+        }
+        main=$(git rev-parse HEAD)
+        remote_git fetch -q --no-tags --depth=1 origin "refs/tags/$tag"
+        release=$(git rev-parse --verify 'FETCH_HEAD^{commit}')
+        data="$RUNNER_TEMP/published"
+        mkdir "$data"
+        # Archive attributes must not hide a project or rewrite its contents.
+        git ls-tree -r "$release" -- catalog/ > "$data/tree"
+        # An empty record ends the list. A failed read must stop the step.
+        echo >> "$data/tree"
+        git archive "$release" -- catalog/ | tar -xf - -C "$data"
+        test -d "$data/catalog" && test ! -L "$data/catalog" || exit 1
+        while true; do
+          read -r mode type blob file
+          [[ -n $mode ]] || break
+          [[ $mode =~ ^100(644|755)$ && $type == blob && $file =~ ^catalog/[a-z0-9-]+\.json$ ]]
+          test -f "$data/$file" && test ! -L "$data/$file" || exit 1
+          actual=$(git hash-object --no-filters "$data/$file")
+          test "$actual" = "$blob"
+        done < "$data/tree"
+
+        ref=$(remote_git ls-remote origin refs/heads/tracking)
+        state=
+        if [ -n "$ref" ]; then
+          state=${ref%%[[:space:]]*}
+          remote_git fetch -q --no-tags --depth=1 origin refs/heads/tracking
+          revision=$(git rev-parse --verify FETCH_HEAD)
+          test "$revision" = "$state"
+          tree=$(git ls-tree "$state")
+          [[ $tree =~ ^100(644|755)[[:space:]]blob[[:space:]][0-9a-f]+[[:space:]]tracking\.json$ ]]
+          git cat-file blob "$state:tracking.json" > "$data/tracking.json"
+        fi
+        {
+          echo "main=$main"
+          echo "tag=$tag"
+          echo "release=$release"
+          echo "state=$state"
+        } >> "$GITHUB_OUTPUT"
