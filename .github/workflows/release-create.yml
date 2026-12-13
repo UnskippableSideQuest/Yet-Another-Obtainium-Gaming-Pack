@@ -1,0 +1,420 @@
+# SPDX-FileCopyrightText: UnskippableSideQuest
+# SPDX-License-Identifier: GPL-3.0-or-later
+
+name: Create release
+
+on:
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: Publish the release. Leave unchecked for a dry run.
+        type: boolean
+        default: false
+      force:
+        description: Force publication even if nothing has changed.
+        type: boolean
+        default: false
+
+permissions: {}
+
+# Serialize publication and all README updates.
+concurrency:
+  group: writes
+  queue: max
+
+jobs:
+  prepare:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-26.04
+    environment: {name: production, deployment: false}
+    permissions:
+      contents: read
+      pull-requests: read
+    outputs:
+      tag: ${{ steps.version.outputs.tag }}
+      sha: ${{ steps.revision.outputs.sha }}
+      baseline: ${{ steps.baseline.outputs.fingerprint }}
+      eligible: ${{ steps.compare.outputs.eligible }}
+      release-artifact: ${{ steps.release-artifact.outputs.artifact-id }}
+      catalog-artifact: ${{ steps.catalog-artifact.outputs.artifact-id }}
+    steps:
+      # A queued run checks out main when this job starts.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: refs/heads/main
+          fetch-depth: 0
+          fetch-tags: true
+          persist-credentials: false
+      - id: revision
+        run: |
+          sha=$(git rev-parse HEAD)
+          [[ $sha =~ ^[0-9a-f]{64}$ ]]
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+      - uses: ./.github/actions/setup-yard
+        with:
+          repository: ${{ secrets.YARD_REPOSITORY }}
+          token: ${{ secrets.YARD_TOKEN }}
+          tag: ${{ vars.YARD_TAG }}
+      - uses: ./.github/actions/validate
+      # Repeat this read in publish without executing code from the checkout.
+      - &baseline
+        name: Verify the latest published release
+        id: baseline
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          repo="repos/$GITHUB_REPOSITORY"
+          latest="$RUNNER_TEMP/latest.json"
+          baseline="$RUNNER_TEMP/baseline.json"
+          previous=
+          response="$RUNNER_TEMP/latest-response"
+          if gh api --include "$repo/releases/latest" > "$response" 2>/dev/null; then
+            head -1 "$response" | grep -Eq '^HTTP/[0-9.]+ 200([[:space:]]|$)'
+            sed '1,/^\r*$/d' "$response" > "$latest"
+            if ! previous=$(jq -ers '
+              select(length == 1) | .[0] |
+              select(.draft == false and .prerelease == false and
+                (.id | type == "number" and . > 0 and . == floor) and
+                (.assets | type == "array" and all(.[]; .name | type == "string" and length > 0))) |
+              .tag_name | select(test("^v[0-9]{4}\\.([1-9]|1[0-2])\\.(0|[1-9][0-9]*)\\z"))
+            ' "$latest" 2>/dev/null); then
+              echo "::error::Invalid latest release metadata or CalVer tag."
+              exit 1
+            fi
+            if ! ref=$(git -c 'credential.helper=!gh auth git-credential' ls-remote \
+                --exit-code --refs --tags origin "refs/tags/$previous" 2>/dev/null | cut -f1) \
+                || ! [[ $ref =~ ^[0-9a-f]{64}$ ]]; then
+              echo "::error::Cannot verify the published tag $previous."
+              exit 1
+            fi
+            # Only JSON assets are packs. Ignore volatile download counts.
+            jq -cS --arg ref "$ref" '{id, tag_name, ref: $ref,
+              assets: [.assets[] | select(.name | endswith(".json")) | {name, digest}]
+                | sort_by(.name)}' "$latest" > "$baseline"
+          else
+            if ! head -1 "$response" | grep -Eq '^HTTP/[0-9.]+ 404([[:space:]]|$)'; then
+              echo "::error::Cannot query releases/latest. Check repository access and API limits."
+              exit 1
+            fi
+            if ! gh api --paginate --slurp "$repo/releases" 2>/dev/null | jq -es '
+              length == 1 and (.[0] | type == "array" and length > 0 and
+                all(.[]; type == "array" and all(.[];
+                  (.draft | type == "boolean") and (.prerelease | type == "boolean")
+                  and (.draft or .prerelease))))
+            ' >/dev/null 2>&1; then
+              echo "::error::Cannot confirm the absence of a published release."
+              exit 1
+            fi
+            echo null > "$baseline"
+          fi
+          fingerprint=$(sha256sum "$baseline" | cut -d' ' -f1)
+          echo "fingerprint=$fingerprint" >> "$GITHUB_OUTPUT"
+          echo "previous=$previous" >> "$GITHUB_OUTPUT"
+      - id: version
+        run: |
+          set +x
+          tag=$(yard release-next-tag 2>/dev/null) || exit $?
+          [[ $tag =~ ^v[0-9]{4}\.([1-9]|1[0-2])\.(0|[1-9][0-9]*)$ ]]
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+      - name: Collect contributor credits
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PREVIOUS: ${{ steps.baseline.outputs.previous }}
+        run: |
+          # Credit the PR author, or the commit author without a PR. Only
+          # first-parent commits count.
+          # Reserve an empty line for the end of the list so read errors fail.
+          git log --first-parent --diff-merges=first-parent --no-renames \
+            --format='commit %H' --name-only \
+            "${PREVIOUS:+refs/tags/$PREVIOUS..}HEAD" -- catalog/ | sed '/^$/d' > "$RUNNER_TEMP/changes"
+          echo >> "$RUNNER_TEMP/changes"
+          credits="$RUNNER_TEMP/credits.tsv"
+          : > "$credits"
+          account='def account:
+            if . == null then ""
+            elif type != "object" or (.login | type != "string" or length == 0 or test("[[:cntrl:]]"))
+              or (.type | type != "string" or length == 0) then error("invalid account")
+            elif .type == "Bot" or (.login | endswith("[bot]")) then ""
+            else .login end;'
+          login=
+          while true; do
+            IFS= read -r line
+            case "$line" in
+              "commit "*)
+                repo="repos/$GITHUB_REPOSITORY/commits/${line#commit }"
+                if ! pull=$(gh api --paginate --slurp "$repo/pulls" 2>/dev/null | jq -ers "$account"'
+                    select(length == 1) | .[0]
+                    | select(type == "array" and length > 0 and all(.[]; type == "array"))
+                    | [.[][] | if type == "object" and has("user") and has("merged_at")
+                        and (.number | type == "number")
+                        and (.merged_at == null or (.merged_at | type == "string" and length > 0))
+                      then .user |= account else error("invalid pull request") end]
+                    | map(select(.merged_at != null)) | first
+                    | if . then "\(.number)\t\(.user)" else "" end' 2>/dev/null); then
+                  echo "::error::Cannot read pull requests for a catalog commit."
+                  exit 1
+                fi
+                IFS=$'\t' read -r pr login <<< "$pull"
+                if [[ -z $pr ]] && ! login=$(gh api "$repo" 2>/dev/null | jq -ers "$account"'
+                    select(length == 1) | .[0] | select(type == "object" and has("author"))
+                    | .author | if . == {} then "" else account end' 2>/dev/null); then
+                  echo "::error::Cannot read the author of a catalog commit."
+                  exit 1
+                fi
+                ;;
+              "") break ;;
+              *) [ -z "$login" ] || printf '%s\t%s\t%s\n' "$login" "$pr" "$line" >> "$credits" ;;
+            esac
+          done < "$RUNNER_TEMP/changes"
+      - name: Prepare the release files
+        env:
+          TAG: ${{ steps.version.outputs.tag }}
+        run: |
+          set +x
+          yard --diagnostics-fd 3 release-prepare --repository "$GITHUB_REPOSITORY" \
+            --version "$TAG" --baseline "$RUNNER_TEMP/baseline.json" \
+            --output "$RUNNER_TEMP/release" --credits "$RUNNER_TEMP/credits.tsv" \
+            3>&2 2>/dev/null > "$YARD_TEMP/flags"
+      # Validation already normalized a copy for the writer.
+      - &files
+        name: Verify the prepared files
+        shell: bash
+        run: |
+          export LC_ALL=C
+          shopt -s nullglob dotglob
+          release="$RUNNER_TEMP/release"
+          normalized="$RUNNER_TEMP/normalized/catalog"
+          for dir in "$release" "$normalized" catalog; do
+            [[ -d $dir && ! -L $dir ]]
+            for file in "$dir"/*; do
+              links=$(stat -c %h "$file")
+              [[ -f $file && ! -L $file && -s $file && $links == 1 ]]
+            done
+          done
+          # Normalization preserves every filename in the validated checkout.
+          prepared=("$normalized"/*)
+          originals=(catalog/*)
+          [[ ${#originals[@]} -gt 0 && ${#prepared[@]} == "${#originals[@]}" ]]
+          for file in "${originals[@]}"; do
+            [[ $file =~ ^catalog/[a-z0-9]+(-[a-z0-9]+)*\.json$ && -f $normalized/${file##*/} ]]
+          done
+          cd "$release"
+          files=(*)
+          [[ -f release-notes.md && -f SHA256SUMS && ${#files[@]} == 4 ]]
+          sha256sum obtainium-gaming-pack-full.json obtainium-gaming-pack-standard.json | cmp -s - SHA256SUMS
+      - name: Compare and summarize
+        id: compare
+        shell: bash
+        env:
+          TAG: ${{ steps.version.outputs.tag }}
+          PREVIOUS: ${{ steps.baseline.outputs.previous }}
+          PUBLISH: ${{ inputs.publish }}
+          FORCE: ${{ inputs.force }}
+        run: |
+          flags="$YARD_TEMP/flags"
+          # Round-trip the compact output to reject duplicate keys and extra bytes.
+          if ! jq -ces 'select(length == 1) | .[0] |
+              select(keys == ["catalogChanged","packsChanged"] and all(.[]; type == "boolean"))' \
+              "$flags" 2>/dev/null | cmp -s - "$flags"; then
+            echo "::error::Invalid release comparison output."
+            exit 1
+          fi
+          eligible=$(jq -r --argjson force "$FORCE" '$force or .catalogChanged or .packsChanged' "$flags")
+          {
+            echo "## Release candidate $TAG"
+            echo
+            if [[ $PUBLISH == true ]]; then
+              echo "Publication requested."
+            else
+              echo "Dry run. Nothing will be published."
+            fi
+            echo
+            echo "Previous release: ${PREVIOUS:-None (first publication)}"
+            echo
+            echo "| Component | Changed |"
+            echo "|---|---|"
+            jq -r '"| Catalog | \(.catalogChanged) |", "| Packs | \(.packsChanged) |"' "$flags"
+            echo
+            if [[ $FORCE == true ]]; then
+              echo "Eligible by explicit force."
+            elif [[ $eligible == true ]]; then
+              echo "Eligible for publication."
+            else
+              echo "No changes to publish."
+            fi
+            echo
+            echo "Files the publication normalizes:"
+            echo
+            changed=$(diff -rq catalog "$RUNNER_TEMP/normalized/catalog" || [[ $? == 1 ]])
+            # shellcheck disable=SC2016 # The backticks are Markdown.
+            sed -E 's|^Files (catalog/[^ ]+) and .*|- `\1`|' <<< "${changed:-None.}"
+            echo
+            echo "## Release notes preview"
+            echo
+            cat "$RUNNER_TEMP/release/release-notes.md"
+          } >> "$GITHUB_STEP_SUMMARY"
+          echo "eligible=$eligible" >> "$GITHUB_OUTPUT"
+      # Each attempt uploads its own artifacts. A rerun of publish downloads
+      # them by ID and applies what this preparation built.
+      - id: release-artifact
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: release-${{ github.run_attempt }}
+          path: |
+            ${{ runner.temp }}/release/obtainium-gaming-pack-full.json
+            ${{ runner.temp }}/release/obtainium-gaming-pack-standard.json
+            ${{ runner.temp }}/release/SHA256SUMS
+            ${{ runner.temp }}/release/release-notes.md
+          if-no-files-found: error
+      - id: catalog-artifact
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: normalized-catalog-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/normalized/catalog/*.json
+          if-no-files-found: error
+      - name: Remove temporary installation
+        if: always() && env.YARD_TEMP != ''
+        run: rm -rf -- "$YARD_TEMP" >/dev/null 2>&1 || true
+
+  publish:
+    needs: prepare
+    if: inputs.publish && needs.prepare.outputs.eligible == 'true'
+    runs-on: ubuntu-26.04
+    permissions:
+      contents: write
+    env:
+      SHA: ${{ needs.prepare.outputs.sha }}
+      TAG: ${{ needs.prepare.outputs.tag }}
+    steps:
+      - name: Require immutable preparation outputs
+        env:
+          RELEASE: ${{ needs.prepare.outputs.release-artifact }}
+          CATALOG: ${{ needs.prepare.outputs.catalog-artifact }}
+        run: |
+          [[ $RELEASE =~ ^[1-9][0-9]*$ && $CATALOG =~ ^[1-9][0-9]*$ ]]
+          [[ $SHA =~ ^[0-9a-f]{64}$ ]]
+          [[ $TAG =~ ^v[0-9]{4}\.([1-9]|1[0-2])\.(0|[1-9][0-9]*)$ ]]
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ needs.prepare.outputs.sha }}
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          artifact-ids: ${{ needs.prepare.outputs.release-artifact }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/release
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          artifact-ids: ${{ needs.prepare.outputs.catalog-artifact }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/normalized/catalog
+      - *files
+      - *baseline
+      - name: Check that main and the tag are unchanged
+        shell: bash
+        env:
+          EXPECTED: ${{ needs.prepare.outputs.baseline }}
+          CURRENT: ${{ steps.baseline.outputs.fingerprint }}
+        run: |
+          if [ -z "$CURRENT" ] || [ "$CURRENT" != "$EXPECTED" ]; then
+            echo "::error::The published release changed after preparation."
+            exit 1
+          fi
+          head=$(git rev-parse HEAD)
+          test "$head" = "$SHA"
+          main=$(git ls-remote --exit-code origin refs/heads/main | cut -f1)
+          if [ "$main" != "$SHA" ]; then
+            echo "::error::main moved after the release was prepared"
+            exit 1
+          fi
+          if git ls-remote --exit-code --tags origin "refs/tags/$TAG" > /dev/null; then
+            echo "::error::release tag $TAG already exists"
+            exit 1
+          elif [ "$?" != 2 ]; then
+            echo "::error::Cannot verify availability of release tag $TAG."
+            exit 1
+          fi
+      - name: Commit the normalized catalog
+        run: |
+          cp "$RUNNER_TEMP"/normalized/catalog/*.json catalog/
+          if git diff --quiet -- catalog/; then
+            exit 0
+          else
+            [[ $? == 1 ]] || exit 1
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            printf '[release] Normalize catalog for %s\n' "$TAG" > "$RUNNER_TEMP/release-message"
+            git commit -F "$RUNNER_TEMP/release-message" -- catalog/
+          fi
+      # main is pushed only with a normalization commit. A release that only
+      # needs the tag is not blocked by a new commit on main.
+      - name: Push main and the tag
+        id: push
+        run: |
+          refs=("HEAD:refs/tags/$TAG")
+          head=$(git rev-parse HEAD)
+          if [ "$head" != "$SHA" ]; then
+            refs+=("HEAD:refs/heads/main")
+          fi
+          git push --atomic --porcelain --force-with-lease="refs/tags/$TAG:" \
+            --force-with-lease="refs/heads/main:$SHA" origin "${refs[@]}" > "$RUNNER_TEMP/push"
+          # An already existing tag on the same commit is a no-op, not a new tag.
+          grep -q '^\*' "$RUNNER_TEMP/push"
+      - name: Publish the release
+        working-directory: ${{ runner.temp }}/release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$TAG" \
+            --repo "$GITHUB_REPOSITORY" \
+            --verify-tag \
+            --title "Yet Another Obtainium Gaming Pack - $TAG" \
+            --notes-file release-notes.md \
+            obtainium-gaming-pack-standard.json obtainium-gaming-pack-full.json >/dev/null 2>&1
+      # A tag without a release would still consume a version number.
+      # Releases and drafts are left for manual recovery.
+      - name: Free the tag of a failed publication
+        if: failure() && steps.push.outcome == 'success'
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          pushed=$(git rev-parse HEAD)
+          manual="Check the releases by hand. Keep $TAG if its release is published. Otherwise delete any draft for $TAG and the tag pushed at $pushed. Select 'Run workflow' in GitHub Actions to start a new run from main."
+          if ! drafts=$(gh api --paginate --slurp "repos/$GITHUB_REPOSITORY/releases" 2>/dev/null |
+              jq -rs --arg tag "$TAG" '
+                if length == 1 and (.[0] | type == "array" and length > 0 and
+                  all(.[]; type == "array" and all(.[];
+                    (.tag_name | type == "string" and length > 0) and (.draft | type == "boolean"))))
+                then .[0][][] | select(.tag_name == $tag) | .draft
+                else error("Invalid release list") end' 2>/dev/null); then
+            echo "::error::cannot list the releases. $manual"
+            exit 1
+          fi
+          if grep -qx false <<< "$drafts"; then
+            echo "::warning::$TAG was published despite the error. Check that it has both JSON files and do not publish it again."
+            exit 0
+          fi
+          if [ -n "$drafts" ]; then
+            echo "::error::a draft release exists for $TAG. $manual"
+            exit 1
+          fi
+          if ! git push --force-with-lease="refs/tags/$TAG:$pushed" origin ":refs/tags/$TAG"; then
+            echo "::error::cannot delete $TAG, which no longer points to $pushed. $manual"
+            exit 1
+          fi
+          echo "::error::$TAG was not published, so its tag was deleted. Select 'Run workflow' in GitHub Actions to start a new run from main."
+          exit 1
+
+  # Only the reusable workflow writes the README.
+  readme:
+    needs: publish
+    permissions:
+      contents: write
+    uses: ./.github/workflows/readme-generate.yml
+    with:
+      origin: release
+    secrets:
+      YARD_REPOSITORY: ${{ secrets.YARD_REPOSITORY }}
+      YARD_TOKEN: ${{ secrets.YARD_TOKEN }}
