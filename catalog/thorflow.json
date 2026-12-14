@@ -1,0 +1,30 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "thorflow",
+  "name": "ThorFlow",
+  "author": "demented.framework",
+  "description": "Frame generation add-on for Asterwake and other apps that load Lossless.dll, tested on the AYN Thor",
+  "category": "addons",
+  "homepage": "https://gitlab.com/demented.framework/thorflow",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "dll",
+      "mode": "analyze",
+      "url": "https://gitlab.com/api/v4/projects/90496467/releases/permalink/latest",
+      "packs": ["full"],
+      "notes": {
+        "resolution": "Read the tag from GitLab's latest release because the DLL filename contains no version."
+      },
+      "obtainium": {
+        "overrideSource": "HTML",
+        "customLinkFilterRegex": "/Lossless\\.dll$",
+        "matchLinksOutsideATags": true,
+        "versionExtractionRegEx": "\"tag_name\":\\s*\"v([^\"]+)\"",
+        "matchGroupToUse": "$1",
+        "versionExtractWholePage": true,
+        "trackOnly": true
+      }
+    }
+  }
+}
