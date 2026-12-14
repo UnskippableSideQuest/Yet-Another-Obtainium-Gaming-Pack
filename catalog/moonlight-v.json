@@ -1,0 +1,28 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "moonlight-v",
+  "name": "Moonlight V+",
+  "author": "qiin2333",
+  "description": "Fork of the Moonlight game streaming client with customizable touch controls and per-game streaming profiles",
+  "category": "streaming",
+  "homepage": "https://github.com/qiin2333/moonlight-vplus",
+  "notes": {
+    "resolution": "Follow the stable release marked Latest on GitHub and strip the leading v from its tag to match the Android version name."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.limelight.qiin",
+      "url": "https://github.com/qiin2333/moonlight-vplus",
+      "packs": ["standard", "full"],
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
