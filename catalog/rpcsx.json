@@ -1,0 +1,47 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "rpcsx",
+  "name": "RPCSX",
+  "author": "RPCSX",
+  "description": "Experimental Sony PlayStation 3 emulator for Android",
+  "category": "emulator",
+  "tags": ["ps3"],
+  "homepage": "https://github.com/RPCSX/rpcsx-ui-android",
+  "notes": {
+    "general": "RPCSX updates the Android UI and the emulation core separately. Both APK channels download the PS3 core in the app.",
+    "resolution": "Follow GitHub Latest and select rpcsx-release.apk as the in-app updater does. Strip the leading v to match the Android version name and keep the commit hash on development builds."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "net.rpcsx",
+      "url": "https://github.com/RPCSX/rpcsx-ui-android",
+      "packs": ["standard", "full"],
+      "preferred": true,
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "apkFilterRegEx": "^rpcsx-release\\.apk$",
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    },
+    "development": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "net.rpcsx",
+      "url": "https://github.com/RPCSX/rpcsx-ui-android-build",
+      "packs": ["full"],
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "apkFilterRegEx": "^rpcsx-release\\.apk$",
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
