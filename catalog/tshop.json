@@ -1,0 +1,29 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "tshop",
+  "name": "tShop",
+  "author": "tshop-app",
+  "description": "Curated store for homebrew games, emulators and utilities on the AYN Thor and other Android handhelds",
+  "category": "tools",
+  "tags": ["ayn-thor"],
+  "homepage": "https://tshop.dev/",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "dev.anais.tshop",
+      "url": "https://github.com/tshop-app/tshop",
+      "packs": ["standard", "full"],
+      "notes": {
+        "resolution": "Fall back to the previous release with an APK because tShop uploads the APK after publishing the release. Strip the leading v to match the Android version name."
+      },
+      "obtainium": {
+        "fallbackToOlderReleases": true,
+        "verifyLatestTag": true,
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
