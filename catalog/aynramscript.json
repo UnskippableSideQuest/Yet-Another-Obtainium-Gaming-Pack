@@ -1,0 +1,27 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "aynramscript",
+  "name": "AynRamScript",
+  "author": "asa07-salihg",
+  "description": "Memory management script for AYN and Retroid handhelds that helps prevent games from closing during loading screens",
+  "category": "tools",
+  "tags": ["ayn"],
+  "homepage": "https://github.com/asa07-salihg/AynRamScript",
+  "notes": {
+    "resolution": "All RAM profiles ship together in the same release. Preselect the ZIP that detects the device's RAM for manual downloads."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "zip",
+      "mode": "analyze",
+      "url": "https://github.com/asa07-salihg/AynRamScript",
+      "packs": ["full"],
+      "obtainium": {
+        "verifyLatestTag": true,
+        "apkFilterRegEx": "^AynRamScript-auto\\.zip$",
+        "trackOnly": true
+      }
+    }
+  }
+}
