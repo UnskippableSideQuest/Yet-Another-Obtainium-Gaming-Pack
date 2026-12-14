@@ -1,0 +1,30 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "azahar",
+  "name": "Azahar",
+  "author": "azahar-emu",
+  "description": "Nintendo 3DS emulator",
+  "category": "emulator",
+  "tags": ["3ds", "new-3ds", "dual-screen"],
+  "homepage": "https://azahar-emu.org/",
+  "notes": {
+    "resolution": "Azahar distributes the Vanilla APK for direct installation. Its Android version name appends -vanilla to the release tag."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "org.azahar_emu.azahar",
+      "url": "https://github.com/azahar-emu/azahar",
+      "packs": ["standard", "full"],
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "apkFilterRegEx": "^azahar-android-vanilla-.+\\.apk$",
+        "versionExtractionRegEx": "^(.+)$",
+        "matchGroupToUse": "$1-vanilla"
+      }
+    }
+  }
+}
