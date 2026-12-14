@@ -1,0 +1,32 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "scummvm",
+  "name": "ScummVM",
+  "author": "ScummVM Team",
+  "description": "Game engine interpreter for classic graphical adventures and role-playing games",
+  "category": "recomps",
+  "tags": ["pc"],
+  "homepage": "https://www.scummvm.org/",
+  "notes": {
+    "resolution": "The main channel targets ARM64 because Obtainium's HTML source selects a single download before device architecture filtering."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "org.scummvm.scummvm",
+      "url": "https://www.scummvm.org/downloads/",
+      "packs": ["standard", "full"],
+      "notes": {
+        "resolution": "Use the APK filename for the version because Android updates can appear in an older release directory."
+      },
+      "obtainium": {
+        "overrideSource": "HTML",
+        "customLinkFilterRegex": "/scummvm-\\d+\\.\\d+\\.\\d+-android-arm64-v8a\\.apk$",
+        "versionExtractionRegEx": "/scummvm-([\\d.]+)-android-",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
