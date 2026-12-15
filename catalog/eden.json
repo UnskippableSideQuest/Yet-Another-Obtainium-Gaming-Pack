@@ -1,0 +1,47 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "eden",
+  "name": "Eden",
+  "author": "eden-emu",
+  "description": "Nintendo Switch emulator",
+  "category": "emulator",
+  "tags": ["switch"],
+  "homepage": "https://eden-emu.dev/",
+  "notes": {
+    "resolution": "Eden recommends the Standard APK for most Android devices. Use the release tag from its download URL because the APK versionName is a build hash."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "dev.eden.eden_emulator",
+      "url": "https://stable.eden-emu.dev/latest/release.json",
+      "packs": ["standard", "full"],
+      "obtainium": {
+        "overrideSource": "HTML",
+        "customLinkFilterRegex": "^https://stable\\.eden-emu\\.dev/v[^/]+/Eden-Android-[^/]+-standard\\.apk$",
+        "matchLinksOutsideATags": true,
+        "versionExtractionRegEx": "/v([^/]+)/Eden-Android-[^/]+-standard\\.apk$",
+        "matchGroupToUse": "$1",
+        "versionDetection": false
+      }
+    },
+    "nightly": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "dev.eden.eden_emulator.nightly",
+      "url": "https://nightly.eden-emu.dev/latest/release.json",
+      "packs": ["standard", "full"],
+      "obtainium": {
+        "overrideSource": "HTML",
+        "customLinkFilterRegex": "^https://nightly\\.eden-emu\\.dev/v[^/]+/Eden-Android-[^/]+-standard\\.apk$",
+        "matchLinksOutsideATags": true,
+        "versionExtractionRegEx": "/v([^/]+)/Eden-Android-[^/]+-standard\\.apk$",
+        "matchGroupToUse": "$1",
+        "versionDetection": false
+      }
+    }
+  }
+}
