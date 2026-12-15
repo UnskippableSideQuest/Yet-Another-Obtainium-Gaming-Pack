@@ -1,0 +1,23 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "pico-8",
+  "name": "PICO-8 Android",
+  "author": "Macs75",
+  "description": "Android frontend for PICO-8. Requires your own copy of the Raspberry Pi version of PICO-8.",
+  "category": "frontend",
+  "homepage": "https://github.com/Macs75/pico8-android",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "io.wip.pico8",
+      "url": "https://github.com/Macs75/pico8-android",
+      "packs": ["standard", "full"],
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true
+      }
+    }
+  }
+}
