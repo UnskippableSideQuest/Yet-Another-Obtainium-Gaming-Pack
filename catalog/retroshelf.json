@@ -1,0 +1,26 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "retroshelf",
+  "name": "retroshelf",
+  "author": "retroshelf-org",
+  "description": "Tracks play time in Android games and emulators and syncs sessions to your retroshelf collection",
+  "category": "tools",
+  "homepage": "https://www.retroshelf.org/help/plugins/android",
+  "notes": {
+    "resolution": "Follow the release marked Latest on GitHub."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "org.retroshelf.app",
+      "url": "https://github.com/retroshelf-org/android",
+      "packs": ["full"],
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true
+      }
+    }
+  }
+}
