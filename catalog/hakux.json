@@ -1,0 +1,24 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "hakux",
+  "name": "hakuX",
+  "author": "rfandango",
+  "description": "Original Xbox emulator for Android, optimized for Adreno GPUs",
+  "category": "emulator",
+  "tags": ["xbox"],
+  "homepage": "https://github.com/rfandango/hakuX",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.rfandango.haku_x",
+      "url": "https://github.com/rfandango/hakuX",
+      "packs": ["standard", "full"],
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true
+      }
+    }
+  }
+}
