@@ -1,0 +1,26 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "panvk-kbase",
+  "name": "PanVK Kbase",
+  "author": "zenithblue-oss",
+  "description": "Mesa PanVK Vulkan driver for Arm Mali GPUs using the Android kbase kernel driver",
+  "category": "drivers",
+  "tags": ["mali"],
+  "homepage": "https://github.com/zenithblue-oss/panvk-kbase-android",
+  "notes": {
+    "resolution": "Preselect the Android adpkg ZIP. The EMULATOR ZIP targets glibc and the other ZIPs target specific launchers."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "zip",
+      "mode": "analyze",
+      "url": "https://github.com/zenithblue-oss/panvk-kbase-android",
+      "packs": ["full"],
+      "obtainium": {
+        "apkFilterRegEx": "\\.adpkg\\.zip$",
+        "trackOnly": true
+      }
+    }
+  }
+}
