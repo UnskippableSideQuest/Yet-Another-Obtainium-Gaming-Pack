@@ -1,0 +1,29 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "chdroid",
+  "name": "CHDroid",
+  "author": "Ottavio97",
+  "description": "Converts disc images to CHD and extracts, repacks and verifies CHD files",
+  "category": "tools",
+  "homepage": "https://github.com/Ottavio97/CHDroid",
+  "notes": {
+    "resolution": "Keep all APK architectures and exclude SHA-1 files. Strip the leading v to match the Android version name."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "it.ottaviomiele.chd",
+      "url": "https://github.com/Ottavio97/CHDroid",
+      "packs": ["full"],
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "apkFilterRegEx": "\\.apk$",
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
