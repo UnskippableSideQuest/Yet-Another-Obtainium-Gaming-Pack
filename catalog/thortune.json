@@ -1,0 +1,29 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "thortune",
+  "name": "ThorTune",
+  "author": "androosio",
+  "description": "Controls JamesDSP audio processing and screen saturation on the AYN Thor from either display",
+  "category": "tools",
+  "tags": ["ayn-thor", "dual-screen"],
+  "homepage": "https://github.com/androosio/thortune",
+  "notes": {
+    "resolution": "Follow the release marked Latest on GitHub. Strip the leading v to match the Android version name."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.androosio.thortune",
+      "url": "https://github.com/androosio/thortune",
+      "packs": ["full"],
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
