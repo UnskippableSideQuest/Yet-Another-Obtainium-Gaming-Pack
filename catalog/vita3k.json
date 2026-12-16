@@ -1,0 +1,29 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "vita3k",
+  "name": "Vita3K",
+  "author": "Vita3K",
+  "description": "Sony PlayStation Vita emulator",
+  "category": "emulator",
+  "tags": ["psvita"],
+  "homepage": "https://vita3k.org/",
+  "notes": {
+    "general": "Vita3K publishes the same Android APK under a numbered tag in Vita3K-builds and the continuous tag in the main repository.",
+    "resolution": "Track the numbered release tag because successive builds can share the same Android version name and code."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "org.vita3k.emulator",
+      "url": "https://github.com/Vita3K/Vita3K-builds",
+      "packs": ["standard", "full"],
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "versionDetection": false
+      }
+    }
+  }
+}
