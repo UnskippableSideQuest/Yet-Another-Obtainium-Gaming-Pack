@@ -1,0 +1,29 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "thor-guard",
+  "name": "Thor Guard",
+  "author": "iReported504",
+  "description": "Manages memory across both AYN Thor screens, limits CPU frequency and adjusts speaker audio",
+  "category": "tools",
+  "tags": ["ayn-thor", "dual-screen"],
+  "homepage": "https://github.com/iReported504/ayn-thor-guard",
+  "notes": {
+    "resolution": "Follow the release marked Latest on GitHub. Strip the leading v to match the Android version name."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.thorguard.app",
+      "url": "https://github.com/iReported504/ayn-thor-guard",
+      "packs": ["full"],
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
