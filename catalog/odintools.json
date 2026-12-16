@@ -1,0 +1,27 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "odintools",
+  "name": "OdinTools",
+  "author": "langerhans",
+  "description": "Customizes controls, performance profiles, fan modes and display saturation on the AYN Odin 2",
+  "category": "tools",
+  "tags": ["ayn-odin"],
+  "homepage": "https://github.com/langerhans/OdinTools",
+  "notes": {
+    "resolution": "Follow the release marked Latest on GitHub."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "de.langerhans.odintools",
+      "url": "https://github.com/langerhans/OdinTools",
+      "packs": ["full"],
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true
+      }
+    }
+  }
+}
