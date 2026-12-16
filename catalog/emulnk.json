@@ -1,0 +1,29 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "emulnk",
+  "name": "EmuLnk",
+  "author": "EmuLnk",
+  "description": "Displays live emulator data on a second screen or in overlays while you play",
+  "category": "addons",
+  "tags": ["dual-screen"],
+  "homepage": "https://github.com/EmuLnk/emulnk",
+  "notes": {
+    "resolution": "EmuLnk publishes its main builds as prereleases and enables them in its official Obtainium link. Strip the leading v to match the Android version name."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.emulnk",
+      "url": "https://github.com/EmuLnk/emulnk",
+      "packs": ["full"],
+      "obtainium": {
+        "includePrereleases": true,
+        "fallbackToOlderReleases": false,
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
