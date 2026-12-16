@@ -1,0 +1,30 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "gamehub-lite",
+  "name": "GameHub Lite",
+  "author": "Producdevity",
+  "description": "Lightweight community version of GameHub for running PC games on Android with offline support",
+  "category": "pc-gaming",
+  "tags": ["windows"],
+  "homepage": "https://github.com/Producdevity/gamehub-lite",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "gamehub.lite",
+      "url": "https://github.com/Producdevity/gamehub-lite",
+      "packs": ["standard", "full"],
+      "notes": {
+        "resolution": "Only the base APK uses gamehub.lite. The other variants use benchmark or game package IDs to trigger device performance profiles."
+      },
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "apkFilterRegEx": "^GameHub-Lite-v[0-9]+(?:\\.[0-9]+)+\\.apk$",
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
