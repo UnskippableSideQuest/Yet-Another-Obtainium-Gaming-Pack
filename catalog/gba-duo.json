@@ -1,0 +1,24 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "gba-duo",
+  "name": "GBA Duo",
+  "author": "khumam",
+  "description": "Game Boy, Game Boy Color and Game Boy Advance emulator with live maps and stats on a second screen",
+  "category": "emulator",
+  "tags": ["gb", "gbc", "gba", "dual-screen"],
+  "homepage": "https://gbaduo.com/",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.khumam.gbaduo",
+      "url": "https://github.com/khumam/gba-duo",
+      "packs": ["standard", "full"],
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true
+      }
+    }
+  }
+}
