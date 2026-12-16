@@ -1,0 +1,31 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "duckstation",
+  "name": "DuckStation",
+  "author": "Stenzek",
+  "description": "Sony PlayStation emulator (official Android beta)",
+  "category": "emulator",
+  "tags": ["ps"],
+  "homepage": "https://duckstation.org/",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.github.stenzek.duckstation",
+      "url": "https://downloads.duckstation.org/android-testing/",
+      "packs": ["standard", "full"],
+      "notes": {
+        "general": "DuckStation distributes the stable Android build through Google Play. Only the official beta offers direct APK downloads.",
+        "resolution": "The number in each APK filename matches Android's versionCode. The versionName includes a different build number and a Git hash."
+      },
+      "obtainium": {
+        "overrideSource": "HTML",
+        "customLinkFilterRegex": "/downloads/duckstation-[0-9]+\\.apk$",
+        "versionExtractionRegEx": "([0-9]+)\\.apk$",
+        "matchGroupToUse": "$1",
+        "useVersionCodeAsOSVersion": true
+      }
+    }
+  }
+}
