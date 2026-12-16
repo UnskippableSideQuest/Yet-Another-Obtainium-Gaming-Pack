@@ -1,0 +1,30 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "eden-duo",
+  "name": "Eden Duo",
+  "author": "igawa6",
+  "description": "Nintendo Switch emulator based on Eden with interactive maps and menus on a second screen or alongside the game",
+  "category": "emulator",
+  "tags": ["switch", "dual-screen"],
+  "homepage": "https://github.com/igawa6/eden-duo",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "dev.igawa6.edenduo",
+      "url": "https://github.com/igawa6/eden-duo",
+      "packs": ["standard", "full"],
+      "notes": {
+        "resolution": "Eden Duo's updater looks for EdenDuo-*.apk in the latest GitHub release and strips the leading v from the tag, keeping the fourth version number for hotfixes."
+      },
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "apkFilterRegEx": "^EdenDuo-.+\\.apk$",
+        "versionExtractionRegEx": "^[vV]?([0-9].*)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
