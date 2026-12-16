@@ -1,0 +1,30 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "citron-neo",
+  "name": "Citron Neo",
+  "author": "Citron-NEO",
+  "description": "Nintendo Switch emulator",
+  "category": "emulator",
+  "tags": ["switch"],
+  "homepage": "https://git.mythrax-rs.org/Citron-NEO/emulator",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "org.citron.citron_emu",
+      "url": "https://git.mythrax-rs.org/Citron-NEO/emulator",
+      "packs": ["standard", "full"],
+      "notes": {
+        "general": "The stable Android release predates the AYN Thor second-screen panel.",
+        "resolution": "Obtainium uses Codeberg for self-hosted Forgejo repositories. Select the general APK to avoid Snapdragon 8 Elite driver patches on other ARM64 devices and track the release tag because Android's versionName is a commit hash."
+      },
+      "obtainium": {
+        "overrideSource": "Codeberg",
+        "fallbackToOlderReleases": false,
+        "apkFilterRegEx": "^(?:app-mainline-release|citron_stable-[0-9a-f]+-android)\\.apk$",
+        "versionDetection": false
+      }
+    }
+  }
+}
