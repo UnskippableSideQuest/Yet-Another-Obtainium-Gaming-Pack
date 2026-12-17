@@ -1,0 +1,28 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "pxplay",
+  "name": "PXPlay",
+  "author": "streamingdv",
+  "description": "Remote Play client for PS4 and PS5. The standalone APK requires an Android license key.",
+  "category": "streaming",
+  "tags": ["dual-screen"],
+  "homepage": "https://streamingdv.com/",
+  "notes": {
+    "resolution": "Release tags combine PC and Android versions. Use only the Android suffix so PC updates do not trigger an update for the same APK."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "psplay.grill.com",
+      "url": "https://github.com/streamingdv/PSPlay-Application-Hosting",
+      "packs": ["full"],
+      "obtainium": {
+        "verifyLatestTag": true,
+        "versionExtractionRegEx": "_v([0-9]+(?:\\.[0-9]+)+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
