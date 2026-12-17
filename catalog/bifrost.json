@@ -1,0 +1,28 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "bifrost",
+  "name": "Bifrost",
+  "author": "Pollux-MoonBench",
+  "description": "Controls stick LEDs on the AYN Thor, Odin 2 Portal Pro, Retroid Pocket Mini V2 and Pocket 5",
+  "category": "tools",
+  "tags": ["ayn-thor", "dual-screen"],
+  "homepage": "https://github.com/Pollux-MoonBench/Bifrost",
+  "status": "archived",
+  "notes": {
+    "resolution": "Follow the release marked Latest on GitHub."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.moonbench.bifrost",
+      "url": "https://github.com/Pollux-MoonBench/Bifrost",
+      "packs": ["full"],
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true
+      }
+    }
+  }
+}
