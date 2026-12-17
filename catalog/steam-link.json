@@ -1,0 +1,30 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "steam-link",
+  "name": "Steam Link",
+  "author": "Valve",
+  "description": "Streams games from a computer running Steam to an Android device",
+  "category": "streaming",
+  "homepage": "https://store.steampowered.com/remoteplay",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.valvesoftware.steamlink",
+      "url": "https://steamcommunity.com/app/353380/discussions/4/1694922345923309554/",
+      "packs": ["standard", "full"],
+      "notes": {
+        "resolution": "Read the first build number in Valve's patch notes because the APK URL stays the same. Keep all four components because different builds can share the same Android version name."
+      },
+      "obtainium": {
+        "overrideSource": "HTML",
+        "customLinkFilterRegex": "^https://media\\.steampowered\\.com/steamlink/android/latest/steamlink-android\\.apk$",
+        "versionExtractionRegEx": "^.*?Changes in build (\\d+\\.\\d+\\.\\d+\\.\\d+):",
+        "matchGroupToUse": "$1",
+        "versionExtractWholePage": true,
+        "versionDetection": false
+      }
+    }
+  }
+}
