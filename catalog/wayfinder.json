@@ -1,0 +1,29 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "wayfinder",
+  "name": "Wayfinder",
+  "author": "Thor-Wayfinder",
+  "description": "Moves apps between the AYN Thor's screens and customizes controller buttons for each game",
+  "category": "tools",
+  "tags": ["ayn-thor", "dual-screen"],
+  "homepage": "https://github.com/Thor-Wayfinder/thor-wayfinder",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "app.wayfinder",
+      "url": "https://github.com/Thor-Wayfinder/thor-wayfinder",
+      "packs": ["full"],
+      "notes": {
+        "resolution": "Follow the latest stable GitHub release and strip the leading v from the tag to match the Android version name."
+      },
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
