@@ -1,0 +1,55 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "retroarch",
+  "name": "RetroArch",
+  "author": "libretro",
+  "description": "Multi-system emulator and frontend for Libretro cores",
+  "category": "emulator",
+  "tags": ["multi"],
+  "homepage": "https://www.retroarch.com/",
+  "notes": {
+    "resolution": "Only the universal APK uses com.retroarch. The aarch64, ra32 and Quest builds have separate Android package IDs."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.retroarch",
+      "url": "https://buildbot.libretro.com/stable/",
+      "packs": ["standard", "full"],
+      "preferred": true,
+      "obtainium": {
+        "overrideSource": "HTML",
+        "intermediateLink": [
+          {
+            "customLinkFilterRegex": "/stable/\\d+(?:\\.\\d+)+/$"
+          },
+          {
+            "customLinkFilterRegex": "/android/$"
+          }
+        ],
+        "customLinkFilterRegex": "/RetroArch\\.apk$",
+        "versionExtractionRegEx": "/stable/([^/]+)/android/",
+        "matchGroupToUse": "$1_GIT"
+      }
+    },
+    "nightly": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.retroarch",
+      "url": "https://buildbot.libretro.com/nightly/android/",
+      "packs": ["full"],
+      "notes": {
+        "resolution": "Nightly builds reuse the stable versionName. Use the build date in the APK filename to detect updates."
+      },
+      "obtainium": {
+        "overrideSource": "HTML",
+        "customLinkFilterRegex": "/\\d{4}-\\d{2}-\\d{2}-RetroArch\\.apk$",
+        "versionExtractionRegEx": "\\d{4}-\\d{2}-\\d{2}",
+        "versionDetection": false
+      }
+    }
+  }
+}
