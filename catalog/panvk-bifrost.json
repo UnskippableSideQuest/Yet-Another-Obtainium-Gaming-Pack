@@ -1,0 +1,26 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "panvk-bifrost",
+  "name": "PanVK Bifrost",
+  "author": "soulexit",
+  "description": "Vulkan driver for Arm Mali Bifrost GPUs on Android",
+  "category": "drivers",
+  "tags": ["mali"],
+  "homepage": "https://github.com/soulexit/panvk-bifrost-soulexit",
+  "notes": {
+    "resolution": "Preselect the general Android ZIP. The ARMSX2 ZIP packages the same driver under a different name."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "zip",
+      "mode": "analyze",
+      "url": "https://github.com/soulexit/panvk-bifrost-soulexit",
+      "packs": ["full"],
+      "obtainium": {
+        "apkFilterRegEx": "^soulexit-panvk-[0-9.]+\\.zip$",
+        "trackOnly": true
+      }
+    }
+  }
+}
