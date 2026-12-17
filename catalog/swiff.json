@@ -1,0 +1,29 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "swiff",
+  "name": "Swiff",
+  "author": "NaviVani-dev",
+  "description": "Player for Flash games and animations, J2ME, Scratch, HTML5 and PICO-8 games",
+  "category": "emulator",
+  "tags": ["flash", "dual-screen"],
+  "homepage": "https://github.com/NaviVani-dev/Swiff",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "io.navivani.swiff",
+      "url": "https://github.com/NaviVani-dev/Swiff",
+      "packs": ["standard", "full"],
+      "notes": {
+        "resolution": "The Android version name omits the release tag's leading v and ends in F."
+      },
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1F"
+      }
+    }
+  }
+}
