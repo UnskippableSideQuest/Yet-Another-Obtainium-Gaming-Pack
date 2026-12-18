@@ -1,0 +1,40 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "lemon",
+  "name": "Lemon",
+  "author": "Team Lemon",
+  "description": "Nintendo Switch emulator for Android devices with Adreno or Mali GPUs",
+  "category": "emulator",
+  "tags": ["switch"],
+  "homepage": "https://lemon-emu.org/",
+  "notes": {
+    "general": "The official GitHub mirror also publishes Iron Lemon, a separate emulator. The APK filters select only Lemon builds."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "dev.lemon.lemon_emulator",
+      "url": "https://github.com/Ghael-V/Lemon-Project",
+      "packs": ["standard", "full"],
+      "obtainium": {
+        "apkFilterRegEx": "^Lemon-v.+-standard\\.apk$"
+      }
+    },
+    "spoofed": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.antutu.ABenchMark",
+      "url": "https://github.com/Ghael-V/Lemon-Project",
+      "packs": ["standard", "full"],
+      "notes": {
+        "general": "Lemon Spoofed uses AnTuTu Benchmark's package ID to enable a higher performance profile on some devices. It cannot coexist with AnTuTu Benchmark."
+      },
+      "obtainium": {
+        "apkFilterRegEx": "^Lemon-Spoofed-v.+-spoofed\\.apk$"
+      }
+    }
+  }
+}
