@@ -1,0 +1,30 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "gameplay",
+  "name": "Gameplay",
+  "author": "intercontinentalmassacre",
+  "description": "Android launcher for browsing PC game libraries and running compatible games locally with Wine or Proton",
+  "category": "pc-gaming",
+  "tags": ["windows", "linux", "dual-screen"],
+  "homepage": "https://github.com/intercontinentalmassacre/Gameplay",
+  "notes": {
+    "general": "Gameplay uses nightly and working-builds as development branches. Their debug APKs are GitHub Actions artifacts.",
+    "resolution": "Follow the latest stable GitHub release used by Gameplay's updater and strip the leading v from the tag to match the Android version name."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "app.gameplay",
+      "url": "https://github.com/intercontinentalmassacre/Gameplay",
+      "packs": ["standard", "full"],
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
