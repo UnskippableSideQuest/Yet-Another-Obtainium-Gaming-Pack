@@ -1,0 +1,26 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "malisx2",
+  "name": "malisx2",
+  "author": "bmdhacks",
+  "description": "Vulkan driver for Arm Mali GPUs in ARMSX2 and other Android emulators",
+  "category": "drivers",
+  "tags": ["mali"],
+  "homepage": "https://github.com/bmdhacks/malisx2",
+  "notes": {
+    "resolution": "Preselect the Android ZIP. Releases also contain a Linux archive and checksum files."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "zip",
+      "mode": "analyze",
+      "url": "https://github.com/bmdhacks/malisx2",
+      "packs": ["full"],
+      "obtainium": {
+        "apkFilterRegEx": "^malisx2-.*\\.zip$",
+        "trackOnly": true
+      }
+    }
+  }
+}
