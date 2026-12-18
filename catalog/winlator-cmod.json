@@ -1,0 +1,31 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "winlator-cmod",
+  "name": "Winlator CMod",
+  "author": "coffincolors",
+  "description": "Winlator fork for running Windows games and applications on Android with Wine and Box64",
+  "category": "pc-gaming",
+  "tags": ["windows"],
+  "homepage": "https://github.com/coffincolors/winlator",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.winlator.cmod",
+      "url": "https://github.com/coffincolors/winlator",
+      "packs": ["standard", "full"],
+      "notes": {
+        "resolution": "The release title includes hotfix versions that the Git tag and Android version name can omit."
+      },
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "versionExtractionRegEx": "v(\\d+(?:\\.\\d+)*)",
+        "matchGroupToUse": "$1",
+        "releaseTitleAsVersion": true,
+        "versionDetection": false
+      }
+    }
+  }
+}
