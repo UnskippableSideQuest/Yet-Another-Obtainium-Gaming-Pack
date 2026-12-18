@@ -1,0 +1,30 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "jarngreipr",
+  "name": "Járngreipr",
+  "author": "BrianJr03",
+  "description": "Android game launcher and emulation frontend for single-screen and dual-screen devices",
+  "category": "frontend",
+  "tags": ["dual-screen"],
+  "homepage": "https://github.com/BrianJr03/Jarngreipr",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "jr.brian.home",
+      "url": "https://github.com/BrianJr03/Jarngreipr",
+      "packs": ["full"],
+      "notes": {
+        "resolution": "Select the standard APK and exclude the hidden variant with the h suffix. Strip the tag's leading v to match the Android version name."
+      },
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "apkFilterRegEx": "^jarngreipr-[0-9.]+\\.apk$",
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
