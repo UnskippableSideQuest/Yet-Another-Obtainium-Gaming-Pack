@@ -1,0 +1,47 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "melonds",
+  "name": "melonDS",
+  "author": "rafaelvcaetano",
+  "description": "Nintendo DS and DSi emulator",
+  "category": "emulator",
+  "tags": ["nds", "nintendo-dsi", "dual-screen"],
+  "homepage": "https://github.com/rafaelvcaetano/melonDS-android",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "me.magnum.melonds",
+      "url": "https://github.com/rafaelvcaetano/melonDS-android",
+      "packs": ["standard", "full"],
+      "notes": {
+        "resolution": "The GitHub build appends ' GH' to the release tag in its Android version name."
+      },
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "versionExtractionRegEx": "^(.+)$",
+        "matchGroupToUse": "$1 GH"
+      }
+    },
+    "nightly": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "me.magnum.melonds.nightly",
+      "url": "https://github.com/rafaelvcaetano/melonDS-android",
+      "packs": ["standard", "full"],
+      "notes": {
+        "resolution": "Each nightly build replaces the APK under the same tag. Use the APK update time because the Android version name contains a commit hash."
+      },
+      "obtainium": {
+        "includePrereleases": true,
+        "filterReleaseTitlesByRegEx": "^Nightly Build$",
+        "releaseDateAsVersion": true,
+        "useLatestAssetDateAsReleaseDate": true,
+        "versionDetection": false
+      }
+    }
+  }
+}
