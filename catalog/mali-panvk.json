@@ -1,0 +1,26 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "mali-panvk",
+  "name": "Mali PanVK",
+  "author": "JimVulkan",
+  "description": "Mesa PanVK Vulkan driver for Arm Mali GPUs on stock Android",
+  "category": "drivers",
+  "tags": ["mali"],
+  "homepage": "https://github.com/JimVulkan/mali-panvk",
+  "notes": {
+    "resolution": "Preselect the Android ZIP and leave the Wayland and glibc builds for manual selection."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "zip",
+      "mode": "analyze",
+      "url": "https://github.com/JimVulkan/mali-panvk",
+      "packs": ["full"],
+      "obtainium": {
+        "apkFilterRegEx": "^mali-panvk-[0-9].*\\.zip$",
+        "trackOnly": true
+      }
+    }
+  }
+}
