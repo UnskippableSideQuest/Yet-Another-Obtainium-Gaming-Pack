@@ -1,0 +1,29 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "retrohrai",
+  "name": "RetroHrai!",
+  "author": "retrohrai",
+  "description": "Android game launcher that organizes games across emulators and supports dual-screen handhelds",
+  "category": "frontend",
+  "tags": ["dual-screen"],
+  "homepage": "https://retrohrai.app/",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.retrohrai.launcher",
+      "url": "https://github.com/retrohrai/Releases",
+      "packs": ["standard", "full"],
+      "notes": {
+        "resolution": "Follow the stable release linked from the official website. The Android version name omits the tag's leading v."
+      },
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
