@@ -1,0 +1,29 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "raofflineproxy",
+  "name": "RAOfflineProxy",
+  "author": "misantronic",
+  "description": "Queues casual RetroAchievements earned offline and submits them when the device reconnects",
+  "category": "addons",
+  "homepage": "https://raofflineproxy.com/",
+  "notes": {
+    "resolution": "Keep only the Android APK from the cross-platform release. Strip the leading v to match the Android version name."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.raofflineproxy",
+      "url": "https://github.com/misantronic/RAOfflineProxy",
+      "packs": ["full"],
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "apkFilterRegEx": "\\.apk$",
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
