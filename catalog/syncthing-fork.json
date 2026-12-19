@@ -1,0 +1,29 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "syncthing-fork",
+  "name": "Syncthing-Fork",
+  "author": "researchxxl",
+  "description": "Syncs files and folders directly between Android and other devices using Syncthing",
+  "category": "tools",
+  "homepage": "https://github.com/researchxxl/syncthing-android",
+  "notes": {
+    "resolution": "Keep the universal and architecture-specific release APKs. Strip the leading v to match the Android version name."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.github.catfriend1.syncthingfork",
+      "url": "https://github.com/researchxxl/syncthing-android",
+      "packs": ["full"],
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "apkFilterRegEx": "^com\\.github\\.catfriend1\\.syncthingfork_release_.*\\.apk$",
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
