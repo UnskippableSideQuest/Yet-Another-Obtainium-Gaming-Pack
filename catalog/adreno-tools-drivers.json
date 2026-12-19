@@ -1,0 +1,86 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "adreno-tools-drivers",
+  "name": "Adreno-Tools-Drivers",
+  "author": "StevenMXZ",
+  "description": "Mesa Turnip Vulkan drivers for Qualcomm Adreno GPUs in Android emulators",
+  "category": "drivers",
+  "tags": ["adreno"],
+  "homepage": "https://github.com/StevenMXZ/Adreno-Tools-Drivers",
+  "notes": {
+    "general": "Unified covers A6xx, A7xx and A8xx. The other builds use different patches for specific GPUs or One UI.",
+    "resolution": "Select regular Turnip releases to skip Qualcomm drivers and experimental patches. Track the latest asset date because variants can arrive after publication under the same tag."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "zip",
+      "mode": "analyze",
+      "url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers",
+      "packs": ["full"],
+      "obtainium": {
+        "filterReleaseTitlesByRegEx": "^Turnip (?:Gen8 V[0-9]+ / Turnip )?v[0-9.]+-R[0-9]+$",
+        "apkFilterRegEx": "^Turnip_v[0-9.]+-R[0-9]+[-_]Unified\\.zip$",
+        "releaseDateAsVersion": true,
+        "useLatestAssetDateAsReleaseDate": true,
+        "trackOnly": true
+      }
+    },
+    "a7xx": {
+      "resolver": "obtainium",
+      "artifact": "zip",
+      "mode": "analyze",
+      "url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers",
+      "packs": ["full"],
+      "obtainium": {
+        "filterReleaseTitlesByRegEx": "^Turnip (?:Gen8 V[0-9]+ / Turnip )?v[0-9.]+-R[0-9]+$",
+        "apkFilterRegEx": "^Turnip_v[0-9.]+-R[0-9]+(?:_A7xx)?\\.zip$",
+        "releaseDateAsVersion": true,
+        "useLatestAssetDateAsReleaseDate": true,
+        "trackOnly": true
+      }
+    },
+    "a7xx-oneui": {
+      "resolver": "obtainium",
+      "artifact": "zip",
+      "mode": "analyze",
+      "url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers",
+      "packs": ["full"],
+      "obtainium": {
+        "filterReleaseTitlesByRegEx": "^Turnip (?:Gen8 V[0-9]+ / Turnip )?v[0-9.]+-R[0-9]+$",
+        "apkFilterRegEx": "^Turnip_v[0-9.]+-R[0-9]+(?:_A7xx)?-One[Uu][Ii]\\.zip$",
+        "releaseDateAsVersion": true,
+        "useLatestAssetDateAsReleaseDate": true,
+        "trackOnly": true
+      }
+    },
+    "a8xx": {
+      "resolver": "obtainium",
+      "artifact": "zip",
+      "mode": "analyze",
+      "url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers",
+      "packs": ["full"],
+      "obtainium": {
+        "filterReleaseTitlesByRegEx": "^Turnip (?:Gen8 V[0-9]+ / Turnip )?v[0-9.]+-R[0-9]+$",
+        "apkFilterRegEx": "^Turnip_(?:Gen8_V[0-9]+|v[0-9.]+-R[0-9]+_A8xx)\\.zip$",
+        "releaseDateAsVersion": true,
+        "useLatestAssetDateAsReleaseDate": true,
+        "trackOnly": true
+      }
+    },
+    "a8xx-patched": {
+      "resolver": "obtainium",
+      "artifact": "zip",
+      "mode": "analyze",
+      "url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers",
+      "packs": ["full"],
+      "obtainium": {
+        "filterReleaseTitlesByRegEx": "^Turnip (?:Gen8 V[0-9]+ / Turnip )?v[0-9.]+-R[0-9]+$",
+        "apkFilterRegEx": "^Turnip_(?:Gen8_V[0-9]+|v[0-9.]+-R[0-9]+_A8xx)[-_][Pp]atch(?:ed)?\\.zip$",
+        "releaseDateAsVersion": true,
+        "useLatestAssetDateAsReleaseDate": true,
+        "trackOnly": true
+      }
+    }
+  }
+}
