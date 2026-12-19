@@ -1,0 +1,31 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "flycast",
+  "name": "Flycast",
+  "author": "flyinghead",
+  "description": "Sega Dreamcast, NAOMI, NAOMI 2 and Atomiswave emulator",
+  "category": "emulator",
+  "tags": ["dc", "naomi", "naomi2", "atomiswave"],
+  "homepage": "https://www.flyca.st/",
+  "notes": {
+    "general": "Flycast publishes relative APK paths as plain text for master and dev. The builds page uses JavaScript to generate download links that Obtainium cannot extract."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.flycast.emulator",
+      "url": "https://github.com/flyinghead/flycast",
+      "packs": ["standard", "full"],
+      "notes": {
+        "resolution": "Use the release tag for updates because the Android version name can include a commit count and Git hash."
+      },
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "versionDetection": false
+      }
+    }
+  }
+}
