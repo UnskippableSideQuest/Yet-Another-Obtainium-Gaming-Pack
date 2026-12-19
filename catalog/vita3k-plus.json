@@ -1,0 +1,30 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "vita3k-plus",
+  "name": "Vita3K Plus",
+  "author": "nckstwrt",
+  "description": "Fork of the Vita3K PlayStation Vita emulator with game compatibility and rendering fixes",
+  "category": "emulator",
+  "tags": ["psvita"],
+  "homepage": "https://github.com/nckstwrt/Vita3K-Plus",
+  "notes": {
+    "resolution": "The project can replace the APK with a hotfix under the same release tag. Use the APK update time as the version and disable comparison with the Android version name."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "org.vita3kplus.emulator",
+      "url": "https://github.com/nckstwrt/Vita3K-Plus",
+      "packs": ["standard", "full"],
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "releaseDateAsVersion": true,
+        "useLatestAssetDateAsReleaseDate": true,
+        "versionDetection": false
+      }
+    }
+  }
+}
