@@ -1,0 +1,22 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "armada",
+  "name": "Armada",
+  "author": "armada-os",
+  "description": "SteamOS-like Linux distribution for ARM64 gaming handhelds",
+  "category": "pc-gaming",
+  "tags": ["linux", "dual-screen"],
+  "homepage": "https://armadaos.dev/",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "img.gz",
+      "mode": "analyze",
+      "url": "https://github.com/armada-os/armada",
+      "packs": ["full"],
+      "obtainium": {
+        "trackOnly": true
+      }
+    }
+  }
+}
