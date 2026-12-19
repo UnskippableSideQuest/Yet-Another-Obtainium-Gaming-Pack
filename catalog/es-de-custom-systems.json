@@ -1,0 +1,22 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "es-de-custom-systems",
+  "name": "ES-DE Custom Systems",
+  "author": "GlazedBelmont",
+  "description": "Custom system definitions and emulator detection rules for ES-DE on Android. Copy both es_systems.xml and es_find_rules.xml to ES-DE/custom_systems.",
+  "category": "addons",
+  "homepage": "https://github.com/GlazedBelmont/es-de-android-custom-systems",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "xml",
+      "mode": "analyze",
+      "url": "https://github.com/GlazedBelmont/es-de-android-custom-systems",
+      "packs": ["full"],
+      "obtainium": {
+        "verifyLatestTag": true,
+        "trackOnly": true
+      }
+    }
+  }
+}
