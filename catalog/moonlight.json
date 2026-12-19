@@ -1,0 +1,29 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "moonlight",
+  "name": "Moonlight",
+  "author": "moonlight-stream",
+  "description": "Android client for streaming PC games with Sunshine or NVIDIA GameStream",
+  "category": "streaming",
+  "homepage": "https://moonlight-stream.org/",
+  "notes": {
+    "resolution": "Select the nonRoot APK because the root build uses a different Android package. Strip the leading v from the release tag to match the Android version name."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.limelight",
+      "url": "https://github.com/moonlight-stream/moonlight-android",
+      "packs": ["standard", "full"],
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "apkFilterRegEx": "^app-nonRoot-release\\.apk$",
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
