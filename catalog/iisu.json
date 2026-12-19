@@ -1,0 +1,27 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "iisu",
+  "name": "iiSU",
+  "author": "iisu-network",
+  "description": "Android launcher and emulation frontend for handhelds with single or dual screens",
+  "category": "frontend",
+  "tags": ["dual-screen"],
+  "homepage": "https://iisu.network/",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.iisulauncher",
+      "url": "https://github.com/iisu-network/iiSU",
+      "packs": ["standard", "full"],
+      "notes": {
+        "resolution": "Skip StarterPack releases that contain only a ZIP. Track the release tag because successive APKs can share the same Android version name and code."
+      },
+      "obtainium": {
+        "fallbackToOlderReleases": true,
+        "versionDetection": false
+      }
+    }
+  }
+}
