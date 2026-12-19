@@ -1,0 +1,46 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "dolphin",
+  "name": "Dolphin",
+  "author": "dolphin-emu",
+  "description": "Nintendo GameCube and Wii emulator",
+  "category": "emulator",
+  "tags": ["ngc", "wii", "triforce"],
+  "homepage": "https://dolphin-emu.org/",
+  "notes": {
+    "resolution": "Dolphin recommends its updater API for automated downloads. The beta endpoint serves stable releases and the dev endpoint serves builds from master."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "org.dolphinemu.dolphinemu",
+      "url": "https://dolphin-emu.org/update/latest/beta",
+      "packs": ["standard", "full"],
+      "preferred": true,
+      "obtainium": {
+        "overrideSource": "HTML",
+        "customLinkFilterRegex": "^https://dl\\.dolphin-emu\\.org/.+/dolphin-[^/]+\\.apk$",
+        "matchLinksOutsideATags": true,
+        "versionExtractionRegEx": "/dolphin-(?:master-)?([^/]+)\\.apk$",
+        "matchGroupToUse": "$1"
+      }
+    },
+    "dev": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "org.dolphinemu.dolphinemu",
+      "url": "https://dolphin-emu.org/update/latest/dev",
+      "packs": ["full"],
+      "obtainium": {
+        "overrideSource": "HTML",
+        "customLinkFilterRegex": "^https://dl\\.dolphin-emu\\.org/.+/dolphin-[^/]+\\.apk$",
+        "matchLinksOutsideATags": true,
+        "versionExtractionRegEx": "/dolphin-(?:master-)?([^/]+)\\.apk$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
