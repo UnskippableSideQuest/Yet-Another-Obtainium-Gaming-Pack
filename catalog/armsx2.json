@@ -1,0 +1,48 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "armsx2",
+  "name": "ARMSX2",
+  "author": "ARMSX2",
+  "description": "PlayStation 2 emulator based on PCSX2 for ARM64 devices",
+  "category": "emulator",
+  "tags": ["ps2", "arcade", "dual-screen"],
+  "homepage": "https://armsx2.net/",
+  "notes": {
+    "resolution": "Skip releases without an APK. Some stable releases are for other platforms only, and the nightly workflow can publish even if the Android build fails."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.armsx2",
+      "url": "https://github.com/ARMSX2/ARMSX2",
+      "packs": ["standard", "full"],
+      "notes": {
+        "general": "Keep all stable APKs available. They share the same ABI but target different Android versions and ARM instruction sets."
+      },
+      "obtainium": {
+        "fallbackToOlderReleases": true
+      }
+    },
+    "nightly": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.armsx2.nightly",
+      "url": "https://github.com/ARMSX2/ARMSX2",
+      "packs": ["standard", "full"],
+      "notes": {
+        "resolution": "Use the APK update time to detect rebuilds under the same daily tag. Android's version name also includes the base version and commit hash."
+      },
+      "obtainium": {
+        "includePrereleases": true,
+        "fallbackToOlderReleases": true,
+        "filterReleaseTitlesByRegEx": "^ARMSX2 nightly [0-9]{8}\\b",
+        "releaseDateAsVersion": true,
+        "useLatestAssetDateAsReleaseDate": true,
+        "versionDetection": false
+      }
+    }
+  }
+}
