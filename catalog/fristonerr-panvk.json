@@ -1,0 +1,23 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "fristonerr-panvk",
+  "name": "FristOneRR PanVK",
+  "author": "FristOneRR",
+  "description": "Vulkan driver for Arm Mali GPUs in Winlator and Android emulators",
+  "category": "drivers",
+  "tags": ["mali"],
+  "homepage": "https://github.com/FristOneRR/FristOneRR-Panvk-Driver",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "zip",
+      "mode": "analyze",
+      "url": "https://github.com/FristOneRR/FristOneRR-Panvk-Driver",
+      "packs": ["full"],
+      "obtainium": {
+        "apkFilterRegEx": "^PanVK-FristOneRR-.*\\.zip$",
+        "trackOnly": true
+      }
+    }
+  }
+}
