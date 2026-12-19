@@ -1,0 +1,24 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "gopher64",
+  "name": "Gopher64",
+  "author": "gopher64",
+  "description": "Nintendo 64 emulator",
+  "category": "emulator",
+  "tags": ["n64"],
+  "homepage": "https://gopher64.com/",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "io.github.gopher64.gopher64",
+      "url": "https://github.com/gopher64/gopher64",
+      "packs": ["standard", "full"],
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true
+      }
+    }
+  }
+}
