@@ -1,0 +1,28 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "droiddeck",
+  "name": "DroidDeck",
+  "author": "Droid-Deck",
+  "description": "Runs PC games on Android with Steam, Proton and a full Linux desktop",
+  "category": "pc-gaming",
+  "tags": ["windows", "linux", "dual-screen"],
+  "homepage": "https://droid-deck.dev/",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.droiddeck.launcher",
+      "url": "https://github.com/Droid-Deck/DroidDeck",
+      "packs": ["standard", "full"],
+      "notes": {
+        "resolution": "Select the standard APK because the AnTuTu, Ludashi and PUBG variants use different Android package IDs."
+      },
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "apkFilterRegEx": "^DroidDeck-[0-9]+(?:\\.[0-9]+)+\\.apk$"
+      }
+    }
+  }
+}
