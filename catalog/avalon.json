@@ -1,0 +1,29 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "avalon",
+  "name": "Avalon",
+  "author": "adrigm",
+  "description": "Organizes and launches Android, PC and emulated games from one library on single-screen and dual-screen handhelds",
+  "category": "frontend",
+  "tags": ["dual-screen"],
+  "homepage": "https://avalon-launcher.com/",
+  "notes": {
+    "resolution": "Include prereleases because Avalon currently publishes only beta builds. Strip the leading v to match the Android version name."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "dev.avalon.launcher",
+      "url": "https://github.com/adrigm/avalon-releases",
+      "packs": ["standard", "full"],
+      "obtainium": {
+        "includePrereleases": true,
+        "fallbackToOlderReleases": false,
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
