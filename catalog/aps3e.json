@@ -1,0 +1,24 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "aps3e",
+  "name": "aPS3e",
+  "author": "aenu1",
+  "description": "Sony PlayStation 3 emulator based on RPCS3",
+  "category": "emulator",
+  "tags": ["ps3"],
+  "homepage": "https://aenu.cc/aps3e/",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "aenu.aps3e",
+      "url": "https://github.com/aenu1/aps3e",
+      "packs": ["standard", "full"],
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true
+      }
+    }
+  }
+}
