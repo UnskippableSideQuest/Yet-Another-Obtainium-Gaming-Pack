@@ -1,0 +1,30 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "thor-command-panel",
+  "name": "Thor Command Panel",
+  "author": "BrianJr03",
+  "description": "Replaces the AYN Thor's dual-screen assistant with a customizable panel for display controls, volume and game capture",
+  "category": "tools",
+  "tags": ["ayn-thor", "dual-screen"],
+  "homepage": "https://github.com/BrianJr03/command-panel",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "jr.brian.commandpannel",
+      "url": "https://github.com/BrianJr03/command-panel",
+      "packs": ["full"],
+      "notes": {
+        "resolution": "Select the Command Panel APK because the same release includes a separate TCP Save Clip shortcut. Strip the leading v from the tag to match the Android version name."
+      },
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "apkFilterRegEx": "^command-panel-.+\\.apk$",
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
