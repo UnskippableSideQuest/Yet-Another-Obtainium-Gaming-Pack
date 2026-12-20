@@ -1,0 +1,43 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "nethersx2-turnip",
+  "name": "NetherSX2-Turnip",
+  "author": "nckstwrt",
+  "description": "PlayStation 2 emulator with built-in Turnip drivers for Qualcomm Adreno GPUs",
+  "category": "emulator",
+  "tags": ["ps2"],
+  "homepage": "https://github.com/nckstwrt/NetherSX2-Turnip",
+  "notes": {
+    "resolution": "Both APKs retain the upstream NetherSX2 version name and code. Use the Turnip release tag to detect updates."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "xyz.aethersx2.tturnip",
+      "url": "https://github.com/nckstwrt/NetherSX2-Turnip",
+      "packs": ["standard", "full"],
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "apkFilterRegEx": "-4248-Turnip-.+\\.apk$",
+        "versionDetection": false
+      }
+    },
+    "classic": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "xyz.aethersx2.cturnip",
+      "url": "https://github.com/nckstwrt/NetherSX2-Turnip",
+      "packs": ["standard", "full"],
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "apkFilterRegEx": "-3668-Turnip-.+\\.apk$",
+        "versionDetection": false
+      }
+    }
+  }
+}
