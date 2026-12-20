@@ -1,0 +1,29 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "quiver-launcher",
+  "name": "Quiver Launcher",
+  "author": "QuiverLauncher",
+  "description": "Launcher for installing, updating and playing source ports, recompilations and fan games",
+  "category": "recomps",
+  "tags": ["multi"],
+  "homepage": "https://quiverlauncher.com/",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.quiverlauncher.app",
+      "url": "https://github.com/QuiverLauncher/quiver-launcher",
+      "packs": ["standard", "full"],
+      "notes": {
+        "resolution": "Follow the stable release marked Latest on GitHub and remove the tag's leading v to match the Android version name."
+      },
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
