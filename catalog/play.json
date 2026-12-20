@@ -1,0 +1,37 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "play",
+  "name": "Play!",
+  "author": "Jean-Philip Desjardins",
+  "description": "Sony PlayStation 2 emulator",
+  "category": "emulator",
+  "tags": ["ps2"],
+  "homepage": "https://purei.org/",
+  "notes": {
+    "general": "Development builds use commit-specific S3 URLs. The project does not publish a public index of those APK links for Obtainium to follow."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.virtualapplications.play",
+      "url": "https://purei.org/downloads/play/stable/",
+      "packs": ["standard", "full"],
+      "notes": {
+        "resolution": "The downloads page can lag behind the stable directory. Use the directory name for the version because every release uses the same APK filename."
+      },
+      "obtainium": {
+        "overrideSource": "HTML",
+        "intermediateLink": [
+          {
+            "customLinkFilterRegex": "/stable/\\d+(?:\\.\\d+)+/$"
+          }
+        ],
+        "customLinkFilterRegex": "/Play-release\\.apk$",
+        "versionExtractionRegEx": "/stable/([^/]+)/",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
