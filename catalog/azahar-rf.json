@@ -1,0 +1,28 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "azahar-rf",
+  "name": "Azahar RF",
+  "author": "rfandango",
+  "description": "Experimental fork of the Azahar Nintendo 3DS emulator for devices with Qualcomm Adreno GPUs only",
+  "category": "emulator",
+  "tags": ["3ds", "new-3ds", "dual-screen"],
+  "homepage": "https://github.com/rfandango/azahar-rf",
+  "notes": {
+    "resolution": "The Android version name uses the commit hash followed by -vanilla, even when a promoted release keeps the -rc suffix in its tag."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "io.github.rfandango.azahar",
+      "url": "https://github.com/rfandango/azahar-rf",
+      "packs": ["standard", "full"],
+      "obtainium": {
+        "verifyLatestTag": true,
+        "versionExtractionRegEx": "^([0-9a-f]+)(?:-rc)?$",
+        "matchGroupToUse": "$1-vanilla"
+      }
+    }
+  }
+}
