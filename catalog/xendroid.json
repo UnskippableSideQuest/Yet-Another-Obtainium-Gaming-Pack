@@ -1,0 +1,29 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "xendroid",
+  "name": "XenDroid",
+  "author": "rfandango",
+  "description": "Xbox 360 emulator for Android based on Xenia Edge",
+  "category": "emulator",
+  "tags": ["xbox360"],
+  "homepage": "https://github.com/rfandango/XenDroid",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "xendroid.compose",
+      "url": "https://github.com/rfandango/XenDroid",
+      "packs": ["standard", "full"],
+      "notes": {
+        "resolution": "The Android version name is the short commit hash without the XenDroid- prefix used in release tags."
+      },
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "versionExtractionRegEx": "^XenDroid-([0-9a-f]+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
