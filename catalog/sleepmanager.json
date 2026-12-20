@@ -1,0 +1,29 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "sleepmanager",
+  "name": "SleepManager",
+  "author": "Baggio94",
+  "description": "Manages wireless connections, background apps and save synchronization when Android devices sleep and wake",
+  "category": "tools",
+  "homepage": "https://baggio94.github.io/SleepManager/",
+  "notes": {
+    "resolution": "The optional Compatibility Helper has a separate Android package. Strip the leading v to match the Android version name."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.med.sleepmanager",
+      "url": "https://github.com/Baggio94/SleepManager",
+      "packs": ["full"],
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "apkFilterRegEx": "^SleepManager-[0-9].*\\.apk$",
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
