@@ -1,0 +1,30 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "x360-mobile",
+  "name": "X360 Mobile",
+  "author": "X360 Mobile Team",
+  "description": "Experimental Xbox 360 emulator for Android",
+  "category": "emulator",
+  "tags": ["xbox360"],
+  "homepage": "https://www.x360mobile.com/",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "emu.x360mobile.com",
+      "url": "https://github.com/Ashnar2602/X360-Mobile---OFFICIAL",
+      "packs": ["standard", "full"],
+      "notes": {
+        "resolution": "Filter by filename because releases also include the separate X360 Companion controller app. Remove only the tag's leading v to preserve the full Android version name, including the build suffix."
+      },
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "apkFilterRegEx": "^x360-mobile-.+\\.apk$",
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
