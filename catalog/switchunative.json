@@ -1,0 +1,28 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "switchunative",
+  "name": "SwitchUNative",
+  "author": "aidencantcode",
+  "description": "Rebuilds supported Nintendo Switch games as native Android ports with save states and second-screen companions",
+  "category": "recomps",
+  "tags": ["switch", "dual-screen"],
+  "homepage": "https://aidencantcode.github.io/SwitchUNative/",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "dev.nxnative.android.switchu",
+      "url": "https://github.com/aidencantcode/SwitchUNative",
+      "packs": ["standard", "full"],
+      "notes": {
+        "resolution": "Follow the GitHub release marked Latest because the Android version name identifies the underlying Peanuts Native version."
+      },
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "versionDetection": false
+      }
+    }
+  }
+}
