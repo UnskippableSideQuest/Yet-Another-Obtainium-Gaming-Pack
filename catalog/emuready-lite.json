@@ -1,0 +1,28 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "emuready-lite",
+  "name": "EmuReady Lite",
+  "author": "Producdevity",
+  "description": "Browses game compatibility reports for handhelds and PCs and syncs your EmuReady watchlist",
+  "category": "tools",
+  "homepage": "https://www.emuready.com/",
+  "notes": {
+    "resolution": "Follow the release marked Latest on GitHub. Strip the leading v to match the Android version name."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.producdevity.emureadylite",
+      "url": "https://github.com/Producdevity/EmuReadyAppReleases",
+      "packs": ["full"],
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
