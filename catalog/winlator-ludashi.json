@@ -1,0 +1,30 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "winlator-ludashi",
+  "name": "Winlator Ludashi",
+  "author": "StevenMXZ",
+  "description": "Winlator Bionic fork for running Windows games and applications on Android with Wine, Box64 and FEXCore",
+  "category": "pc-gaming",
+  "tags": ["windows"],
+  "homepage": "https://github.com/StevenMXZ/Winlator-Ludashi",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.winlator.vanilla",
+      "url": "https://github.com/StevenMXZ/Winlator-Ludashi",
+      "packs": ["standard", "full"],
+      "notes": {
+        "general": "Vanilla is the standard build. Ludashi and RedMagic reuse the package IDs of a benchmark and a game, and development builds share Winlator CMod's package ID.",
+        "resolution": "Match Vanilla in either position in the APK filename. Track release tags because hotfixes can reuse the Android version name."
+      },
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "apkFilterRegEx": "(?:^|[-_])vanilla(?:[-_].+)?\\.apk$",
+        "versionDetection": false
+      }
+    }
+  }
+}
