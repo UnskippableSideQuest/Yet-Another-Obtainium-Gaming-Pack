@@ -1,0 +1,35 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "ppsspp",
+  "name": "PPSSPP",
+  "author": "Henrik Rydgård",
+  "description": "Sony PlayStation Portable emulator",
+  "category": "emulator",
+  "tags": ["psp"],
+  "homepage": "https://www.ppsspp.org/",
+  "notes": {
+    "general": "The buildbot lists APK filenames and build directories separately. Its website uses JavaScript to assemble download links that Obtainium cannot extract."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "org.ppsspp.ppsspp",
+      "url": "https://www.ppsspp.org/download/",
+      "packs": ["standard", "full"],
+      "notes": {
+        "resolution": "The current Android APK appears before older releases. The page's softwareVersion preserves the dots that the download URL replaces with underscores."
+      },
+      "obtainium": {
+        "overrideSource": "HTML",
+        "customLinkFilterRegex": "/files/\\d+(?:_\\d+)+/ppsspp\\.apk$",
+        "skipSort": true,
+        "reverseSort": true,
+        "versionExtractionRegEx": "\"softwareVersion\":\\s*\"(\\d+(?:\\.\\d+)+)\"",
+        "matchGroupToUse": "v$1",
+        "versionExtractWholePage": true
+      }
+    }
+  }
+}
