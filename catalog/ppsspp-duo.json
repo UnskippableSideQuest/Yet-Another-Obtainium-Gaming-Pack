@@ -1,0 +1,28 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "ppsspp-duo",
+  "name": "PPSSPP Duo",
+  "author": "mkaflowski",
+  "description": "Sony PlayStation Portable emulator based on PPSSPP with controls and game-specific tools on a second screen",
+  "category": "emulator",
+  "tags": ["psp", "dual-screen"],
+  "homepage": "https://github.com/mkaflowski/PPSSPP-Duo",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "org.ppsspp.ppssppduo",
+      "url": "https://github.com/mkaflowski/PPSSPP-Duo",
+      "packs": ["standard", "full"],
+      "notes": {
+        "resolution": "Match Duo's version number in both the duo-v tag and the Android version name, which also includes the upstream PPSSPP build."
+      },
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "versionExtractionRegEx": "[0-9]+(?:\\.[0-9]+){2}"
+      }
+    }
+  }
+}
