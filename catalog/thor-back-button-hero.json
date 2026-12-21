@@ -1,0 +1,30 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "thor-back-button-hero",
+  "name": "Thor Back Button Hero",
+  "author": "denissteinhorst",
+  "description": "Maps the AYN Thor's Back button and button combinations to shortcuts for switching apps and swapping screens",
+  "category": "tools",
+  "tags": ["ayn-thor", "dual-screen"],
+  "homepage": "https://github.com/denissteinhorst/thor-back-button-hero",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "dev.steinhorst.backbuttonhero",
+      "url": "https://github.com/denissteinhorst/thor-back-button-hero",
+      "packs": ["full"],
+      "notes": {
+        "resolution": "Follow the latest GitHub release and strip the leading v from the tag to match the Android version name."
+      },
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "apkFilterRegEx": "^thor-back-button-hero-.+\\.apk$",
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
