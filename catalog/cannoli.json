@@ -1,0 +1,28 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "cannoli",
+  "name": "Cannoli",
+  "author": "CannoliHQ",
+  "description": "Retro gaming frontend with built-in Libretro cores and support for RetroArch and standalone emulators",
+  "category": "frontend",
+  "homepage": "https://cannoli.dev/",
+  "notes": {
+    "general": "Cannoli's updater lists Beta and Test, but GitHub no longer hosts the APKs listed for those channels."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "dev.cannoli.scorza",
+      "url": "https://github.com/CannoliHQ/cannoli",
+      "packs": ["standard", "full"],
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
