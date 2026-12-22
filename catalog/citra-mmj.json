@@ -1,0 +1,30 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "citra-mmj",
+  "name": "Citra MMJ",
+  "author": "weihuoya",
+  "description": "Nintendo 3DS emulator based on Citra",
+  "category": "emulator",
+  "tags": ["3ds", "new-3ds"],
+  "homepage": "https://github.com/weihuoya/citra",
+  "notes": {
+    "general": "Storage Access builds keep games and saves in app-specific storage that Android removes on uninstall. AnTuTu builds use the benchmark's package ID to trigger performance optimizations on some devices.",
+    "resolution": "Track the dated release tag because the Android version name is a commit hash. Match only the regular APK to avoid switching storage modes or Android packages."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "org.citra.emu",
+      "url": "https://github.com/weihuoya/citra",
+      "packs": ["standard", "full"],
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "apkFilterRegEx": "^Citra_MMJ_[0-9]{8}\\.apk$",
+        "versionDetection": false
+      }
+    }
+  }
+}
