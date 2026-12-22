@@ -1,0 +1,30 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "artemis",
+  "name": "Artemis",
+  "author": "ClassicOldSong",
+  "description": "Moonlight fork for streaming PC games from Apollo or Sunshine to Android",
+  "category": "streaming",
+  "tags": ["dual-screen"],
+  "homepage": "https://github.com/ClassicOldSong/moonlight-android",
+  "notes": {
+    "resolution": "Follow the stable release marked Latest on GitHub and select nonRoot builds as recommended by Artemis. Strip the leading v from the tag to match the Android version name."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.limelight.noir",
+      "url": "https://github.com/ClassicOldSong/moonlight-android",
+      "packs": ["standard", "full"],
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "apkFilterRegEx": "nonRoot",
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
