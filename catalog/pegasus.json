@@ -1,0 +1,28 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "pegasus",
+  "name": "Pegasus",
+  "author": "mmatyas",
+  "description": "Customizable frontend for browsing game collections and launching emulators",
+  "category": "frontend",
+  "homepage": "https://pegasus-frontend.org/",
+  "notes": {
+    "general": "Pegasus labels its 32-bit ARM builds android and its 64-bit ARM builds android64. Obtainium may require manual selection between the two.",
+    "resolution": "Follow the GitHub release marked Latest, as the Pegasus website does for stable downloads. The Android version name is a Git build identifier that differs from the release tag."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "org.pegasus_frontend.android",
+      "url": "https://github.com/mmatyas/pegasus-frontend",
+      "packs": ["standard", "full"],
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "versionDetection": false
+      }
+    }
+  }
+}
