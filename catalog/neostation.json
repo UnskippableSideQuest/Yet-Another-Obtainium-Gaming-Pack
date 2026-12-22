@@ -1,0 +1,29 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "neostation",
+  "name": "NeoStation",
+  "author": "NeoGameLab",
+  "description": "Emulation frontend for organizing ROMs and launching games with RetroArch or standalone emulators",
+  "category": "frontend",
+  "tags": ["dual-screen"],
+  "homepage": "https://neostation.dev/",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.neogamelab.neostation",
+      "url": "https://github.com/misobadev/neostation-frontend",
+      "packs": ["standard", "full"],
+      "notes": {
+        "resolution": "Follow GitHub Latest as NeoStation's download page does. Android's version name keeps the release candidate suffix but omits the leading v and the build number after +."
+      },
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "versionExtractionRegEx": "^v([^+]+)(?:\\+[0-9]+)?$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
