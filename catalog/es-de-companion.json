@@ -1,0 +1,29 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "es-de-companion",
+  "name": "ES-DE Companion",
+  "author": "RobZombie9043",
+  "description": "Displays artwork, videos and widgets on a second screen while browsing games in ES-DE",
+  "category": "addons",
+  "tags": ["dual-screen"],
+  "homepage": "https://github.com/RobZombie9043/es-de-companion",
+  "notes": {
+    "resolution": "Follow the release marked Latest on GitHub. Strip the leading v to match the Android version name."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.esde.companion",
+      "url": "https://github.com/RobZombie9043/es-de-companion",
+      "packs": ["full"],
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
