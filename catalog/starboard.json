@@ -1,0 +1,30 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "starboard",
+  "name": "Starboard",
+  "author": "get-starboard",
+  "description": "Android launcher for browsing, installing and playing compatible PortMaster games",
+  "category": "recomps",
+  "tags": ["multi", "dual-screen"],
+  "homepage": "https://get-starboard.app/",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "org.force9.starboard",
+      "url": "https://github.com/get-starboard/starboard",
+      "packs": ["standard", "full"],
+      "notes": {
+        "resolution": "Follow the release marked Latest on GitHub and strip the leading v from its tag to match the Android version name. The APK filter excludes checksum files."
+      },
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "apkFilterRegEx": "\\.apk$",
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
