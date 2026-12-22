@@ -1,0 +1,29 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "cocoon-fe",
+  "name": "Cocoon FE",
+  "author": "KansoMirai",
+  "description": "Android frontend for organizing game libraries and launching games through emulators",
+  "category": "frontend",
+  "tags": ["dual-screen"],
+  "homepage": "https://cocoon-shell.com/",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "rip.moth.cocoonshell",
+      "url": "https://github.com/KansoMirai/CocoonFE",
+      "packs": ["standard", "full"],
+      "notes": {
+        "resolution": "Cocoon publishes its main builds under beta tags. Strip the beta- prefix to match the Android version name."
+      },
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "versionExtractionRegEx": "^(?:beta-)?(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
