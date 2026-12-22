@@ -1,0 +1,30 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "pixel-navigator",
+  "name": "Pixel Navigator",
+  "author": "ChimeraGaming",
+  "description": "Shows live maps and tracks the player's position in supported emulated games on a second screen",
+  "category": "tools",
+  "tags": ["ayn-thor", "dual-screen"],
+  "homepage": "https://github.com/ChimeraGaming/PixelNavigator",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.chimeragaming.pixelnavigator",
+      "url": "https://github.com/ChimeraGaming/PixelNavigator",
+      "packs": ["full"],
+      "notes": {
+        "resolution": "Use the release title because the tag omits the minor version from the Android version name. Select the APK and exclude its checksum file."
+      },
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "apkFilterRegEx": "\\.apk$",
+        "versionExtractionRegEx": "[0-9]+(?:\\.[0-9]+)+",
+        "releaseTitleAsVersion": true
+      }
+    }
+  }
+}
