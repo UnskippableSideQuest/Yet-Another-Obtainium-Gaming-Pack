@@ -1,0 +1,27 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "armsx1",
+  "name": "ARMSX1",
+  "author": "ARMSX2",
+  "description": "Sony PlayStation emulator",
+  "category": "emulator",
+  "tags": ["ps", "dual-screen"],
+  "homepage": "https://github.com/ARMSX2/ARMSX1",
+  "notes": {
+    "general": "The Android workflow no longer publishes nightly releases. It uploads debug APKs and test reports as CI artifacts."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.nanodata.armsx",
+      "url": "https://github.com/ARMSX2/ARMSX1",
+      "packs": ["standard", "full"],
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true
+      }
+    }
+  }
+}
