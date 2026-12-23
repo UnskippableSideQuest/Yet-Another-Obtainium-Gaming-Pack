@@ -1,0 +1,27 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "armsx3",
+  "name": "ARMSX3",
+  "author": "ARMSX2",
+  "description": "PlayStation 3 emulator based on RPCS3",
+  "category": "emulator",
+  "tags": ["ps3", "arcade", "dual-screen"],
+  "homepage": "https://github.com/ARMSX2/ARMSX3",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.armsx3",
+      "url": "https://github.com/ARMSX2/ARMSX3",
+      "packs": ["standard", "full"],
+      "notes": {
+        "resolution": "Allow fallback because ARMSX3 also publishes iOS-only releases. Keep all arm64-v8a APKs available because they target different Android versions and CPU instruction sets."
+      },
+      "obtainium": {
+        "fallbackToOlderReleases": true,
+        "verifyLatestTag": true
+      }
+    }
+  }
+}
