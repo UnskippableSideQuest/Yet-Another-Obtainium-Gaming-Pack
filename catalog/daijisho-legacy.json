@@ -1,0 +1,32 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "daijisho-legacy",
+  "name": "Daijishō (Legacy)",
+  "author": "TapiocaFox",
+  "description": "Retro game launcher for Android. The GitHub build is discontinued. Updates are available only on Google Play.",
+  "category": "frontend",
+  "homepage": "https://github.com/TapiocaFox/Daijishou",
+  "status": "archived",
+  "notes": {
+    "general": "The maintainer discontinued the GitHub build and now publishes updates only on Google Play. The last universal APK remains available on GitHub."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.magneticchen.daijishou",
+      "url": "https://github.com/TapiocaFox/Daijishou",
+      "packs": ["standard", "full"],
+      "notes": {
+        "resolution": "Remove the release tag's leading v to match the Android version name."
+      },
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
