@@ -1,0 +1,26 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "pokedaisy",
+  "name": "PokeDaisy",
+  "author": "Lidor Itzhari",
+  "description": "Pokémon emulator with a live companion that shows your party, map and battle details",
+  "category": "emulator",
+  "tags": ["gb", "gbc", "gba", "nds", "3ds", "dual-screen"],
+  "homepage": "https://pokedaisy.com/",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.pokedaisy.app",
+      "url": "https://pokedaisy.com/releases/latest",
+      "packs": ["standard", "full"],
+      "obtainium": {
+        "overrideSource": "HTML",
+        "apkFilterRegEx": "PokeDaisy-[0-9.]+\\.apk$",
+        "versionExtractionRegEx": "PokeDaisy-([^/]+)\\.apk$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
