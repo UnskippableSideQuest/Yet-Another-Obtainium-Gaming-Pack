@@ -1,0 +1,27 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "banners-turnip",
+  "name": "Banners-Turnip",
+  "author": "The412Banner",
+  "description": "Automated Mesa Turnip Vulkan driver builds for Qualcomm Adreno GPUs",
+  "category": "drivers",
+  "tags": ["adreno"],
+  "homepage": "https://github.com/The412Banner/Banners-Turnip",
+  "notes": {
+    "resolution": "Preselect the recommended Standard AdrenoTools ZIP for Adreno 6xx and 7xx."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "zip",
+      "mode": "analyze",
+      "url": "https://github.com/The412Banner/Banners-Turnip",
+      "packs": ["full"],
+      "obtainium": {
+        "filterReleaseTitlesByRegEx": "^Turnip v[0-9]",
+        "apkFilterRegEx": "^Turnip-v[0-9.]+-[0-9]+(?:-r[0-9]+)?\\.zip$",
+        "trackOnly": true
+      }
+    }
+  }
+}
