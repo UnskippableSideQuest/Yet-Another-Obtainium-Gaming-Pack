@@ -1,0 +1,27 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "wave-launcher",
+  "name": "Wave Launcher",
+  "author": "WaveLauncher",
+  "description": "Android launcher for games, apps and media with an XMB-style interface and gamepad support",
+  "category": "frontend",
+  "tags": ["dual-screen"],
+  "homepage": "https://github.com/WaveLauncher/WaveLauncher",
+  "notes": {
+    "general": "Wave Launcher identifies 0.9.0 as the final nightly test build before the public 1.0 release."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.ruby.wavelauncher",
+      "url": "https://github.com/WaveLauncher/WaveLauncher",
+      "packs": ["standard", "full"],
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true
+      }
+    }
+  }
+}
