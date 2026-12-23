@@ -1,0 +1,29 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "thor-tuner",
+  "name": "Thor Tuner",
+  "author": "CamdenDk",
+  "description": "Tunes CPU and GPU clocks, refresh rate and fan speed per game and shows live stats on the AYN Thor's bottom screen",
+  "category": "tools",
+  "tags": ["ayn-thor", "dual-screen"],
+  "homepage": "https://github.com/CamdenDk/thor-tuner",
+  "notes": {
+    "resolution": "Follow the GitHub release marked Latest because different releases can share the same Android version name and code. Select the standalone APK for stock devices."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "dev.claude.thortuner",
+      "url": "https://github.com/CamdenDk/thor-tuner",
+      "packs": ["full"],
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "apkFilterRegEx": "-No-Magisk\\.apk$",
+        "versionDetection": false
+      }
+    }
+  }
+}
