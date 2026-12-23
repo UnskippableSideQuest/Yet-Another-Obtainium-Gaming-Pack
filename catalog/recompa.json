@@ -1,0 +1,29 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "recompa",
+  "name": "Recompa",
+  "author": "kalasyan",
+  "description": "Android launcher for installing, updating and playing native game ports",
+  "category": "recomps",
+  "tags": ["multi", "dual-screen"],
+  "homepage": "https://recompa.app/",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "io.github.kalasyan.recompa",
+      "url": "https://github.com/kalasyan/recompa",
+      "packs": ["standard", "full"],
+      "notes": {
+        "resolution": "Follow the stable release linked from the official website. Strip the tag's leading v to match the Android version name."
+      },
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
