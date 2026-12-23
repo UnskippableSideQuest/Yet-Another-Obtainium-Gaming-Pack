@@ -1,0 +1,29 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "mjolnir",
+  "name": "Mjolnir",
+  "author": "blacksheepmvp",
+  "description": "Routes Home button presses to launch apps on one or both screens of the AYN Thor",
+  "category": "tools",
+  "tags": ["ayn-thor", "dual-screen"],
+  "homepage": "https://github.com/blacksheepmvp/mjolnir",
+  "notes": {
+    "resolution": "Follow the release marked Latest on GitHub. Strip the leading v and optional -hotfix suffix to match the Android version name."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "xyz.blacksheep.mjolnir",
+      "url": "https://github.com/blacksheepmvp/mjolnir",
+      "packs": ["full"],
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "versionExtractionRegEx": "^v(.+?)(?:-hotfix)?$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
