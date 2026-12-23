@@ -1,0 +1,26 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "mesa-turnip-driver",
+  "name": "Mesa Turnip Driver",
+  "author": "nihui",
+  "description": "Mesa Turnip Vulkan driver for Qualcomm Adreno 6xx, 7xx and 8xx GPUs. The ZIP contains only libvulkan_freedreno.so for Android apps that load it directly.",
+  "category": "drivers",
+  "tags": ["adreno"],
+  "homepage": "https://github.com/nihui/mesa-turnip-android-driver",
+  "notes": {
+    "resolution": "Follow numbered Mesa releases and skip builds published under the reusable edge tag."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "zip",
+      "mode": "analyze",
+      "url": "https://github.com/nihui/mesa-turnip-android-driver",
+      "packs": ["full"],
+      "obtainium": {
+        "filterReleaseTitlesByRegEx": "^mesa turnip driver for android [0-9]",
+        "trackOnly": true
+      }
+    }
+  }
+}
