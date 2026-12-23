@@ -1,0 +1,24 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "zneko-launcher",
+  "name": "ZNeko Launcher",
+  "author": "zneko-org",
+  "description": "Android emulation frontend for organizing and launching games on single-screen and dual-screen devices",
+  "category": "frontend",
+  "tags": ["dual-screen"],
+  "homepage": "https://github.com/zneko-org/zneko-launcher",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.zneko.launcher",
+      "url": "https://github.com/zneko-org/zneko-launcher",
+      "packs": ["standard", "full"],
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true
+      }
+    }
+  }
+}
