@@ -1,0 +1,28 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "pixel-guide",
+  "name": "Pixel Guide",
+  "author": "rexmont",
+  "description": "Saves game walkthroughs, maps and manuals for offline reading and annotation",
+  "category": "tools",
+  "homepage": "https://pixelguide.app/",
+  "notes": {
+    "resolution": "Follow the release marked Latest on GitHub. Strip the leading v to match the Android version name."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "app.nanostack.pixelguide",
+      "url": "https://github.com/rexmont/Pixel-Guide-Android",
+      "packs": ["full"],
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
