@@ -1,0 +1,29 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "clustertune",
+  "name": "ClusterTune",
+  "author": "AurelioB",
+  "description": "Applies per-game CPU and GPU frequency limits on AYN and Retroid handhelds and rooted Android devices",
+  "category": "tools",
+  "homepage": "https://github.com/AurelioB/ClusterTune",
+  "notes": {
+    "resolution": "Exclude the SHA-256 checksum file. Strip the leading v to match the Android version name."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.aure.clustertune",
+      "url": "https://github.com/AurelioB/ClusterTune",
+      "packs": ["full"],
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "apkFilterRegEx": "\\.apk$",
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
