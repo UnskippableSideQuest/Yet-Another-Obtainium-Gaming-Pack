@@ -1,0 +1,30 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "winlator",
+  "name": "Winlator",
+  "author": "brunodev85",
+  "description": "Runs Windows games and applications on Android using Wine and Box86/Box64",
+  "category": "pc-gaming",
+  "tags": ["windows"],
+  "homepage": "https://winlator.org/",
+  "notes": {
+    "resolution": "Winlator replaces APKs under the same release tag for fixes and final builds. Track the APK update time and disable comparison with the Android version name."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.winlator",
+      "url": "https://github.com/brunodev85/winlator",
+      "packs": ["standard", "full"],
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "releaseDateAsVersion": true,
+        "useLatestAssetDateAsReleaseDate": true,
+        "versionDetection": false
+      }
+    }
+  }
+}
