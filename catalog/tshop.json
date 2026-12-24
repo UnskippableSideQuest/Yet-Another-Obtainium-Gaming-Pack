@@ -3,9 +3,8 @@
   "id": "tshop",
   "name": "tShop",
   "author": "tshop-app",
-  "description": "Curated store for homebrew games, emulators and utilities on the AYN Thor and other Android handhelds",
+  "description": "Curated store for homebrew games, emulators and utilities on Android handhelds",
   "category": "tools",
-  "tags": ["ayn-thor"],
   "homepage": "https://tshop.dev/",
   "channels": {
     "main": {
