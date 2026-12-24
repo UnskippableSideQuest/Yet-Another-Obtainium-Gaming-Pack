@@ -1,0 +1,29 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "es-de-android-apps",
+  "name": "ES-DE Android Apps",
+  "author": "BinaryQuantumSoul",
+  "description": "Imports installed Android apps and their icons into ES-DE",
+  "category": "addons",
+  "homepage": "https://github.com/BinaryQuantumSoul/esde_android_apps",
+  "notes": {
+    "resolution": "Exclude the SHA-1 checksum file. Strip the leading v to match the Android version name."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.quantumsoul.esde_android",
+      "url": "https://github.com/BinaryQuantumSoul/esde_android_apps",
+      "packs": ["full"],
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "apkFilterRegEx": "\\.apk$",
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
