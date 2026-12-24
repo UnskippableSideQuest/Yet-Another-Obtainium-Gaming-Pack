@@ -1,0 +1,29 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "heimdall",
+  "name": "Heimdall",
+  "author": "mastercook777",
+  "description": "Shows game guides, touch controls and hardware stats on the AYN Thor's lower screen",
+  "category": "tools",
+  "tags": ["ayn-thor", "dual-screen"],
+  "homepage": "https://github.com/mastercook777/Heimdall-AYN-Thor-Assistant",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.mastercook777.heimdall",
+      "url": "https://github.com/mastercook777/Heimdall-AYN-Thor-Assistant",
+      "packs": ["full"],
+      "notes": {
+        "resolution": "Include prereleases because Heimdall only publishes public alpha builds. Strip the leading v from the tag and keep the alpha suffix to match the Android version name."
+      },
+      "obtainium": {
+        "includePrereleases": true,
+        "fallbackToOlderReleases": false,
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
