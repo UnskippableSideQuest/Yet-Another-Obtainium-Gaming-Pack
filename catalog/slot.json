@@ -1,0 +1,27 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "slot",
+  "name": "slot",
+  "author": "Baggio94",
+  "description": "Multi-system emulator for Android handhelds that displays games as cartridges on virtual shelves",
+  "category": "emulator",
+  "tags": ["multi"],
+  "homepage": "https://github.com/Baggio94/slot-for-android",
+  "notes": {
+    "general": "Beta and release candidate APKs are GitHub Actions artifacts. The project publishes only stable builds to GitHub Releases."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "fyi.slot.konkr",
+      "url": "https://github.com/Baggio94/slot-for-android",
+      "packs": ["standard", "full"],
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true
+      }
+    }
+  }
+}
