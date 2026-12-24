@@ -1,26 +1,24 @@
 {
   "$schema": "../catalog.schema.json",
-  "id": "cemu-ds",
-  "name": "Cemu DS",
+  "id": "watermelonu",
+  "name": "WatermelonU",
   "author": "SapphireRhodonite",
   "description": "Nintendo Wii U emulator based on Cemu for Android with support for displaying the GamePad on a second screen",
   "category": "emulator",
   "tags": ["wiiu", "dual-screen"],
   "homepage": "https://github.com/SapphireRhodonite/Cemu",
-  "notes": {
-    "general": "This fork shares its Android package ID with SSimco's Cemu port, so the two cannot be installed side by side."
-  },
   "channels": {
     "main": {
       "resolver": "obtainium",
       "artifact": "apk",
       "mode": "analyze",
-      "packageId": "info.cemu.cemu",
+      "packageId": "info.cemu.cemu.watermelonu",
       "url": "https://github.com/SapphireRhodonite/Cemu",
       "packs": ["standard", "full"],
       "obtainium": {
         "fallbackToOlderReleases": false,
-        "verifyLatestTag": true
+        "verifyLatestTag": true,
+        "apkFilterRegEx": "^WatermelonU-.+\\.apk$"
       }
     }
   }
