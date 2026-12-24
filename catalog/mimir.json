@@ -1,0 +1,28 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "mimir",
+  "name": "Mimir",
+  "author": "ItsRetroPup",
+  "description": "Organizes, converts and compresses ROM collections",
+  "category": "tools",
+  "homepage": "https://github.com/ItsRetroPup/Mimir",
+  "notes": {
+    "resolution": "Follow the release marked Latest on GitHub. Strip the leading v to match the Android version name."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "pup.app.mimir",
+      "url": "https://github.com/ItsRetroPup/Mimir",
+      "packs": ["full"],
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
