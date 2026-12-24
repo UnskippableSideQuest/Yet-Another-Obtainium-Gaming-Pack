@@ -1,0 +1,24 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "cemu",
+  "name": "Cemu",
+  "author": "SSimco",
+  "description": "Nintendo Wii U emulator",
+  "category": "emulator",
+  "tags": ["wiiu"],
+  "homepage": "https://github.com/SSimco/Cemu",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "info.cemu.cemu",
+      "url": "https://github.com/SSimco/Cemu",
+      "packs": ["standard", "full"],
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true
+      }
+    }
+  }
+}
