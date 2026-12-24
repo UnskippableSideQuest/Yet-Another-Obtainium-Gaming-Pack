@@ -1,0 +1,27 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "x1-box",
+  "name": "X1 BOX",
+  "author": "izzy2lost",
+  "description": "Original Xbox and Sega Chihiro emulator for Android with xemu and hakuX cores",
+  "category": "emulator",
+  "tags": ["xbox", "arcade"],
+  "homepage": "https://izzy2lost.com/x1box",
+  "notes": {
+    "general": "The arcade tag covers Sega Chihiro because the system registry has no dedicated ID for it."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.izzy2lost.x1box",
+      "url": "https://github.com/izzy2lost/xemu",
+      "packs": ["standard", "full"],
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true
+      }
+    }
+  }
+}
