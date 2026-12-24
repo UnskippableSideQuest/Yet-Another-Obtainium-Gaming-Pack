@@ -1,0 +1,42 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "nethersx2",
+  "name": "NetherSX2",
+  "author": "Trixarian",
+  "description": "PlayStation 2 emulator based on AetherSX2",
+  "category": "emulator",
+  "tags": ["ps2"],
+  "homepage": "https://github.com/Trixarian/NetherSX2-patch",
+  "notes": {
+    "resolution": "Both repositories publish stable and development builds as regular releases, so filter by title. The Android version name includes the AetherSX2 build number."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "xyz.aethersx2.android",
+      "url": "https://github.com/Trixarian/NetherSX2-patch",
+      "packs": ["standard", "full"],
+      "preferred": true,
+      "obtainium": {
+        "filterReleaseTitlesByRegEx": "^NetherSX2 v?[0-9]+(?:\\.[0-9]+)+$",
+        "versionExtractionRegEx": "^v?(.+)$",
+        "matchGroupToUse": "v$1-4248"
+      }
+    },
+    "classic": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "xyz.aethersx2.android",
+      "url": "https://github.com/Trixarian/NetherSX2-classic",
+      "packs": ["full"],
+      "obtainium": {
+        "filterReleaseTitlesByRegEx": "^NetherSX2 Classic v?[0-9]+(?:\\.[0-9]+)+$",
+        "versionExtractionRegEx": "^v?(.+)$",
+        "matchGroupToUse": "v$1-3668"
+      }
+    }
+  }
+}
