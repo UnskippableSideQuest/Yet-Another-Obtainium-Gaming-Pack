@@ -1,0 +1,35 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "yet-another-obtainium-gaming-pack",
+  "name": "Yet Another Obtainium Gaming Pack",
+  "author": "UnskippableSideQuest",
+  "description": "Android gaming catalog for Obtainium with Standard and Full packs.",
+  "category": "resources",
+  "homepage": "https://github.com/UnskippableSideQuest/yet-another-obtainium-gaming-pack",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "json",
+      "mode": "track",
+      "url": "https://github.com/UnskippableSideQuest/yet-another-obtainium-gaming-pack",
+      "packs": ["standard"],
+      "obtainium": {
+        "apkFilterRegEx": "^obtainium-gaming-pack-standard\\.json$",
+        "about": "Tracks the recommended Standard pack. To update, download and import obtainium-gaming-pack-standard.json.",
+        "trackOnly": true
+      }
+    },
+    "full": {
+      "resolver": "obtainium",
+      "artifact": "json",
+      "mode": "track",
+      "url": "https://github.com/UnskippableSideQuest/yet-another-obtainium-gaming-pack",
+      "packs": ["full"],
+      "obtainium": {
+        "apkFilterRegEx": "^obtainium-gaming-pack-full\\.json$",
+        "about": "Tracks the Full pack, including alternative versions and nightly builds. To update, download and import obtainium-gaming-pack-full.json.",
+        "trackOnly": true
+      }
+    }
+  }
+}
