@@ -1,0 +1,30 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "banana-native",
+  "name": "Banana Native",
+  "author": "Wick3dPhant0m",
+  "description": "Runs supported Nintendo Switch 2 games natively on Android and translates their graphics to Vulkan",
+  "category": "recomps",
+  "tags": ["switch-2"],
+  "homepage": "https://git.eden-emu.dev/Wick3dPhant0m/BananaNative",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "dev.bananative.android",
+      "url": "https://git.eden-emu.dev/Wick3dPhant0m/BananaNative",
+      "packs": ["standard", "full"],
+      "notes": {
+        "resolution": "Use Codeberg for Forgejo and select stable v releases. The new maintainer's r releases use a different package and signing key."
+      },
+      "obtainium": {
+        "overrideSource": "Codeberg",
+        "fallbackToOlderReleases": false,
+        "filterReleaseTitlesByRegEx": "^v[0-9]",
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
