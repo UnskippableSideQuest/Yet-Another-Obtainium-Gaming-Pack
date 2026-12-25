@@ -125,9 +125,9 @@
       "filename": "ARMSX2-nightly-20261225-3424f15cb4-Android-arm64.apk",
       "version": "1798216467000000",
       "sha256": "afc7cce7e76ac4456697f07f00034fb892a8756b027f488561dc3984ca3e6116",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/66",
+      "vtAnalysisDate": 1798220669,
+      "vtSavedDate": 1798237954,
       "size": 65296717
     }
   ],
@@ -137,9 +137,9 @@
       "filename": "ARMSX3-1.9.10-a11-armv8.2-sdk29.apk",
       "version": "1.9.10",
       "sha256": "b15b6616e118d4763e00fda54b45689c2b91f20fd3f6e66a8ac65dfb19eee8ec",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/67",
+      "vtAnalysisDate": 1798220717,
+      "vtSavedDate": 1798237971,
       "size": 86396363
     }
   ],
@@ -161,9 +161,9 @@
       "filename": "avalon-0.9.0-beta.31.apk",
       "version": "0.9.0-beta.31",
       "sha256": "ae7aee4bac0f3f84dd8d53081005d3c5bafac6c26846940880c49f2e8937638a",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/66",
+      "vtAnalysisDate": 1798220864,
+      "vtSavedDate": 1798238002,
       "size": 178468158
     }
   ],
@@ -173,9 +173,9 @@
       "filename": "AynRamScript-auto.zip",
       "version": "9.5",
       "sha256": "15ee3aefa311596c9fc52cf4692bf1bd1d654b10657d7cae9a9dc1e5121ce3ca",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/65",
+      "vtAnalysisDate": 1798220892,
+      "vtSavedDate": 1798238018,
       "size": 86548
     }
   ],
@@ -221,9 +221,9 @@
       "filename": "Turnip-v27.0.0-20261225-r3.zip",
       "version": "v27.0.0-20261225-r3",
       "sha256": "b46c337b176ea0deff59ee19830ed7501aea5e15155b591c0ba77d1add849f2a",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/67",
+      "vtAnalysisDate": 1798220924,
+      "vtSavedDate": 1798238034,
       "size": 2642822
     }
   ],
@@ -338,13 +338,13 @@
   "dolphin/dev": [
     {
       "configHash": "28c4a8518eeb460a",
-      "filename": "dolphin-master-2612-45.apk",
-      "version": "2612-45",
-      "sha256": "c09412031e2274564f0f41d7813fa840c9232f9e69b82ac75641f76240f7b9f3",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
-      "size": 22479959
+      "filename": "dolphin-master-2612-47.apk",
+      "version": "2612-47",
+      "sha256": "60f93efcdb6a99e692ab2494e55e33b519913c5bcd49878edf088d985e2fbdfc",
+      "vt": "0/63",
+      "vtAnalysisDate": 1798233940,
+      "vtSavedDate": 1798237922,
+      "size": 22484055
     }
   ],
   "dolphin/main": [
@@ -1085,9 +1085,9 @@
       "filename": "2026-12-25-RetroArch.apk",
       "version": "2026-12-25",
       "sha256": "347a61abdbc3889742ff75bbadcf7683f25888d7b5848725f3f49c898f81ab5c",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/60",
+      "vtAnalysisDate": 1798220799,
+      "vtSavedDate": 1798237986,
       "size": 225471664
     }
   ],
@@ -1407,12 +1407,12 @@
     {
       "configHash": "02aa8a9a97a99fd5",
       "filename": "bionic-vanilla.apk",
-      "version": "v5-0-h",
-      "sha256": "801080557c6c7ed5be140801baab59591ed5226b688dc2083064b36e8cccc502",
-      "vt": "5/47",
-      "vtAnalysisDate": 1797893467,
-      "vtSavedDate": 1798138722,
-      "size": 565908707
+      "version": "5.1",
+      "sha256": "055d1d990e3f24fdb87c5ec0a7ad1981fc556fa30e0f24ce67bb678491996cd3",
+      "vt": "1/54",
+      "vtAnalysisDate": 1798233762,
+      "vtSavedDate": 1798237938,
+      "size": 602744910
     }
   ],
   "winlator/main": [
