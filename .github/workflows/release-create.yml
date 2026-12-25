@@ -17,7 +17,7 @@ on:
 
 permissions: {}
 
-# Serialize publication and all README updates.
+# Serialize publication and generated file updates.
 concurrency:
   group: writes
   queue: max
@@ -407,12 +407,12 @@ jobs:
           echo "::error::$TAG was not published, so its tag was deleted. Select 'Run workflow' in GitHub Actions to start a new run from main."
           exit 1
 
-  # Only the reusable workflow writes the README.
-  readme:
+  generated-files:
+    name: Update generated files
     needs: publish
     permissions:
       contents: write
-    uses: ./.github/workflows/readme-generate.yml
+    uses: ./.github/workflows/generated-files-update.yml
     with:
       origin: release
     secrets:

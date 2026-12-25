@@ -20,6 +20,7 @@ concurrency:
 
 jobs:
   process:
+    name: Process tracking
     if: >-
       github.ref == 'refs/heads/main' &&
       (github.event_name == 'workflow_dispatch' || github.event.repository.visibility == 'public')
@@ -29,12 +30,8 @@ jobs:
     permissions:
       contents: read
     outputs:
-      main: ${{ steps.pin.outputs.main }}
       tag: ${{ steps.pin.outputs.tag }}
-      release: ${{ steps.pin.outputs.release }}
       state: ${{ steps.pin.outputs.state }}
-      stateChanged: ${{ steps.track.outputs.changed }}
-      readmeChanged: ${{ steps.preview.outcome == 'failure' || steps.preview.outputs.changed == 'true' }}
       artifact: ${{ steps.artifact.outputs.artifact-id }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -56,19 +53,13 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
           VT_API_KEY: ${{ secrets.VT_API_KEY }}
-          STATE: ${{ steps.pin.outputs.state }}
         run: |
           set +x
           set -euo pipefail
           work="$YARD_TEMP/tracking"
           out="$RUNNER_TEMP/tracking"
           mkdir "$work" "$out"
-          if [[ -n $STATE ]]; then
-            cp "$RUNNER_TEMP/published/tracking.json" "$work/initial"
-          else
-            printf '{}\n' > "$work/initial"
-          fi
-          cp "$work/initial" "$out/tracking.json"
+          cp "$RUNNER_TEMP/published/tracking.json" "$out/tracking.json"
 
           # Treat source metadata as text on the same live stream as both markers.
           marker=$(cat /proc/sys/kernel/random/uuid)
@@ -89,21 +80,11 @@ jobs:
             [[ -f $file && ! -L $file && $links == 1 ]]
           done
           jq -es 'length == 1 and (.[0] | type == "object")' "$out/tracking.json" >/dev/null 2>&1
-          changed=true
-          if cmp -s "$work/initial" "$out/tracking.json"; then
-            [[ ! -s $out/message ]]
-            if [[ -z $STATE ]]; then
-              printf '[tracking] Initialize snapshot\n' > "$out/message"
-            else
-              changed=false
-            fi
-          else
-            comparison=$?
-            (( comparison == 1 )) || exit "$comparison"
-            IFS= read -r subject < "$out/message"
-            [[ $subject == '[tracking] '[A-Z]* ]]
+          if [[ ! -s $out/message ]]; then
+            printf '[tracking] Refresh generated files\n' > "$out/message"
           fi
-          echo "changed=$changed" >> "$GITHUB_OUTPUT"
+          IFS= read -r subject < "$out/message"
+          [[ $subject == '[tracking] '[A-Z]* ]]
       - name: Display the tracking summary
         if: steps.track.outcome == 'success'
         continue-on-error: true
@@ -111,33 +92,11 @@ jobs:
         run: |
           cat "$YARD_TEMP/tracking/summary" 2>/dev/null >> "$GITHUB_STEP_SUMMARY" ||
             echo "::warning::Could not display the tracking summary."
-      - name: Compare an offline preview
-        id: preview
-        if: steps.pin.outputs.tag != ''
-        continue-on-error: true
-        shell: bash
-        run: |
-          set +x
-          yard --diagnostics-fd 3 readme-generate --repository "$GITHUB_REPOSITORY" \
-            --catalog "$RUNNER_TEMP/published/catalog" --state "$RUNNER_TEMP/tracking/tracking.json" \
-            --output "$RUNNER_TEMP/preview.md" 3>&2 >/dev/null 2>&1
-          [[ -s $RUNNER_TEMP/preview.md && ! -L $RUNNER_TEMP/preview.md ]]
-          changed=true
-          test -f README.md && test ! -L README.md || exit 1
-          if cmp -s README.md "$RUNNER_TEMP/preview.md"; then
-            changed=false
-          else
-            comparison=$?
-            (( comparison == 1 )) || exit "$comparison"
-          fi
-          echo "changed=$changed" >> "$GITHUB_OUTPUT"
-      - if: steps.preview.outcome == 'failure'
-        run: echo "::warning::Preview failed. Requesting a fresh render."
       - name: Remove the private environment
         if: always() && env.YARD_TEMP != ''
         run: rm -rf -- "$YARD_TEMP" >/dev/null 2>&1 || true
       - id: artifact
-        if: steps.track.outputs.changed == 'true'
+        if: steps.track.outcome == 'success'
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: tracking-${{ github.run_attempt }}
@@ -147,96 +106,20 @@ jobs:
           retention-days: 7
           if-no-files-found: error
 
-  write:
+  generated-files:
+    name: Update generated files
     needs: process
-    if: needs.process.outputs.stateChanged == 'true'
-    runs-on: ubuntu-26.04
-    permissions:
-      contents: write
-    outputs:
-      revision: ${{ steps.persist.outputs.revision }}
-    steps:
-      - name: Require the prepared artifact
-        env:
-          ARTIFACT: ${{ needs.process.outputs.artifact }}
-        run: '[[ $ARTIFACT =~ ^[1-9][0-9]*$ ]]'
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          ref: ${{ needs.process.outputs.main }}
-      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
-        with:
-          artifact-ids: ${{ needs.process.outputs.artifact }}
-          merge-multiple: true
-          path: ${{ runner.temp }}/tracking
-      - name: Persist the snapshot
-        id: persist
-        shell: bash
-        env:
-          GH_TOKEN: ${{ github.token }}
-          TAG: ${{ needs.process.outputs.tag }}
-          RELEASE: ${{ needs.process.outputs.release }}
-          STATE: ${{ needs.process.outputs.state }}
-        run: |
-          out="$RUNNER_TEMP/tracking"
-          test -d "$out" && test ! -L "$out" || exit 1
-          shopt -s nullglob dotglob
-          files=("$out"/*)
-          test "${#files[@]}" = 2
-          for file in "$out/tracking.json" "$out/message"; do
-            links=$(stat -c %h "$file")
-            [[ -f $file && ! -L $file && -s $file && $links == 1 ]]
-          done
-          IFS= read -r subject < "$out/message"
-          [[ $subject == '[tracking] '[A-Z]* ]]
-          if ! latest=$(gh api "repos/$GITHUB_REPOSITORY/releases/latest" 2>/dev/null |
-              jq -ers 'select(length == 1) | .[0] | select(.draft == false and .prerelease == false) |
-                .tag_name | select(type == "string")' 2>/dev/null); then
-            echo "::error::Failed to recheck releases/latest before writing." >&2
-            exit 1
-          fi
-          test "$latest" = "$TAG"
-          git fetch -q --no-tags --depth=1 origin "refs/tags/$TAG"
-          published=$(git rev-parse --verify 'FETCH_HEAD^{commit}')
-          test "$published" = "$RELEASE"
-          current=$(git ls-remote origin refs/heads/tracking | cut -f1)
-          test "$current" = "$STATE"
-          if [ -n "$STATE" ]; then
-            git fetch -q --no-tags --depth=1 origin refs/heads/tracking
-            revision=$(git rev-parse --verify FETCH_HEAD)
-            test "$revision" = "$STATE"
-            tree=$(git ls-tree "$STATE")
-            [[ $tree =~ ^100(644|755)[[:space:]]blob[[:space:]][0-9a-f]+[[:space:]]tracking\.json$ ]]
-            git update-ref --no-deref HEAD "$STATE"
-          else
-            git symbolic-ref HEAD refs/heads/initial-tracking
-          fi
-          # Build a single-file index without checking out the tracking branch.
-          git read-tree --empty
-          blob=$(git hash-object -w --no-filters "$out/tracking.json")
-          git update-index --add --cacheinfo "100644,$blob,tracking.json"
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -q --cleanup=verbatim -F "$out/message"
-          git push --force-with-lease="refs/heads/tracking:$STATE" origin HEAD:refs/heads/tracking
-          revision=$(git rev-parse HEAD)
-          echo "revision=$revision" >> "$GITHUB_OUTPUT"
-
-  readme:
-    needs: [process, write]
-    if: >-
-      !cancelled() && needs.process.result == 'success' && needs.process.outputs.tag != '' &&
-      needs.process.outputs.readmeChanged == 'true' &&
-      ((needs.process.outputs.stateChanged == 'true' && needs.write.result == 'success') ||
-       (needs.process.outputs.stateChanged == 'false' && needs.write.result == 'skipped'))
+    if: needs.process.outputs.tag != ''
     concurrency:
       group: writes
       queue: max
     permissions:
       contents: write
-    uses: ./.github/workflows/readme-generate.yml
+    uses: ./.github/workflows/generated-files-update.yml
     with:
       origin: tracking
-      tracking_revision: ${{ needs.write.outputs.revision }}
+      tracking_base: ${{ needs.process.outputs.state }}
+      tracking_artifact: ${{ needs.process.outputs.artifact }}
     secrets:
       YARD_REPOSITORY: ${{ secrets.YARD_REPOSITORY }}
       YARD_TOKEN: ${{ secrets.YARD_TOKEN }}

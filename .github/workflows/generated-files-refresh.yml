@@ -1,26 +1,27 @@
 # SPDX-FileCopyrightText: UnskippableSideQuest
 # SPDX-License-Identifier: GPL-3.0-or-later
 
-name: Update README
+name: Refresh generated files
 
 on:
   workflow_dispatch:
 
 permissions: {}
 
-# Serialize publication and all README updates.
+# Serialize publication and generated file updates.
 concurrency:
   group: writes
   queue: max
 
 jobs:
-  readme:
+  generated-files:
+    name: Update generated files
     if: github.ref == 'refs/heads/main'
     permissions:
       contents: write
-    uses: ./.github/workflows/readme-generate.yml
+    uses: ./.github/workflows/generated-files-update.yml
     with:
-      origin: readme
+      origin: refresh
     secrets:
       YARD_REPOSITORY: ${{ secrets.YARD_REPOSITORY }}
       YARD_TOKEN: ${{ secrets.YARD_TOKEN }}

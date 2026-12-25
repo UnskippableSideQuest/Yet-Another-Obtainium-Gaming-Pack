@@ -1,0 +1,220 @@
+# SPDX-FileCopyrightText: UnskippableSideQuest
+# SPDX-License-Identifier: GPL-3.0-or-later
+
+name: Update generated files (reusable)
+
+# Callers hold writes. Acquiring it again here would deadlock.
+on:
+  workflow_call:
+    secrets:
+      YARD_REPOSITORY:
+        required: true
+      YARD_TOKEN:
+        required: true
+    inputs:
+      origin:
+        type: string
+        required: true
+      tracking_base:
+        type: string
+        default: ''
+      tracking_artifact:
+        type: string
+        default: ''
+
+permissions: {}
+
+jobs:
+  build:
+    name: Build
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-26.04
+    permissions:
+      contents: read
+    environment: {name: production, deployment: false}
+    outputs:
+      main: ${{ steps.pin.outputs.main }}
+      tag: ${{ steps.pin.outputs.tag }}
+      release: ${{ steps.pin.outputs.release }}
+      artifact: ${{ steps.artifact.outputs.artifact-id }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: refs/heads/main
+          persist-credentials: false
+      - id: pin
+        uses: ./.github/actions/published
+      - name: Check the call
+        shell: bash
+        env:
+          ORIGIN: ${{ inputs.origin }}
+          BASE: ${{ inputs.tracking_base }}
+          ARTIFACT: ${{ inputs.tracking_artifact }}
+          TAG: ${{ steps.pin.outputs.tag }}
+          STATE: ${{ steps.pin.outputs.state }}
+        run: |
+          case "$ORIGIN" in
+            tracking)
+              [[ $ARTIFACT =~ ^[1-9][0-9]*$ ]]
+              if [[ -z $TAG || $BASE != "$STATE" ]]; then
+                echo "::error::Tracking requires a published release and an unchanged snapshot."
+                exit 1
+              fi ;;
+            refresh|release) [[ -z $BASE && -z $ARTIFACT ]] ;;
+            *) exit 1 ;;
+          esac
+          if [[ -n $TAG ]]; then
+            mkdir "$RUNNER_TEMP/generated-files"
+          fi
+      - uses: ./.github/actions/setup-yard
+        if: steps.pin.outputs.tag != ''
+        with:
+          repository: ${{ secrets.YARD_REPOSITORY }}
+          token: ${{ secrets.YARD_TOKEN }}
+          tag: ${{ vars.YARD_TAG }}
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        if: inputs.origin == 'tracking'
+        with:
+          artifact-ids: ${{ inputs.tracking_artifact }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/generated-files
+      - name: Generate the README and catalog
+        if: steps.pin.outputs.tag != ''
+        shell: bash
+        env:
+          TAG: ${{ steps.pin.outputs.tag }}
+          ORIGIN: ${{ inputs.origin }}
+        run: |
+          set +x
+          data="$RUNNER_TEMP/published"
+          out="$RUNNER_TEMP/generated-files"
+          test -d "$out" && test ! -L "$out" || exit 1
+          shopt -s nullglob dotglob
+          if [[ $ORIGIN == tracking ]]; then
+            files=("$out"/*)
+            test "${#files[@]}" = 2
+            for file in "$out/tracking.json" "$out/message"; do
+              links=$(stat -c %h "$file")
+              [[ -f $file && ! -L $file && -s $file && $links == 1 ]]
+            done
+          else
+            cp "$data/tracking.json" "$out/tracking.json"
+            if [[ $ORIGIN == release ]]; then
+              printf '[release] Update generated files for %s\n' "$TAG" > "$out/message"
+            else
+              printf '[refresh] Update generated files\n' > "$out/message"
+            fi
+          fi
+          IFS= read -r subject < "$out/message"
+          [[ $subject == "[$ORIGIN] "[A-Z]* ]]
+
+          yard --diagnostics-fd 3 readme-generate --repository "$GITHUB_REPOSITORY" \
+            --catalog "$data/catalog" --state "$out/tracking.json" \
+            --output "$out/README.md" 3>&2 >/dev/null 2>&1
+          catalog=$(awk '
+            $0 == "## 🎮 Catalog" { starts++ }
+            $0 == "## 💡 Acknowledgment" { ends++ }
+            starts && !ends && NF { lines++ }
+            starts && !ends
+            END { exit !(starts == 1 && ends == 1 && lines > 1) }
+          ' "$out/README.md")
+          printf '%s\n' "$catalog" > "$out/CATALOG.md"
+
+          files=("$out"/*)
+          test "${#files[@]}" = 4
+          for file in "$out/README.md" "$out/CATALOG.md" "$out/tracking.json" "$out/message"; do
+            links=$(stat -c %h "$file")
+            [[ -f $file && ! -L $file && -s $file && $links == 1 ]]
+          done
+      - name: Remove the private environment
+        if: always() && env.YARD_TEMP != ''
+        run: rm -rf -- "$YARD_TEMP" >/dev/null 2>&1 || true
+      - id: artifact
+        if: steps.pin.outputs.tag != ''
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: generated-files-${{ github.run_attempt }}
+          path: |
+            ${{ runner.temp }}/generated-files/README.md
+            ${{ runner.temp }}/generated-files/CATALOG.md
+            ${{ runner.temp }}/generated-files/tracking.json
+            ${{ runner.temp }}/generated-files/message
+          retention-days: 7
+          if-no-files-found: error
+
+  apply:
+    name: Apply
+    needs: build
+    if: needs.build.outputs.tag != ''
+    runs-on: ubuntu-26.04
+    permissions:
+      contents: write
+    env:
+      MAIN: ${{ needs.build.outputs.main }}
+      TAG: ${{ needs.build.outputs.tag }}
+      RELEASE: ${{ needs.build.outputs.release }}
+      ORIGIN: ${{ inputs.origin }}
+    steps:
+      - name: Require the prepared artifact
+        env:
+          ARTIFACT: ${{ needs.build.outputs.artifact }}
+        run: '[[ $ARTIFACT =~ ^[1-9][0-9]*$ ]]'
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ needs.build.outputs.main }}
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          artifact-ids: ${{ needs.build.outputs.artifact }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/generated-files
+      - name: Apply generated files
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          out="$RUNNER_TEMP/generated-files"
+          test -d "$out" && test ! -L "$out" || exit 1
+          shopt -s nullglob dotglob
+          files=("$out"/*)
+          test "${#files[@]}" = 4
+          for file in "$out/README.md" "$out/CATALOG.md" "$out/tracking.json" "$out/message"; do
+            links=$(stat -c %h "$file")
+            [[ -f $file && ! -L $file && -s $file && $links == 1 ]]
+          done
+          IFS= read -r subject < "$out/message"
+          [[ $subject == "[$ORIGIN] "[A-Z]* ]]
+          head=$(git rev-parse HEAD)
+          test "$head" = "$MAIN"
+          test ! -L README.md
+          test ! -L CATALOG.md
+          cp -T "$out/README.md" README.md
+          cp -T "$out/CATALOG.md" CATALOG.md
+          cp -T "$out/tracking.json" data/tracking.json
+          git add -- README.md CATALOG.md data/tracking.json
+          if git diff --cached --quiet; then
+            echo "Nothing changed." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          else
+            [[ $? == 1 ]] || exit 1
+          fi
+          if [[ $ORIGIN != tracking ]] && ! git diff --cached --quiet -- data/tracking.json; then
+            echo "::error::Only tracking may change data/tracking.json."
+            exit 1
+          fi
+
+          remote_main=$(git ls-remote origin refs/heads/main | cut -f1)
+          test "$remote_main" = "$MAIN"
+          if ! gh api "repos/$GITHUB_REPOSITORY/releases/latest" 2>/dev/null |
+              jq -es --arg tag "$TAG" 'length == 1 and (.[0] |
+                .draft == false and .prerelease == false and .tag_name == $tag)' >/dev/null 2>&1; then
+            echo "::error::Cannot confirm the pinned release at releases/latest before writing." >&2
+            exit 1
+          fi
+          git fetch -q --no-tags --depth=1 origin "refs/tags/$TAG"
+          published=$(git rev-parse --verify 'FETCH_HEAD^{commit}')
+          test "$published" = "$RELEASE"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q --cleanup=verbatim -F "$out/message"
+          git push --force-with-lease="refs/heads/main:$MAIN" origin HEAD:refs/heads/main
+          echo "Published changes to generated files on main." >> "$GITHUB_STEP_SUMMARY"
