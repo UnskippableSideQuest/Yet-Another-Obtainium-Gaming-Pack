@@ -10,7 +10,10 @@
 
 {% macro report(row) -%}
 {% if row.vt -%}
-{{ row.vt|badge(row.sha256, row.filename, 'brightgreen' if row.alerts == 0 else 'orange' if row.alerts <= 10 else 'red', 6) }}
+{% set label = row.vt_analysis_date|date('%d%b%y') -%}
+{% set day = row.vt_analysis_date|date('%Y-%m-%d') -%}
+{% set alt = 'VirusTotal ' ~ row.vt ~ (', analyzed ' ~ day ~ ' UTC' if day else '') ~ (', ' ~ row.filename if row.filename else '') -%}
+{{ row.vt|badge(row.sha256, 'brightgreen' if row.alerts == 0 else 'orange' if row.alerts <= 10 else 'red', label or 'VT', alt) }}
 {%- else %}-{% endif %}
 {%- endmacro -%}
 
@@ -35,7 +38,7 @@
 
 ## 🎮 Catalog
 
-Use **Add to Obtainium** for individual apps or download the **{{ packs.full.name|download(packs.full.url) }}** pack for extra versions like nightly builds.
+Use **Add** in the Obtainium column for individual apps or download the **{{ packs.full.name|download(packs.full.url) }}** pack for extra versions like nightly builds.
 
 - **In pack** - Included in the Standard pack.
 - **Dual Screen** - Supports dual-screen devices.
@@ -65,7 +68,8 @@ Click any badge to view the full report.
 
 - **Detections** - We count vendors that flag the file as malicious or suspicious. Counts can change or differ from VirusTotal. Outages can delay updates.
 - **File** - We check the first file that meets the configured filters. We select APKs before filtering by architecture, so your device may use a different APK.
-- **SHA-256** - A published hash lets us reuse a report without downloading the file. Badges show the first six characters. Compare the full hash in the report with the SHA-256 of your download.
+- **Analysis date** - The badge shows the date of the VirusTotal analysis in UTC.
+- **SHA-256** - A published hash lets us reuse a report without downloading the file. Compare the full hash in the report with the SHA-256 of your download.
 
 VirusTotal data is subject to its own terms of service.
 
@@ -75,9 +79,9 @@ VirusTotal data is subject to its own terms of service.
 
 {% endif %}{% for group in category.groups %}{% if group.name %}#### {{ group.name|heading }}
 
-{% endif %}| Project | In pack | Dual Screen | Import | Version | VirusTotal |
+{% endif %}| Project | In pack | Dual Screen | Obtainium | Version | VirusTotal |
 |---|:---:|:---:|:---:|:---:|:---:|{% for row in group.rows %}
-| {{ title(row) }} | {{ mark('standard' in row.packs) }} | {{ mark('dual-screen' in row.tags) }} | {{ 'Add to Obtainium'|import_link(row.import_url) }} | {% if row.version %}{{ row.version|version(12, 4) }}{% else %}-{% endif %} | {{ report(row) }} |{% endfor %}
+| {{ title(row) }} | {{ mark('standard' in row.packs) }} | {{ mark('dual-screen' in row.tags) }} | {{ 'Add'|import_link(row.import_url) }} | {% if row.version %}{{ row.version|version(12, 4) }}{% else %}-{% endif %} | {{ report(row) }} |{% endfor %}
 {% if not loop.last %}
 {% endif %}{% endfor %}{% endfor %}
 ## 💡 Acknowledgment
