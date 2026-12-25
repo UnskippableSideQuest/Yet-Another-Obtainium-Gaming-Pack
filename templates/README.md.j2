@@ -10,7 +10,7 @@
 
 {% macro report(row) -%}
 {% if row.vt -%}
-{% set label = row.vt_analysis_date|date('%d%b%y') -%}
+{% set label = row.vt_analysis_date|date('%d %b %y') -%}
 {% set day = row.vt_analysis_date|date('%Y-%m-%d') -%}
 {% set alt = 'VirusTotal ' ~ row.vt ~ (', analyzed ' ~ day ~ ' UTC' if day else '') ~ (', ' ~ row.filename if row.filename else '') -%}
 {{ row.vt|badge(row.sha256, 'brightgreen' if row.alerts == 0 else 'orange' if row.alerts <= 10 else 'red', label or 'VT', alt) }}
@@ -21,11 +21,21 @@
 {% if enabled %}✓{% else %}-{% endif %}
 {%- endmacro -%}
 
-# {{ project.name|heading }}
+<h1 align="center">{{ project.name|tooltip }}</h1>
 
-## 📖 About
+<p align="center">{{ project.description|tooltip }}</p>
 
-{{ project.description|markdown }}
+<p align="center">
+  <sub>
+    <a href="CATALOG.md"><strong>🎮 View full catalog</strong></a>
+    &nbsp;·&nbsp;
+    <a href="{{ (project.url ~ '/releases/latest')|url }}">📦 Latest release</a>
+    &nbsp;·&nbsp;
+    <a href="CONTRIBUTING.md">🤝 Contributing</a>
+  </sub>
+</p>
+
+---
 
 <a name="import-the-pack"></a>
 

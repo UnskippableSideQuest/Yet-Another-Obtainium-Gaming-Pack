@@ -163,8 +163,18 @@ jobs:
           else
             [[ $? == 1 ]] || exit 1
           fi
+          test ! -L CATALOG.md
+          catalog=$(awk '
+            $0 == "## 🎮 Catalog" { starts++ }
+            $0 == "## 💡 Acknowledgment" { ends++ }
+            starts && !ends && NF { lines++ }
+            starts && !ends
+            END { exit !(starts == 1 && ends == 1 && lines > 1) }
+          ' README.md)
+          printf '%s\n' "$catalog" > CATALOG.md
+          git add -- CATALOG.md
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -q --cleanup=verbatim -F "$out/message" -- README.md
+          git commit -q --cleanup=verbatim -F "$out/message" -- README.md CATALOG.md
           git push --force-with-lease="refs/heads/main:$MAIN" origin HEAD:refs/heads/main
-          echo "Updated README.md on main." >> "$GITHUB_STEP_SUMMARY"
+          echo "Updated README.md and refreshed CATALOG.md on main." >> "$GITHUB_STEP_SUMMARY"
