@@ -1,0 +1,29 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "alpine",
+  "name": "Alpine",
+  "author": "AlpineBuilds",
+  "description": "Runs supported Nintendo Switch 2 games natively on Android with interactive maps and other tools on a second screen",
+  "category": "recomps",
+  "tags": ["switch-2", "dual-screen"],
+  "homepage": "https://github.com/AlpineBuilds/alpine-releases",
+  "notes": {
+    "resolution": "Alpine publishes its Android builds as GitHub prereleases."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "dev.nxnative.android.thormesh",
+      "url": "https://github.com/AlpineBuilds/alpine-releases",
+      "packs": ["standard", "full"],
+      "obtainium": {
+        "includePrereleases": true,
+        "fallbackToOlderReleases": false,
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
