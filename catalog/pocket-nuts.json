@@ -1,0 +1,29 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "pocket-nuts",
+  "name": "Pocket Nuts",
+  "author": "BruhMeh",
+  "description": "Manages performance, fan speed and charging limits on AYANEO and KONKR handhelds",
+  "category": "tools",
+  "tags": ["ayaneo", "dual-screen"],
+  "homepage": "https://github.com/BruhMeh/pocket-nuts",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.brumeh.pocketnuts",
+      "url": "https://github.com/BruhMeh/pocket-nuts",
+      "packs": ["full"],
+      "notes": {
+        "resolution": "Strip the leading v from the release tag to match the Android version name."
+      },
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
