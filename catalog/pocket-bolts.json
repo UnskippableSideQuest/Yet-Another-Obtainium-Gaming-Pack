@@ -1,0 +1,29 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "pocket-bolts",
+  "name": "Pocket Bolts",
+  "author": "BruhMeh",
+  "description": "Sets up RetroArch and standalone emulators on AYANEO and KONKR handhelds",
+  "category": "tools",
+  "tags": ["ayaneo", "dual-screen"],
+  "homepage": "https://github.com/BruhMeh/pocket-bolts",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.brumeh.pocketbolts",
+      "url": "https://github.com/BruhMeh/pocket-bolts",
+      "packs": ["full"],
+      "notes": {
+        "resolution": "Strip the leading v from the release tag to match the Android version name."
+      },
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
