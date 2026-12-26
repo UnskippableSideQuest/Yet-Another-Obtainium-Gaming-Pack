@@ -1,0 +1,29 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "boomdroid",
+  "name": "BoomDroid",
+  "author": "ItsRetroPup",
+  "description": "Runs classic PC shooters through bundled engine ports and displays live maps on a second screen",
+  "category": "recomps",
+  "tags": ["pc", "dual-screen"],
+  "homepage": "https://github.com/ItsRetroPup/BoomDroid",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "io.github.itsretropup.boomdroid",
+      "url": "https://github.com/ItsRetroPup/BoomDroid",
+      "packs": ["standard", "full"],
+      "notes": {
+        "resolution": "Strip the leading v from the release tag to match the Android version name."
+      },
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
