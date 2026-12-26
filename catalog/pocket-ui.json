@@ -1,0 +1,31 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "pocket-ui",
+  "name": "pocket-ui",
+  "author": "robbyczgw-cla",
+  "description": "Retro gaming frontend with built-in emulator cores, support for external emulators and second-screen controls",
+  "category": "frontend",
+  "tags": ["dual-screen"],
+  "homepage": "https://pocketui.xyz/",
+  "notes": {
+    "resolution": "GitHub marks stable Android releases as prereleases. The official Obtainium title filter excludes beta builds and releases for other platforms."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "xyz.pocketui.app",
+      "url": "https://github.com/robbyczgw-cla/pocket-ui",
+      "packs": ["standard", "full"],
+      "obtainium": {
+        "includePrereleases": true,
+        "fallbackToOlderReleases": true,
+        "filterReleaseTitlesByRegEx": "^pocket-ui for Android ",
+        "apkFilterRegEx": "^pocket-ui-android\\.apk$",
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
