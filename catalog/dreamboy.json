@@ -1,0 +1,29 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "dreamboy",
+  "name": "DreamBoy",
+  "author": "tengencode",
+  "description": "Emulates Game Boy, Game Boy Color, Game Boy Advance, NES, SNES, Master System, Game Gear and SG-1000",
+  "category": "emulator",
+  "tags": ["multi"],
+  "homepage": "https://github.com/tengencode/DreamBoy",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.tengen.dreamboy",
+      "url": "https://github.com/tengencode/DreamBoy",
+      "packs": ["standard", "full"],
+      "notes": {
+        "resolution": "Strip the leading v from the release tag to match the Android version name."
+      },
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
