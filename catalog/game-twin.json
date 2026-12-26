@@ -17,7 +17,7 @@
       "mode": "analyze",
       "packageId": "com.twinlore.app",
       "url": "https://github.com/alpha-minus/game-twin",
-      "packs": ["full"],
+      "packs": ["standard", "full"],
       "obtainium": {
         "fallbackToOlderReleases": false,
         "verifyLatestTag": true

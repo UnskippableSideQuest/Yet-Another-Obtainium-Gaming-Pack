@@ -16,7 +16,7 @@
       "mode": "analyze",
       "packageId": "com.med.sleepmanager",
       "url": "https://github.com/Baggio94/SleepManager",
-      "packs": ["full"],
+      "packs": ["standard", "full"],
       "obtainium": {
         "fallbackToOlderReleases": false,
         "verifyLatestTag": true,
