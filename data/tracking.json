@@ -62,13 +62,13 @@
   "alpine/main": [
     {
       "configHash": "f1ccee1ef7d53487",
-      "filename": "Alpine-test-2.0.795-Thor-Max.apk",
-      "version": "2.0.795",
-      "sha256": "52ab341e3174258cf2e2cf7b94ecc07e8f1c4d7ec5110c2e5be5780c77835a82",
+      "filename": "Alpine-test-2.0.797-Thor-Max.apk",
+      "version": "2.0.797",
+      "sha256": "c507c62f459e8fb20e444bd096f834f00ad6338f55ee87fdc8cddf8605a71669",
       "vt": null,
       "vtAnalysisDate": null,
       "vtSavedDate": null,
-      "size": 49019702
+      "size": 49044355
     }
   ],
   "aps3e/main": [
@@ -146,12 +146,12 @@
   "armsx2/nightly": [
     {
       "configHash": "92bd29f2fa33388d",
-      "filename": "ARMSX2-nightly-20261226-d4357bebb0-Android-arm64.apk",
-      "version": "1798269726000000",
-      "sha256": "cf0fae6dcbf9e8d3697443ccd4486bc4da866e99b0ffe12d3d2b0c38960e2e24",
-      "vt": "0/68",
-      "vtAnalysisDate": 1798279633,
-      "vtSavedDate": 1798280562,
+      "filename": "ARMSX2-nightly-20261226-cae5f600e0-Android-arm64.apk",
+      "version": "1798299789000000",
+      "sha256": "85a46ae7ab8ca6a71004cbbaf04b6a4db06a2b5e3047f41ee9682a0f236fe3b1",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
       "size": 64739661
     }
   ],
@@ -182,13 +182,13 @@
   "avalon/main": [
     {
       "configHash": "9726711caa238185",
-      "filename": "avalon-0.9.0-beta.31.apk",
-      "version": "0.9.0-beta.31",
-      "sha256": "ae7aee4bac0f3f84dd8d53081005d3c5bafac6c26846940880c49f2e8937638a",
-      "vt": "0/66",
-      "vtAnalysisDate": 1798220864,
-      "vtSavedDate": 1798238002,
-      "size": 178468158
+      "filename": "avalon-0.9.0-beta.32.apk",
+      "version": "0.9.0-beta.32",
+      "sha256": "e2c24af631f999de596fac0c6398de2cffbb61e2c97c8b8f94de727fa51b9b10",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 188422326
     }
   ],
   "aynramscript/main": [
@@ -206,13 +206,13 @@
   "azahar-rf/main": [
     {
       "configHash": "19fe9a104ce6e277",
-      "filename": "azahar-rf-333d9c782.apk",
-      "version": "333d9c782-vanilla",
-      "sha256": "226f3f723441afa5535e61a4c949b0a92885237a911a2115c2b9d4ad2bcd4496",
-      "vt": "0/60",
-      "vtAnalysisDate": 1797871702,
-      "vtSavedDate": 1798137630,
-      "size": 49053719
+      "filename": "azahar-rf-097eb754f.apk",
+      "version": "097eb754f-vanilla",
+      "sha256": "706dd3b82896f88b772bffec209d9c3d5fa24fa27a76b27109946beb512b948c",
+      "vt": "0/66",
+      "vtAnalysisDate": 1798209282,
+      "vtSavedDate": 1798302622,
+      "size": 49256020
     }
   ],
   "azahar/main": [
@@ -242,13 +242,13 @@
   "banners-turnip/main": [
     {
       "configHash": "378c5acdd182ab22",
-      "filename": "Turnip-v27.0.0-20261225-r3.zip",
-      "version": "v27.0.0-20261225-r3",
-      "sha256": "b46c337b176ea0deff59ee19830ed7501aea5e15155b591c0ba77d1add849f2a",
-      "vt": "0/67",
-      "vtAnalysisDate": 1798220924,
-      "vtSavedDate": 1798238034,
-      "size": 2642822
+      "filename": "Turnip-v27.0.0-20261226.zip",
+      "version": "v27.0.0-20261226",
+      "sha256": "349e3885212b9c718b66376bbd7cd186c91f57b006c9c0f4faf2cbdfcf8efd9e",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 2642811
     }
   ],
   "bifrost/main": [
@@ -269,9 +269,9 @@
       "filename": "BoomDroid-0.3.0.apk",
       "version": "0.3.0",
       "sha256": "b080992689edaa69160b893dcc29389580e88f92f12813bf568cb09e6b6822e4",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/61",
+      "vtAnalysisDate": 1798280260,
+      "vtSavedDate": 1798302926,
       "size": 98537306
     }
   ],
@@ -317,9 +317,9 @@
       "filename": "cia3dsnds-v1.6.0.apk",
       "version": "1.6.0",
       "sha256": "4b7313c936be0c8d76a11c2bc53a09b1084ea6848ea5cb76aa1c8e7d10acd313",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/68",
+      "vtAnalysisDate": 1798280437,
+      "vtSavedDate": 1798302974,
       "size": 13323376
     }
   ],
@@ -386,12 +386,12 @@
   "dolphin/dev": [
     {
       "configHash": "28c4a8518eeb460a",
-      "filename": "dolphin-master-2612-78.apk",
-      "version": "2612-78",
-      "sha256": "5dd8ecb0ef30a2ab2eb983c5650f95d3f008fc0bab27ae05d4f594a1613184b9",
-      "vt": "0/66",
-      "vtAnalysisDate": 1798267007,
-      "vtSavedDate": 1798279647,
+      "filename": "dolphin-master-2612-80.apk",
+      "version": "2612-80",
+      "sha256": "09e8e05640ac0718bff7f4b0ea2b259819e39f193809b6caae834c462b1cad5c",
+      "vt": "0/62",
+      "vtAnalysisDate": 1798289177,
+      "vtSavedDate": 1798302638,
       "size": 22537303
     }
   ],
@@ -413,9 +413,9 @@
       "filename": "DreamBoy-1.7.0.apk",
       "version": "1.7.0",
       "sha256": "db61707105e0d679b7985f76bd2cb95080a4d7a5846f2f56388153e02bb8e5ec",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/67",
+      "vtAnalysisDate": 1798280148,
+      "vtSavedDate": 1798302910,
       "size": 15410103
     }
   ],
@@ -581,9 +581,9 @@
       "filename": "Game-Log-Tracker-v1.5.2.apk",
       "version": "1.5.2",
       "sha256": "96e97e1ac2dc2d7f068697da01aed2a3c24420c2aea8d903b2e0127014f2b7e5",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/67",
+      "vtAnalysisDate": 1798280295,
+      "vtSavedDate": 1798302942,
       "size": 30046693
     }
   ],
@@ -929,9 +929,9 @@
       "filename": "Nori-0.8.8.apk",
       "version": "0.8.8",
       "sha256": "f0e261b8f2ec30397eef6b5a2836b85706fb0a08c5c699ba0a8dc5b543982512",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/60",
+      "vtAnalysisDate": 1798280327,
+      "vtSavedDate": 1798302958,
       "size": 27225475
     }
   ],
@@ -1097,9 +1097,9 @@
       "filename": "PocketBolts-0.9.11.apk",
       "version": "0.9.11",
       "sha256": "3303e62bc812ccd9ae5f00d4ee4af49f34e9125580080c69ee4933cfdc216d74",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/54",
+      "vtAnalysisDate": 1798280508,
+      "vtSavedDate": 1798302990,
       "size": 6130586
     }
   ],
@@ -1119,12 +1119,12 @@
     {
       "configHash": "6e9b383ab0afc049",
       "filename": "pocket-ui-android.apk",
-      "version": "1.0.1-android.1",
-      "sha256": "64a721cc282782a76501ddba975bec5c657d013d1bb3f684782e1d6d5e3130c2",
+      "version": "1.0.2-android.1",
+      "sha256": "22197b08b4895ee9a81cc7a57e043e81ee387f62ee362910a86c65d380e1d08e",
       "vt": null,
       "vtAnalysisDate": null,
       "vtSavedDate": null,
-      "size": 77968844
+      "size": 78054860
     }
   ],
   "pokedaisy/main": [
@@ -1442,13 +1442,13 @@
   "thor-tuner/main": [
     {
       "configHash": "7fd3817c637519fc",
-      "filename": "ThorTuner-6.1.0-No-Magisk.apk",
-      "version": "v6.1.0",
-      "sha256": "176951d5deb31ccf62228f7524c009077ad486c490c72ebee88f70d8c8759bb8",
-      "vt": "1/67",
-      "vtAnalysisDate": 1798254499,
-      "vtSavedDate": 1798279759,
-      "size": 3097139
+      "filename": "ThorTuner-6.2.0-No-Magisk.apk",
+      "version": "v6.2.0",
+      "sha256": "cfcaecfd3d367df53f782ed0e4960d268c254037fed6186a486f3c6d10b6c7ee",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 3136669
     }
   ],
   "thorflow/main": [
@@ -1502,25 +1502,25 @@
   "vita3k/main": [
     {
       "configHash": "b0788960ff626720",
-      "filename": "vita3k-4765-5003855be-android.apk",
-      "version": "4765",
-      "sha256": "80e8d8d6a7728a7088d031b005766a8e543863a2ac477766e9a70ade075b9dca",
+      "filename": "vita3k-4773-c34a034f9-android.apk",
+      "version": "4773",
+      "sha256": "26eafb12fc8790656498601cc1a58ef220286edcd53c6a1c36bb68cbe25c2781",
       "vt": "0/68",
-      "vtAnalysisDate": 1798275567,
-      "vtSavedDate": 1798279663,
-      "size": 30403991
+      "vtAnalysisDate": 1798298044,
+      "vtSavedDate": 1798302654,
+      "size": 30402639
     }
   ],
   "voimathor/main": [
     {
       "configHash": "71f0c72e2e8375e6",
-      "filename": "Voimathor-1.2.0.apk",
-      "version": "1.2.0",
-      "sha256": "6415e15ad4e688415cb44ccb027a664414c00ec1570787a46731b8b59e63ce6e",
-      "vt": "0/67",
-      "vtAnalysisDate": 1797807521,
-      "vtSavedDate": 1798280546,
-      "size": 4066163
+      "filename": "Voimathor-1.4.0.apk",
+      "version": "1.4.0",
+      "sha256": "f6b93729fd918c456e8cad6b17fb6fc60b70d6cce4fe5c3ffe35e155cbf5cb21",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 6824955
     }
   ],
   "watermelonds/main": [
