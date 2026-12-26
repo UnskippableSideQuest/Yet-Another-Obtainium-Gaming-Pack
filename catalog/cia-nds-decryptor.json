@@ -1,0 +1,29 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "cia-nds-decryptor",
+  "name": "CIA/NDS Decryptor",
+  "author": "SomeComputerGuy",
+  "description": "Decrypts user-owned Nintendo 3DS, DS, DSi and Wii U dumps for emulators",
+  "category": "tools",
+  "homepage": "https://github.com/SomeComputerGuy/cia3dsnds-android",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "io.github.somecomputerguy.cia3dsnds",
+      "url": "https://github.com/SomeComputerGuy/cia3dsnds-android",
+      "packs": ["full"],
+      "notes": {
+        "resolution": "Select the Android APK among the desktop assets. Strip the leading v from the release tag to match the Android version name."
+      },
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "apkFilterRegEx": "\\.apk$",
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
