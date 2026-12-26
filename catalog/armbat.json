@@ -1,0 +1,28 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "armbat",
+  "name": "Armbat",
+  "author": "dima-xd",
+  "description": "Runs 32-bit ARM Android games on 64-bit-only devices without root",
+  "category": "tools",
+  "homepage": "https://armbat.dev/",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "dev.armbat",
+      "url": "https://github.com/dima-xd/armbat",
+      "packs": ["full"],
+      "notes": {
+        "resolution": "Strip the leading v from the release tag to match the Android version name."
+      },
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
