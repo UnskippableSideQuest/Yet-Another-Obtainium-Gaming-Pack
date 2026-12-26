@@ -1,0 +1,29 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "obtainium",
+  "name": "Obtainium",
+  "author": "ImranR98",
+  "description": "Installs and updates Android apps directly from their release sources",
+  "category": "tools",
+  "homepage": "https://obtainium.imranr.dev/",
+  "notes": {
+    "resolution": "Exclude F-Droid builds because they use a different package ID. Strip the leading v to match the Android version name."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "dev.imranr.obtainium",
+      "url": "https://github.com/ImranR98/Obtainium",
+      "packs": ["standard", "full"],
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "apkFilterRegEx": "^app-(?!.*fdroid).*release\\.apk$",
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
