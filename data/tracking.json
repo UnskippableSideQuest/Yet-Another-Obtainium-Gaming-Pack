@@ -65,9 +65,9 @@
       "filename": "Alpine-test-2.0.797-Thor-Max.apk",
       "version": "2.0.797",
       "sha256": "c507c62f459e8fb20e444bd096f834f00ad6338f55ee87fdc8cddf8605a71669",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/52",
+      "vtAnalysisDate": 1798302705,
+      "vtSavedDate": 1798318804,
       "size": 49044355
     }
   ],
@@ -149,9 +149,9 @@
       "filename": "ARMSX2-nightly-20261226-cae5f600e0-Android-arm64.apk",
       "version": "1798299789000000",
       "sha256": "85a46ae7ab8ca6a71004cbbaf04b6a4db06a2b5e3047f41ee9682a0f236fe3b1",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/67",
+      "vtAnalysisDate": 1798302607,
+      "vtSavedDate": 1798318788,
       "size": 64739661
     }
   ],
@@ -185,9 +185,9 @@
       "filename": "avalon-0.9.0-beta.32.apk",
       "version": "0.9.0-beta.32",
       "sha256": "e2c24af631f999de596fac0c6398de2cffbb61e2c97c8b8f94de727fa51b9b10",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/67",
+      "vtAnalysisDate": 1798302754,
+      "vtSavedDate": 1798318819,
       "size": 188422326
     }
   ],
@@ -245,9 +245,9 @@
       "filename": "Turnip-v27.0.0-20261226.zip",
       "version": "v27.0.0-20261226",
       "sha256": "349e3885212b9c718b66376bbd7cd186c91f57b006c9c0f4faf2cbdfcf8efd9e",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/65",
+      "vtAnalysisDate": 1798302894,
+      "vtSavedDate": 1798318868,
       "size": 2642811
     }
   ],
@@ -386,13 +386,13 @@
   "dolphin/dev": [
     {
       "configHash": "28c4a8518eeb460a",
-      "filename": "dolphin-master-2612-80.apk",
-      "version": "2612-80",
-      "sha256": "09e8e05640ac0718bff7f4b0ea2b259819e39f193809b6caae834c462b1cad5c",
-      "vt": "0/62",
-      "vtAnalysisDate": 1798289177,
-      "vtSavedDate": 1798302638,
-      "size": 22537303
+      "filename": "dolphin-master-2612-82.apk",
+      "version": "2612-82",
+      "sha256": "ad1d337bd84a85265cf87eb9f6fe5fafa2a55cd5c1f297a76d085645c06964c7",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 22545495
     }
   ],
   "dolphin/main": [
@@ -578,13 +578,13 @@
   "game-log-tracker/main": [
     {
       "configHash": "b954aeabb117e5d3",
-      "filename": "Game-Log-Tracker-v1.5.2.apk",
-      "version": "1.5.2",
-      "sha256": "96e97e1ac2dc2d7f068697da01aed2a3c24420c2aea8d903b2e0127014f2b7e5",
-      "vt": "0/67",
-      "vtAnalysisDate": 1798280295,
-      "vtSavedDate": 1798302942,
-      "size": 30046693
+      "filename": "Game-Log-Tracker-v1.5.3.apk",
+      "version": "1.5.3",
+      "sha256": "a87fde9b6973b5584abfb10c061fd705dfc8ee8c08657caa53ff03e33c362d91",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 30053405
     }
   ],
   "game-twin/main": [
@@ -1121,9 +1121,9 @@
       "filename": "pocket-ui-android.apk",
       "version": "1.0.2-android.1",
       "sha256": "22197b08b4895ee9a81cc7a57e043e81ee387f62ee362910a86c65d380e1d08e",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/65",
+      "vtAnalysisDate": 1798302799,
+      "vtSavedDate": 1798318836,
       "size": 78054860
     }
   ],
@@ -1238,13 +1238,13 @@
   "retroarch/nightly": [
     {
       "configHash": "0ad7842381b1b29e",
-      "filename": "2026-12-25-RetroArch.apk",
-      "version": "2026-12-25",
-      "sha256": "347a61abdbc3889742ff75bbadcf7683f25888d7b5848725f3f49c898f81ab5c",
-      "vt": "0/60",
-      "vtAnalysisDate": 1798220799,
-      "vtSavedDate": 1798237986,
-      "size": 225471664
+      "filename": "2026-12-26-RetroArch.apk",
+      "version": "2026-12-26",
+      "sha256": "10901bb193c7534d93899aa8aa8e9d5766c2131b166d2fc891e2fea3bd6434c2",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 225753755
     }
   ],
   "retrohrai/main": [
@@ -1442,13 +1442,13 @@
   "thor-tuner/main": [
     {
       "configHash": "7fd3817c637519fc",
-      "filename": "ThorTuner-6.2.0-No-Magisk.apk",
-      "version": "v6.2.0",
-      "sha256": "cfcaecfd3d367df53f782ed0e4960d268c254037fed6186a486f3c6d10b6c7ee",
+      "filename": "ThorTuner-6.2.1-No-Magisk.apk",
+      "version": "v6.2.1",
+      "sha256": "f4450f1762ff9209047a283295a1dc32f018e4f6877075eacb185eb82fe014d1",
       "vt": null,
       "vtAnalysisDate": null,
       "vtSavedDate": null,
-      "size": 3136669
+      "size": 3138683
     }
   ],
   "thorflow/main": [
@@ -1517,9 +1517,9 @@
       "filename": "Voimathor-1.4.0.apk",
       "version": "1.4.0",
       "sha256": "f6b93729fd918c456e8cad6b17fb6fc60b70d6cce4fe5c3ffe35e155cbf5cb21",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/68",
+      "vtAnalysisDate": 1798302863,
+      "vtSavedDate": 1798318851,
       "size": 6824955
     }
   ],
