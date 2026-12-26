@@ -1,0 +1,30 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "nori",
+  "name": "Nori",
+  "author": "nori-launcher",
+  "description": "Android emulation frontend with themes, RetroAchievements and support for ES-DE and Pegasus libraries",
+  "category": "frontend",
+  "tags": ["dual-screen"],
+  "homepage": "https://playnori.app/",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "app.nori",
+      "url": "https://github.com/nori-launcher/Nori",
+      "packs": ["full"],
+      "notes": {
+        "resolution": "Select the installation APK and skip the duplicate in-app update file. Strip the leading v from the release tag to match the Android version name."
+      },
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "apkFilterRegEx": "^Nori-[0-9.]+\\.apk$",
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
