@@ -1,0 +1,29 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "driver-driver",
+  "name": "Driver Driver",
+  "author": "Chosen Man Studio",
+  "description": "Driver Driver by Chosen Man Studio downloads Turnip drivers and records which builds work for each game.\nReleases - https://github.com/chosen-man/driver-driver/releases\nAPK license - https://github.com/chosen-man/driver-driver/blob/main/LICENSE",
+  "category": "tools",
+  "homepage": "https://chosenman.studio/driver-driver/",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.ubercharged.driverdriver",
+      "url": "https://github.com/chosen-man/driver-driver",
+      "packs": ["full"],
+      "notes": {
+        "resolution": "Select the signed APK and exclude its checksum file. Strip the leading v from the release tag to match the Android version name."
+      },
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "apkFilterRegEx": "^Driver-Driver-v[0-9.]+\\.apk$",
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
