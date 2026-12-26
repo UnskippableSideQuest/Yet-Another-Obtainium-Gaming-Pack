@@ -1,0 +1,29 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "game-log-tracker",
+  "name": "Game Log Tracker",
+  "author": "Gin649",
+  "description": "Launches games and tracks RetroAchievements, play time and backlog on one or two screens",
+  "category": "frontend",
+  "tags": ["dual-screen"],
+  "homepage": "https://github.com/Gin649/Game-Log-Tracker-DS-Launcher",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.gin649.gltdslauncher",
+      "url": "https://github.com/Gin649/Game-Log-Tracker-DS-Launcher",
+      "packs": ["full"],
+      "notes": {
+        "resolution": "Strip the leading v from the release tag to match the Android version name."
+      },
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
