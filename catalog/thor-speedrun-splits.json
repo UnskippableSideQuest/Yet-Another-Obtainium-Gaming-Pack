@@ -1,0 +1,29 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "thor-speedrun-splits",
+  "name": "Thor Speedrun Splits",
+  "author": "JonJon2005",
+  "description": "Times speedruns and tracks splits on the second screen of the AYN Thor and Retroid Pocket Duo",
+  "category": "tools",
+  "tags": ["ayn-thor", "dual-screen"],
+  "homepage": "https://github.com/JonJon2005/Thor-SpeedrunSplits",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.example.thorspeedrunsplits",
+      "url": "https://github.com/JonJon2005/Thor-SpeedrunSplits",
+      "packs": ["full"],
+      "notes": {
+        "resolution": "Strip the leading v from the release tag to match the Android version name."
+      },
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
