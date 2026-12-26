@@ -59,6 +59,18 @@
       "size": 2621110
     }
   ],
+  "alpine/main": [
+    {
+      "configHash": "f1ccee1ef7d53487",
+      "filename": "Alpine-test-2.0.795-Thor-Max.apk",
+      "version": "2.0.795",
+      "sha256": "52ab341e3174258cf2e2cf7b94ecc07e8f1c4d7ec5110c2e5be5780c77835a82",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 49019702
+    }
+  ],
   "aps3e/main": [
     {
       "configHash": "132030212f39bd84",
@@ -95,6 +107,18 @@
       "size": null
     }
   ],
+  "armbat/main": [
+    {
+      "configHash": "dbd630a113d692a4",
+      "filename": "armbat-0.2.2-9.apk",
+      "version": "0.2.2",
+      "sha256": "712747e679a20cbdea87586cbaaaaf3ff07eeba495f04fc26d359af137e36ead",
+      "vt": "1/67",
+      "vtAnalysisDate": 1798279545,
+      "vtSavedDate": 1798280402,
+      "size": 36259191
+    }
+  ],
   "armsx1/main": [
     {
       "configHash": "43cfdfb333651114",
@@ -125,9 +149,9 @@
       "filename": "ARMSX2-nightly-20261226-d4357bebb0-Android-arm64.apk",
       "version": "1798269726000000",
       "sha256": "cf0fae6dcbf9e8d3697443ccd4486bc4da866e99b0ffe12d3d2b0c38960e2e24",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/68",
+      "vtAnalysisDate": 1798279633,
+      "vtSavedDate": 1798280562,
       "size": 64739661
     }
   ],
@@ -239,6 +263,18 @@
       "size": 2952421
     }
   ],
+  "boomdroid/main": [
+    {
+      "configHash": "db3bdffd46a5c521",
+      "filename": "BoomDroid-0.3.0.apk",
+      "version": "0.3.0",
+      "sha256": "b080992689edaa69160b893dcc29389580e88f92f12813bf568cb09e6b6822e4",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 98537306
+    }
+  ],
   "cannoli/main": [
     {
       "configHash": "3e9c4ee02c64fb00",
@@ -273,6 +309,18 @@
       "vtAnalysisDate": 1791887820,
       "vtSavedDate": 1798138850,
       "size": 32375345
+    }
+  ],
+  "cia-nds-decryptor/main": [
+    {
+      "configHash": "2c4c5a8cf9f60f8b",
+      "filename": "cia3dsnds-v1.6.0.apk",
+      "version": "1.6.0",
+      "sha256": "4b7313c936be0c8d76a11c2bc53a09b1084ea6848ea5cb76aa1c8e7d10acd313",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 13323376
     }
   ],
   "citra-mmj/main": [
@@ -357,6 +405,30 @@
       "vtAnalysisDate": 1798177058,
       "vtSavedDate": 1798194482,
       "size": 22324311
+    }
+  ],
+  "dreamboy/main": [
+    {
+      "configHash": "fcb54613745ab5a9",
+      "filename": "DreamBoy-1.7.0.apk",
+      "version": "1.7.0",
+      "sha256": "db61707105e0d679b7985f76bd2cb95080a4d7a5846f2f56388153e02bb8e5ec",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 15410103
+    }
+  ],
+  "driver-driver/main": [
+    {
+      "configHash": "98b0b66c1e61df78",
+      "filename": "Driver-Driver-v0.9.2.apk",
+      "version": "0.9.2",
+      "sha256": "549a70c4b22bc1ae40dd5feefa3503a00c3e5dceae27543c1a464532934c00a4",
+      "vt": "0/68",
+      "vtAnalysisDate": 1797887967,
+      "vtSavedDate": 1798280450,
+      "size": 2600786
     }
   ],
   "droiddeck/main": [
@@ -501,6 +573,18 @@
       "vtAnalysisDate": 1798129061,
       "vtSavedDate": 1798139314,
       "size": 8652867
+    }
+  ],
+  "game-log-tracker/main": [
+    {
+      "configHash": "b954aeabb117e5d3",
+      "filename": "Game-Log-Tracker-v1.5.2.apk",
+      "version": "1.5.2",
+      "sha256": "96e97e1ac2dc2d7f068697da01aed2a3c24420c2aea8d903b2e0127014f2b7e5",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 30046693
     }
   ],
   "game-twin/main": [
@@ -839,6 +923,18 @@
       "size": 21286714
     }
   ],
+  "nori/main": [
+    {
+      "configHash": "f479f90d47227f0e",
+      "filename": "Nori-0.8.8.apk",
+      "version": "0.8.8",
+      "sha256": "f0e261b8f2ec30397eef6b5a2836b85706fb0a08c5c699ba0a8dc5b543982512",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 27225475
+    }
+  ],
   "nova-display-calibration/main": [
     {
       "configHash": "0d5f01bf2d8e5b3b",
@@ -861,6 +957,18 @@
       "vtAnalysisDate": 1792968650,
       "vtSavedDate": 1798138978,
       "size": 36242770
+    }
+  ],
+  "obtainium/main": [
+    {
+      "configHash": "b9108b36dfd7f981",
+      "filename": "app-arm64-v8a-release.apk",
+      "version": "1.7.6",
+      "sha256": "0e15ab30650e7b6ef9166e2b81cc09251009fb2430b8544c9d78fdd4819c9010",
+      "vt": "0/68",
+      "vtAnalysisDate": 1798163021,
+      "vtSavedDate": 1798280466,
+      "size": 34351790
     }
   ],
   "odintools/main": [
@@ -893,9 +1001,9 @@
       "filename": "Mesa-PanVK-Android-v27.0.0-521d5e60aa.adpkg.zip",
       "version": "panvk-kbase-v27.0.0",
       "sha256": "7e9244484483cc4bc59532c7bfc9d95b351b37a3df555bcd9c41667df93207ec",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/66",
+      "vtAnalysisDate": 1798279713,
+      "vtSavedDate": 1798280578,
       "size": 10162277
     }
   ],
@@ -969,6 +1077,54 @@
       "vtAnalysisDate": 1771478370,
       "vtSavedDate": 1798138030,
       "size": 13752783
+    }
+  ],
+  "plumemu/main": [
+    {
+      "configHash": "f30588bd9524dbb9",
+      "filename": "plumemu-0.1.8-2181.apk",
+      "version": "0.1.8",
+      "sha256": "b28642540b536743dc79cce77d0d0937cb540d4798f67e0f399281db1f6fe50b",
+      "vt": "0/68",
+      "vtAnalysisDate": 1797972068,
+      "vtSavedDate": 1798280338,
+      "size": 9530474
+    }
+  ],
+  "pocket-bolts/main": [
+    {
+      "configHash": "fadeac14698bc270",
+      "filename": "PocketBolts-0.9.11.apk",
+      "version": "0.9.11",
+      "sha256": "3303e62bc812ccd9ae5f00d4ee4af49f34e9125580080c69ee4933cfdc216d74",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 6130586
+    }
+  ],
+  "pocket-nuts/main": [
+    {
+      "configHash": "5ed1e81715721bf6",
+      "filename": "PocketNuts-0.9.14-release.apk",
+      "version": "0.9.14",
+      "sha256": "eb6594cb03d97d785c96dc8fc9745f5e2cbe54516e45b6eaa346a63ca2838cba",
+      "vt": "0/68",
+      "vtAnalysisDate": 1798193701,
+      "vtSavedDate": 1798280514,
+      "size": 4048130
+    }
+  ],
+  "pocket-ui/main": [
+    {
+      "configHash": "6e9b383ab0afc049",
+      "filename": "pocket-ui-android.apk",
+      "version": "1.0.1-android.1",
+      "sha256": "64a721cc282782a76501ddba975bec5c657d013d1bb3f684782e1d6d5e3130c2",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 77968844
     }
   ],
   "pokedaisy/main": [
@@ -1271,6 +1427,18 @@
       "size": 178227
     }
   ],
+  "thor-speedrun-splits/main": [
+    {
+      "configHash": "fb17235f86aca525",
+      "filename": "Thor-SpeedrunSplits_v0.7.apk",
+      "version": "0.7",
+      "sha256": "72506b8a0daae662eb3dd285938c2b18d5081630f678b5ea8d6265b2882862fc",
+      "vt": "0/66",
+      "vtAnalysisDate": 1797799621,
+      "vtSavedDate": 1798280530,
+      "size": 29351375
+    }
+  ],
   "thor-tuner/main": [
     {
       "configHash": "7fd3817c637519fc",
@@ -1309,7 +1477,7 @@
   ],
   "tshop/main": [
     {
-      "configHash": "370c5802f200d251",
+      "configHash": "610f138b9c4cfa38",
       "filename": "tshop-v0.6.1.apk",
       "version": "0.6.1",
       "sha256": "8cf1b13d117eb62528442660e3d0a6f64f4ecba34eba38e35161a317b401df8a",
@@ -1341,6 +1509,18 @@
       "vtAnalysisDate": 1798275567,
       "vtSavedDate": 1798279663,
       "size": 30403991
+    }
+  ],
+  "voimathor/main": [
+    {
+      "configHash": "71f0c72e2e8375e6",
+      "filename": "Voimathor-1.2.0.apk",
+      "version": "1.2.0",
+      "sha256": "6415e15ad4e688415cb44ccb027a664414c00ec1570787a46731b8b59e63ce6e",
+      "vt": "0/67",
+      "vtAnalysisDate": 1797807521,
+      "vtSavedDate": 1798280546,
+      "size": 4066163
     }
   ],
   "watermelonds/main": [
@@ -1451,6 +1631,18 @@
       "size": 53460078
     }
   ],
+  "xendroid-plus/main": [
+    {
+      "configHash": "7a390467bc4c9f49",
+      "filename": "XenDroid_Release_678b2dad.apk",
+      "version": "0.6.0",
+      "sha256": "0b45ace80cae2ba874866662ebab196b715d21afb7e1fd8aa2cf23f3a50e83bc",
+      "vt": "0/64",
+      "vtAnalysisDate": 1798245081,
+      "vtSavedDate": 1798280162,
+      "size": 53386888
+    }
+  ],
   "xendroid/main": [
     {
       "configHash": "0dfd61ba847e4b72",
@@ -1467,7 +1659,7 @@
     {
       "configHash": "d67a2a3baa1c89f2",
       "filename": null,
-      "version": "v2026.12.0",
+      "version": "v2026.12.1",
       "sha256": null,
       "vt": null,
       "vtAnalysisDate": null,
@@ -1479,7 +1671,7 @@
     {
       "configHash": "db66919b576b1ac3",
       "filename": null,
-      "version": "v2026.12.0",
+      "version": "v2026.12.1",
       "sha256": null,
       "vt": null,
       "vtAnalysisDate": null,
