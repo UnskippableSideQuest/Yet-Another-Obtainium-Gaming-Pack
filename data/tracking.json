@@ -74,13 +74,13 @@
   "argosy-launcher/main": [
     {
       "configHash": "d24d3fb40d21d8da",
-      "filename": "argosy-v3.11.0-arm32.apk",
-      "version": "v3.11.0",
-      "sha256": "22c1e5ed9a1c1ec15ed443472006d3e635d45de9b07d5a9db8235034588bc973",
-      "vt": "0/65",
-      "vtAnalysisDate": 1798027020,
-      "vtSavedDate": 1798138418,
-      "size": 29505645
+      "filename": "argosy-v3.12.0-arm32.apk",
+      "version": "v3.12.0",
+      "sha256": "22d1d18f322333a7dacd1239c92e184bada58f4666083f3bb4646f83bc9bcdd8",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 29936774
     }
   ],
   "armada/main": [
@@ -338,13 +338,13 @@
   "dolphin/dev": [
     {
       "configHash": "28c4a8518eeb460a",
-      "filename": "dolphin-master-2612-47.apk",
-      "version": "2612-47",
-      "sha256": "60f93efcdb6a99e692ab2494e55e33b519913c5bcd49878edf088d985e2fbdfc",
-      "vt": "0/63",
-      "vtAnalysisDate": 1798233940,
-      "vtSavedDate": 1798237922,
-      "size": 22484055
+      "filename": "dolphin-master-2612-76.apk",
+      "version": "2612-76",
+      "sha256": "7473463862f144b1dea92c873cde378fdb815a746d5c8f7d9877900f888d0c27",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 22553687
     }
   ],
   "dolphin/main": [
@@ -410,13 +410,13 @@
   "eden/nightly": [
     {
       "configHash": "9fb5f16c5e2618d6",
-      "filename": "Eden-Android-8aeb5cdd3d-standard.apk",
-      "version": "1797714445.8aeb5cdd3d",
-      "sha256": "fe702509b3b67f8e93e064bf0a6b1c5d4043a758b0ca0483061ffae455231e3f",
-      "vt": "0/67",
-      "vtAnalysisDate": 1797727572,
-      "vtSavedDate": 1798137758,
-      "size": 28770658
+      "filename": "Eden-Android-db6678994b-standard.apk",
+      "version": "1798237221.db6678994b",
+      "sha256": "bd16c99ecd85383328f4e52f4f1ee1bfd3ebcbca512912d78ca9a4953f58fe07",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 28957514
     }
   ],
   "emulnk/main": [
@@ -1034,13 +1034,13 @@
   "quiver-launcher/main": [
     {
       "configHash": "98b94272a9ae0ef9",
-      "filename": "QuiverLauncher_4.4.0_arm64.apk",
-      "version": "4.4.0",
-      "sha256": "64a8df4a0ab8bcad8b7782a6cf5b01df7a4172901a7ba0b9722812ab447a9cd5",
+      "filename": "QuiverLauncher_4.4.1_arm64.apk",
+      "version": "4.4.1",
+      "sha256": "d5b3edbc4435d9e90aaffef4102402240a11eaf4e56a207822efc79b775c5a62",
       "vt": "0/66",
-      "vtAnalysisDate": 1798107778,
-      "vtSavedDate": 1798138334,
-      "size": 32067906
+      "vtAnalysisDate": 1798250366,
+      "vtSavedDate": 1798254435,
+      "size": 32228138
     }
   ],
   "raofflineproxy/main": [
@@ -1274,13 +1274,13 @@
   "thor-tuner/main": [
     {
       "configHash": "7fd3817c637519fc",
-      "filename": "ThorTuner-6.0.0-No-Magisk.apk",
-      "version": "v6.0.0",
-      "sha256": "ba7985809334533b85bb1ce262f9fcc1e970949b5a8dc0cedce674a2830aa2b1",
-      "vt": "1/67",
-      "vtAnalysisDate": 1798187587,
-      "vtSavedDate": 1798194658,
-      "size": 3087668
+      "filename": "ThorTuner-6.1.0-No-Magisk.apk",
+      "version": "v6.1.0",
+      "sha256": "176951d5deb31ccf62228f7524c009077ad486c490c72ebee88f70d8c8759bb8",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 3097139
     }
   ],
   "thorflow/main": [
@@ -1334,13 +1334,13 @@
   "vita3k/main": [
     {
       "configHash": "b0788960ff626720",
-      "filename": "vita3k-4752-d6cb4d7c9-android.apk",
-      "version": "4752",
-      "sha256": "197dea0f49056dc3413d9036ce69b9aadd40f1db0bab5f17eb41210221b43ef1",
-      "vt": "0/68",
-      "vtAnalysisDate": 1798199112,
-      "vtSavedDate": 1798220940,
-      "size": 30384539
+      "filename": "vita3k-4761-e4d5dc5ca-android.apk",
+      "version": "4761",
+      "sha256": "649e0bed336457297b1f86dfb829a52d15348130ff1846ef77d208705b53ea73",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 30397583
     }
   ],
   "watermelonds/main": [
