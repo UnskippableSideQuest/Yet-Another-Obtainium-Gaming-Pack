@@ -1,0 +1,29 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "voimathor",
+  "name": "Voimathor",
+  "author": "azijnwater",
+  "description": "Controls power, cooling and sleep from the bottom screen of the AYN Thor",
+  "category": "tools",
+  "tags": ["ayn-thor", "dual-screen"],
+  "homepage": "https://github.com/azijnwater/Voimathor",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "fi.voima.thor",
+      "url": "https://github.com/azijnwater/Voimathor",
+      "packs": ["full"],
+      "notes": {
+        "resolution": "Strip the leading v from the release tag to match the Android version name."
+      },
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
