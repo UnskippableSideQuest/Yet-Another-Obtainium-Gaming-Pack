@@ -77,9 +77,9 @@
       "filename": "argosy-v3.12.0-arm32.apk",
       "version": "v3.12.0",
       "sha256": "22d1d18f322333a7dacd1239c92e184bada58f4666083f3bb4646f83bc9bcdd8",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/68",
+      "vtAnalysisDate": 1798254478,
+      "vtSavedDate": 1798279743,
       "size": 29936774
     }
   ],
@@ -122,13 +122,13 @@
   "armsx2/nightly": [
     {
       "configHash": "92bd29f2fa33388d",
-      "filename": "ARMSX2-nightly-20261225-3424f15cb4-Android-arm64.apk",
-      "version": "1798216467000000",
-      "sha256": "afc7cce7e76ac4456697f07f00034fb892a8756b027f488561dc3984ca3e6116",
-      "vt": "0/66",
-      "vtAnalysisDate": 1798220669,
-      "vtSavedDate": 1798237954,
-      "size": 65296717
+      "filename": "ARMSX2-nightly-20261226-d4357bebb0-Android-arm64.apk",
+      "version": "1798269726000000",
+      "sha256": "cf0fae6dcbf9e8d3697443ccd4486bc4da866e99b0ffe12d3d2b0c38960e2e24",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 64739661
     }
   ],
   "armsx3/main": [
@@ -338,13 +338,13 @@
   "dolphin/dev": [
     {
       "configHash": "28c4a8518eeb460a",
-      "filename": "dolphin-master-2612-76.apk",
-      "version": "2612-76",
-      "sha256": "7473463862f144b1dea92c873cde378fdb815a746d5c8f7d9877900f888d0c27",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
-      "size": 22553687
+      "filename": "dolphin-master-2612-78.apk",
+      "version": "2612-78",
+      "sha256": "5dd8ecb0ef30a2ab2eb983c5650f95d3f008fc0bab27ae05d4f594a1613184b9",
+      "vt": "0/66",
+      "vtAnalysisDate": 1798267007,
+      "vtSavedDate": 1798279647,
+      "size": 22537303
     }
   ],
   "dolphin/main": [
@@ -413,9 +413,9 @@
       "filename": "Eden-Android-db6678994b-standard.apk",
       "version": "1798237221.db6678994b",
       "sha256": "bd16c99ecd85383328f4e52f4f1ee1bfd3ebcbca512912d78ca9a4953f58fe07",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/68",
+      "vtAnalysisDate": 1798254392,
+      "vtSavedDate": 1798279727,
       "size": 28957514
     }
   ],
@@ -890,13 +890,13 @@
   "panvk-kbase/main": [
     {
       "configHash": "af0389325fcc3340",
-      "filename": "Mesa-PanVK-Android-v26.3.1-795ca7ff.adpkg.zip",
-      "version": "panvk-kbase-v26.3.1",
-      "sha256": "0c61ef0cdd5c9314715c4a0cc34a5929dbd727ce7a30545b947577e83600b900",
-      "vt": "0/64",
-      "vtAnalysisDate": 1796537136,
-      "vtSavedDate": 1798139410,
-      "size": 9484102
+      "filename": "Mesa-PanVK-Android-v27.0.0-521d5e60aa.adpkg.zip",
+      "version": "panvk-kbase-v27.0.0",
+      "sha256": "7e9244484483cc4bc59532c7bfc9d95b351b37a3df555bcd9c41667df93207ec",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 10162277
     }
   ],
   "peanuts-native/main": [
@@ -1277,9 +1277,9 @@
       "filename": "ThorTuner-6.1.0-No-Magisk.apk",
       "version": "v6.1.0",
       "sha256": "176951d5deb31ccf62228f7524c009077ad486c490c72ebee88f70d8c8759bb8",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "1/67",
+      "vtAnalysisDate": 1798254499,
+      "vtSavedDate": 1798279759,
       "size": 3097139
     }
   ],
@@ -1334,13 +1334,13 @@
   "vita3k/main": [
     {
       "configHash": "b0788960ff626720",
-      "filename": "vita3k-4761-e4d5dc5ca-android.apk",
-      "version": "4761",
-      "sha256": "649e0bed336457297b1f86dfb829a52d15348130ff1846ef77d208705b53ea73",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
-      "size": 30397583
+      "filename": "vita3k-4765-5003855be-android.apk",
+      "version": "4765",
+      "sha256": "80e8d8d6a7728a7088d031b005766a8e543863a2ac477766e9a70ade075b9dca",
+      "vt": "0/68",
+      "vtAnalysisDate": 1798275567,
+      "vtSavedDate": 1798279663,
+      "size": 30403991
     }
   ],
   "watermelonds/main": [
@@ -1408,11 +1408,11 @@
       "configHash": "02aa8a9a97a99fd5",
       "filename": "bionic-vanilla.apk",
       "version": "5.1",
-      "sha256": "055d1d990e3f24fdb87c5ec0a7ad1981fc556fa30e0f24ce67bb678491996cd3",
-      "vt": "1/54",
-      "vtAnalysisDate": 1798233762,
-      "vtSavedDate": 1798237938,
-      "size": 602744910
+      "sha256": "b7b08613fbf7ff4b07afc04541c8618472c4d9b965404fe71731c1deb17241af",
+      "vt": "1/49",
+      "vtAnalysisDate": 1798263559,
+      "vtSavedDate": 1798279679,
+      "size": 602744906
     }
   ],
   "winlator/main": [
