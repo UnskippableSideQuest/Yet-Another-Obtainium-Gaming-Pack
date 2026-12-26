@@ -1,0 +1,29 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "plumemu",
+  "name": "Plumemu",
+  "author": "joiha-steven",
+  "description": "Identifies games offline, launches emulators and shows game details on a second screen",
+  "category": "frontend",
+  "tags": ["dual-screen"],
+  "homepage": "https://plumemu.stevensdesk.com/",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.plumemu",
+      "url": "https://github.com/joiha-steven/plumemu",
+      "packs": ["full"],
+      "notes": {
+        "resolution": "Strip the leading v from the release tag to match the Android version name."
+      },
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
