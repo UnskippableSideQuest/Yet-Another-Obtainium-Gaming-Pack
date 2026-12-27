@@ -10,7 +10,7 @@
     "main": {
       "resolver": "obtainium",
       "artifact": "json",
-      "mode": "track",
+      "mode": "analyze",
       "url": "https://github.com/UnskippableSideQuest/yet-another-obtainium-gaming-pack",
       "packs": ["standard"],
       "obtainium": {
@@ -22,7 +22,7 @@
     "full": {
       "resolver": "obtainium",
       "artifact": "json",
-      "mode": "track",
+      "mode": "analyze",
       "url": "https://github.com/UnskippableSideQuest/yet-another-obtainium-gaming-pack",
       "packs": ["full"],
       "obtainium": {
