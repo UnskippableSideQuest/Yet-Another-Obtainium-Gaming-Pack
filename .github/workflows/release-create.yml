@@ -169,6 +169,7 @@ jobs:
             esac
           done < "$RUNNER_TEMP/changes"
       - name: Prepare the release files
+        shell: bash
         env:
           TAG: ${{ steps.version.outputs.tag }}
         run: |
@@ -177,6 +178,11 @@ jobs:
             --version "$TAG" --baseline "$RUNNER_TEMP/baseline.json" \
             --output "$RUNNER_TEMP/release" --credits "$RUNNER_TEMP/credits.tsv" \
             3>&2 2>/dev/null > "$YARD_TEMP/flags"
+          (
+            export LC_ALL=C
+            cd "$RUNNER_TEMP/packs"
+            sha256sum -- *.json | cmp -s - "$RUNNER_TEMP/release/SHA256SUMS"
+          )
       # Validation already normalized a copy for the writer.
       - &files
         name: Verify the prepared files
@@ -202,8 +208,9 @@ jobs:
           done
           cd "$release"
           files=(*)
-          [[ -f release-notes.md && -f SHA256SUMS && ${#files[@]} == 4 ]]
-          sha256sum obtainium-gaming-pack-full.json obtainium-gaming-pack-standard.json | cmp -s - SHA256SUMS
+          packs=(*.json)
+          [[ -f release-notes.md && -f SHA256SUMS && ${#packs[@]} -gt 0 && ${#files[@]} -eq ${#packs[@]}+2 ]]
+          sha256sum -- "${packs[@]}" | cmp -s - SHA256SUMS
       - name: Compare and summarize
         id: compare
         shell: bash
@@ -262,11 +269,7 @@ jobs:
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: release-${{ github.run_attempt }}
-          path: |
-            ${{ runner.temp }}/release/obtainium-gaming-pack-full.json
-            ${{ runner.temp }}/release/obtainium-gaming-pack-standard.json
-            ${{ runner.temp }}/release/SHA256SUMS
-            ${{ runner.temp }}/release/release-notes.md
+          path: ${{ runner.temp }}/release/
           if-no-files-found: error
       - id: catalog-artifact
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
@@ -371,7 +374,7 @@ jobs:
             --verify-tag \
             --title "Yet Another Obtainium Gaming Pack - $TAG" \
             --notes-file release-notes.md \
-            obtainium-gaming-pack-standard.json obtainium-gaming-pack-full.json >/dev/null 2>&1
+            -- *.json >/dev/null 2>&1
       # A tag without a release would still consume a version number.
       # Releases and drafts are left for manual recovery.
       - name: Free the tag of a failed publication
@@ -393,7 +396,7 @@ jobs:
             exit 1
           fi
           if grep -qx false <<< "$drafts"; then
-            echo "::warning::$TAG was published despite the error. Check that it has both JSON files and do not publish it again."
+            echo "::warning::$TAG was published despite the error. Check that it has all expected JSON files and do not publish it again."
             exit 0
           fi
           if [ -n "$drafts" ]; then
