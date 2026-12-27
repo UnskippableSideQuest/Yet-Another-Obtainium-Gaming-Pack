@@ -1,0 +1,25 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "muos-observer",
+  "name": "muos-observer",
+  "author": "websanya",
+  "description": "Self-hosted server that tracks playtime and battery drain on muOS handhelds",
+  "category": "tools",
+  "homepage": "https://websanya.github.io/muos-observer/",
+  "notes": {
+    "resolution": "All platforms share the same release. Select the Linux AMD64 archive for analysis to match the upstream deployment default."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "tar.gz",
+      "mode": "analyze",
+      "url": "https://github.com/websanya/muos-observer",
+      "packs": ["full"],
+      "obtainium": {
+        "apkFilterRegEx": "^muos-observer-linux-amd64\\.tar\\.gz$",
+        "trackOnly": true
+      }
+    }
+  }
+}
