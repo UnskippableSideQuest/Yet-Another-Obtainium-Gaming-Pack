@@ -65,9 +65,9 @@
       "filename": "Alpine-test-2.0.840-Thor-Max.apk",
       "version": "2.0.840",
       "sha256": "b358007e4b1066dbb824f1a1b9d44e418237234f1e98379cfe4b18004710fe40",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/62",
+      "vtAnalysisDate": 1798385251,
+      "vtSavedDate": 1798394050,
       "size": 50015199
     }
   ],
@@ -161,9 +161,9 @@
       "filename": "ARMSX3-1.10.1-a11-armv8.2-sdk29.apk",
       "version": "1.10.1",
       "sha256": "6dc516ca7d5dbf78cf76b19274c908944d82a8e7288cdf7e0b4698a44f396e90",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/67",
+      "vtAnalysisDate": 1798385123,
+      "vtSavedDate": 1798394018,
       "size": 86405783
     }
   ],
@@ -242,13 +242,13 @@
   "banners-turnip/main": [
     {
       "configHash": "378c5acdd182ab22",
-      "filename": "Turnip-v27.0.0-20261227-r2.zip",
-      "version": "v27.0.0-20261227-r2",
-      "sha256": "6d712b126818272539ffcc2eb0920fff0da520f92a22513a9aff06d72937e507",
+      "filename": "Turnip-v27.0.0-20261227-r3.zip",
+      "version": "v27.0.0-20261227-r3",
+      "sha256": "61d0bd6c8c7f2ac463f217d41bd97b432a324616dc8cdf6daaf32c22997cdb46",
       "vt": null,
       "vtAnalysisDate": null,
       "vtSavedDate": null,
-      "size": 2642965
+      "size": 2641916
     }
   ],
   "bifrost/main": [
@@ -266,13 +266,13 @@
   "boomdroid/main": [
     {
       "configHash": "db3bdffd46a5c521",
-      "filename": "BoomDroid-0.3.0.apk",
-      "version": "0.3.0",
-      "sha256": "b080992689edaa69160b893dcc29389580e88f92f12813bf568cb09e6b6822e4",
-      "vt": "0/61",
-      "vtAnalysisDate": 1798280260,
-      "vtSavedDate": 1798302926,
-      "size": 98537306
+      "filename": "BoomDroid-0.3.1.apk",
+      "version": "0.3.1",
+      "sha256": "fe4836d27e3dc76fe81b9a0349403682da6e2ca10f475022d225c119b48409ac",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 98569638
     }
   ],
   "cannoli/main": [
@@ -441,6 +441,18 @@
       "vtAnalysisDate": 1798145559,
       "vtSavedDate": 1798149626,
       "size": 125077509
+    }
+  ],
+  "droidlink/main": [
+    {
+      "configHash": "568aacbe8bcd94e2",
+      "filename": "DroidLink-v4.1.apk",
+      "version": "4.1",
+      "sha256": "6f72393d5a4379c0e20b6953f90901022070a301b57eeedeb7e75e54e30e3971",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 82470724
     }
   ],
   "duckstation/main": [
@@ -719,6 +731,18 @@
       "size": 57728646
     }
   ],
+  "kohakux/main": [
+    {
+      "configHash": "d91e5ec548511af6",
+      "filename": "KohakuX-1.3.0.1.apk",
+      "version": "1.3.0.1",
+      "sha256": "57556f648ed9c3b4be1757b7c42b5e1b36a7926fad279ef407118b62ef392c91",
+      "vt": "0/67",
+      "vtAnalysisDate": 1797952503,
+      "vtSavedDate": 1798393666,
+      "size": 7380386
+    }
+  ],
   "lemon/main": [
     {
       "configHash": "8a19034dce08a041",
@@ -743,6 +767,18 @@
       "size": 35859091
     }
   ],
+  "lsfg-4-android/main": [
+    {
+      "configHash": "6da4f4430108ed83",
+      "filename": "LSFG4-Android-v0.1.6-dev15.apk",
+      "version": "0.1.6-dev15",
+      "sha256": "db7992ae4e89ffb1aa9a4bc5e34f2706b9c6bcdca0e0e74d9d5abda97d91b94c",
+      "vt": "0/66",
+      "vtAnalysisDate": 1798313959,
+      "vtSavedDate": 1798393794,
+      "size": 65697022
+    }
+  ],
   "mali-panvk/main": [
     {
       "configHash": "9933669444666f58",
@@ -765,6 +801,18 @@
       "vtAnalysisDate": 1798166198,
       "vtSavedDate": 1798194738,
       "size": 4448179
+    }
+  ],
+  "md-companion/main": [
+    {
+      "configHash": "25d78d04f49231c7",
+      "filename": "MDCompanion-0.70-android.apk",
+      "version": "0.70",
+      "sha256": "3ce3420780fb82b7e1f821ba341dd6c852452d1f61c435f61d394d102b10f576",
+      "vt": "0/63",
+      "vtAnalysisDate": 1798016132,
+      "vtSavedDate": 1798393682,
+      "size": 2712000
     }
   ],
   "melonds/main": [
@@ -863,6 +911,18 @@
       "size": 3493266
     }
   ],
+  "muos-observer/main": [
+    {
+      "configHash": "f0483145a3b3674b",
+      "filename": "muos-observer-linux-amd64.tar.gz",
+      "version": "v1.4.0",
+      "sha256": "dad0332c350d657336bc83e786e7e8023e85c53c4450c5b8f8fbac85d55a69f8",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 7442182
+    }
+  ],
   "neostation/main": [
     {
       "configHash": "bb4c7c5f784a3f2d",
@@ -929,9 +989,9 @@
       "filename": "Nori-0.8.9.apk",
       "version": "0.8.9",
       "sha256": "d6a21d964d93c20e9d7ccb4093f7f9f1b13cfde8fbbc5362e0c43fbcfcc48c8b",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/67",
+      "vtAnalysisDate": 1798385288,
+      "vtSavedDate": 1798394067,
       "size": 31336609
     }
   ],
@@ -1121,9 +1181,9 @@
       "filename": "pocket-ui-android.apk",
       "version": "1.0.2-android.2",
       "sha256": "392f1d6867bee403e99f5acee79c8e2c773347f1b3adedd975d57a0304db323b",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/67",
+      "vtAnalysisDate": 1798385331,
+      "vtSavedDate": 1798394083,
       "size": 78067148
     }
   ],
@@ -1223,6 +1283,18 @@
       "size": 22640541
     }
   ],
+  "retro-tracks/main": [
+    {
+      "configHash": "f253361ab2d8b9cb",
+      "filename": "RetroTracks-0.6.apk",
+      "version": "0.6",
+      "sha256": "e34135b8b252d92c87672346b50039239f46233e337286020c6342d62547d6dd",
+      "vt": "0/66",
+      "vtAnalysisDate": 1798390105,
+      "vtSavedDate": 1798393842,
+      "size": 30435651
+    }
+  ],
   "retroarch/main": [
     {
       "configHash": "247af0f6df85cc59",
@@ -1241,9 +1313,9 @@
       "filename": "2026-12-27-RetroArch.apk",
       "version": "2026-12-27",
       "sha256": "117e16dd074e96f6286a3eba1240edaf4a8b3b0751f2f3a6126d5227e5ef8b0c",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/57",
+      "vtAnalysisDate": 1798385188,
+      "vtSavedDate": 1798394034,
       "size": 226412288
     }
   ],
@@ -1329,6 +1401,18 @@
       "vtAnalysisDate": 1797406421,
       "vtSavedDate": 1798138158,
       "size": 92644168
+    }
+  ],
+  "sorted/main": [
+    {
+      "configHash": "fabeafd2eb45f765",
+      "filename": "Sorted-1.0.53.apk",
+      "version": "1.0.53",
+      "sha256": "7adfdfe4bca1bb703acc4ccb8cd01c6929eff25a5b01ff4a386f590fcdccd8a0",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 27226835
     }
   ],
   "starboard/main": [
@@ -1658,25 +1742,37 @@
   "yet-another-obtainium-gaming-pack/full": [
     {
       "configHash": "d67a2a3baa1c89f2",
-      "filename": null,
-      "version": "v2026.12.1",
-      "sha256": null,
+      "filename": "obtainium-gaming-pack-full.json",
+      "version": "v2026.12.2",
+      "sha256": "3667710c5d426897b4892a2a1d7fe65d150ffb85545750220f802148424277ff",
       "vt": null,
       "vtAnalysisDate": null,
       "vtSavedDate": null,
-      "size": null
+      "size": 60392
     }
   ],
   "yet-another-obtainium-gaming-pack/main": [
     {
       "configHash": "db66919b576b1ac3",
-      "filename": null,
-      "version": "v2026.12.1",
-      "sha256": null,
+      "filename": "obtainium-gaming-pack-standard.json",
+      "version": "v2026.12.2",
+      "sha256": "872af1d87199ab68db2c84ecab85a396bf0db67f97aa699a0999b040f0d32099",
       "vt": null,
       "vtAnalysisDate": null,
       "vtSavedDate": null,
-      "size": null
+      "size": 35273
+    }
+  ],
+  "yet-another-obtainium-gaming-pack/toolkit": [
+    {
+      "configHash": "1b1aa4e5586a0b17",
+      "filename": "obtainium-gaming-pack-toolkit.json",
+      "version": "v2026.12.2",
+      "sha256": "6038d7e7a1abfe4c271c0e8fbba64f2b6ee8a650addf80d434b92cc5af73c57e",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 24050
     }
   ],
   "zneko-launcher/main": [
