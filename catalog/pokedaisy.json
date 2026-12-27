@@ -5,7 +5,7 @@
   "author": "Lidor Itzhari",
   "description": "Pokémon emulator with a live companion that shows your party, map and battle details",
   "category": "emulator",
-  "tags": ["gb", "gbc", "gba", "nds", "3ds", "dual-screen"],
+  "tags": ["multi", "dual-screen"],
   "homepage": "https://pokedaisy.com/",
   "channels": {
     "main": {
