@@ -14,7 +14,7 @@
       "mode": "analyze",
       "packageId": "fi.voima.thor",
       "url": "https://github.com/azijnwater/Voimathor",
-      "packs": ["full"],
+      "packs": ["standard", "full"],
       "notes": {
         "resolution": "Strip the leading v from the release tag to match the Android version name."
       },
