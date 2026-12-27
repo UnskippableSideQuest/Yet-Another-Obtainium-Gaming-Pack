@@ -1,0 +1,29 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "md-companion",
+  "name": "MD Companion",
+  "author": "MDCompanion",
+  "description": "Sega Mega Drive and Genesis emulator with interactive maps and game-specific panels on a second screen or over the game",
+  "category": "emulator",
+  "tags": ["genesis-slash-megadrive", "dual-screen"],
+  "homepage": "https://github.com/MDCompanion/md-companion",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "app.mdcompanion.player",
+      "url": "https://github.com/MDCompanion/md-companion",
+      "packs": ["full"],
+      "notes": {
+        "resolution": "Strip the leading v from the release tag to match the Android version name."
+      },
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
