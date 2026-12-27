@@ -62,9 +62,9 @@
   "alpine/main": [
     {
       "configHash": "f1ccee1ef7d53487",
-      "filename": "Alpine-test-2.0.853-Thor-Max.apk",
-      "version": "2.0.853",
-      "sha256": "52fa44b514d788fa38a618277bbebb7f83aa451965457b8cbc7c82536e2d021c",
+      "filename": "Alpine-test-2.0.854-Thor-Max.apk",
+      "version": "2.0.854",
+      "sha256": "1db30d89e0c77d2ea6a46c44e075cd54b1d264c31f30e86e3865cbcff51ccb51",
       "vt": null,
       "vtAnalysisDate": null,
       "vtSavedDate": null,
@@ -158,13 +158,13 @@
   "armsx3/main": [
     {
       "configHash": "49762d10c7fd5bdf",
-      "filename": "ARMSX3-1.10.1-a11-armv8.2-sdk29.apk",
-      "version": "1.10.1",
-      "sha256": "6dc516ca7d5dbf78cf76b19274c908944d82a8e7288cdf7e0b4698a44f396e90",
-      "vt": "0/67",
-      "vtAnalysisDate": 1798385123,
-      "vtSavedDate": 1798394018,
-      "size": 86405783
+      "filename": "ARMSX3-1.10.2-a11-armv8.2-sdk29.apk",
+      "version": "1.10.2",
+      "sha256": "1595a5c9717373ef6e903e97fd8ecc47f68e5f1591e0976c108fdff248e5b292",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 86413575
     }
   ],
   "artemis/main": [
@@ -422,13 +422,13 @@
   "driver-driver/main": [
     {
       "configHash": "98b0b66c1e61df78",
-      "filename": "Driver-Driver-v0.9.2.apk",
-      "version": "0.9.2",
-      "sha256": "549a70c4b22bc1ae40dd5feefa3503a00c3e5dceae27543c1a464532934c00a4",
-      "vt": "0/68",
-      "vtAnalysisDate": 1797887967,
-      "vtSavedDate": 1798280450,
-      "size": 2600786
+      "filename": "Driver-Driver-v0.9.3.apk",
+      "version": "0.9.3",
+      "sha256": "e9f52d948c53e97b2955ad27af79f63b20ff38f29cabd82dfc2b9b934676b082",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 2722377
     }
   ],
   "droiddeck/main": [
@@ -590,13 +590,13 @@
   "game-log-tracker/main": [
     {
       "configHash": "b954aeabb117e5d3",
-      "filename": "Game-Log-Tracker-v1.5.3.apk",
-      "version": "1.5.3",
-      "sha256": "a87fde9b6973b5584abfb10c061fd705dfc8ee8c08657caa53ff03e33c362d91",
-      "vt": "0/68",
-      "vtAnalysisDate": 1798318745,
-      "vtSavedDate": 1798333043,
-      "size": 30053405
+      "filename": "Game-Log-Tracker-v1.5.5.apk",
+      "version": "1.5.5",
+      "sha256": "f5352e339d5ed7349274674d7c73680bbdee189f9198dc3b7ab9cd44f7561b17",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 30104266
     }
   ],
   "game-twin/main": [
@@ -1286,13 +1286,13 @@
   "retro-tracks/main": [
     {
       "configHash": "f253361ab2d8b9cb",
-      "filename": "RetroTracks-0.6.apk",
-      "version": "0.6",
-      "sha256": "e34135b8b252d92c87672346b50039239f46233e337286020c6342d62547d6dd",
-      "vt": "0/66",
-      "vtAnalysisDate": 1798390105,
-      "vtSavedDate": 1798393842,
-      "size": 30435651
+      "filename": "RetroTracks-0.7.apk",
+      "version": "0.7",
+      "sha256": "6b30d24adcec946f295a340c4ad0788c451f241397dbc8cd515d37cc608fcb1a",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 30538556
     }
   ],
   "retroarch/main": [
