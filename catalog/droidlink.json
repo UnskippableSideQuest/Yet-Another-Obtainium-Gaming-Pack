@@ -1,0 +1,29 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "droidlink",
+  "name": "DroidLink",
+  "author": "Aihoward",
+  "description": "Streams games from one Android device to another with low-latency video, audio and remote controller input",
+  "category": "streaming",
+  "homepage": "https://aihoward.github.io/DroidLink/",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.droidlink.app.stable",
+      "url": "https://github.com/Aihoward/DroidLink",
+      "packs": ["full"],
+      "notes": {
+        "resolution": "Follow the stable release marked Latest and exclude Ghost APKs because they use a separate package. Strip the leading v to match the Android version name."
+      },
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "apkFilterRegEx": "^DroidLink-v[0-9.]+\\.apk$",
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
