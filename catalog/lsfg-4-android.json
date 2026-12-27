@@ -1,6 +1,6 @@
 {
   "$schema": "../catalog.schema.json",
-  "id": "lsfg-4",
+  "id": "lsfg-4-android",
   "name": "LSFG 4 Android",
   "author": "snoozeGG",
   "description": "Generates extra frames for Android games using your own copy of Lossless Scaling",
