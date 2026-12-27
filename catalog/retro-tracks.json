@@ -1,0 +1,28 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "retro-tracks",
+  "name": "Retro Tracks",
+  "author": "retrotracks",
+  "description": "Finds and plays music from your own retro games and organizes it by console, game and playlist",
+  "category": "tools",
+  "homepage": "https://github.com/retrotracks/retro-tracks",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "app.retrotracks",
+      "url": "https://github.com/retrotracks/retro-tracks",
+      "packs": ["standard", "full"],
+      "notes": {
+        "resolution": "Strip the leading v from the release tag to match the Android version name."
+      },
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
