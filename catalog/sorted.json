@@ -1,0 +1,28 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "sorted",
+  "name": "Sorted",
+  "author": "Shigarui",
+  "description": "File manager for Android handhelds with controller support, save syncing, CHD conversion and emulator update tracking",
+  "category": "tools",
+  "homepage": "https://sorted.shigarui.com/",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.shigarui.sorted",
+      "url": "https://github.com/Shigarui/sorted-android",
+      "packs": ["full"],
+      "notes": {
+        "resolution": "Strip the leading v from the release tag to match the Android version name."
+      },
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
