@@ -16,7 +16,7 @@
       "mode": "analyze",
       "packageId": "com.github.catfriend1.syncthingfork",
       "url": "https://github.com/researchxxl/syncthing-android",
-      "packs": ["full"],
+      "packs": ["standard", "full"],
       "obtainium": {
         "fallbackToOlderReleases": false,
         "verifyLatestTag": true,

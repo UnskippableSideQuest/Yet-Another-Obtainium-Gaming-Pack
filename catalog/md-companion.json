@@ -14,7 +14,7 @@
       "mode": "analyze",
       "packageId": "app.mdcompanion.player",
       "url": "https://github.com/MDCompanion/md-companion",
-      "packs": ["full"],
+      "packs": ["standard", "full"],
       "notes": {
         "resolution": "Strip the leading v from the release tag to match the Android version name."
       },
