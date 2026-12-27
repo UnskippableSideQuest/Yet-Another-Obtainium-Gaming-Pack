@@ -15,7 +15,7 @@
       "artifact": "tar.gz",
       "mode": "analyze",
       "url": "https://github.com/websanya/muos-observer",
-      "packs": ["full"],
+      "packs": ["toolkit", "full"],
       "obtainium": {
         "apkFilterRegEx": "^muos-observer-linux-amd64\\.tar\\.gz$",
         "trackOnly": true

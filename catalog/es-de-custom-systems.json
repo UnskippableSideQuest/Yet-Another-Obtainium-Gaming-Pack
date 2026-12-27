@@ -12,7 +12,7 @@
       "artifact": "xml",
       "mode": "analyze",
       "url": "https://github.com/GlazedBelmont/es-de-android-custom-systems",
-      "packs": ["full"],
+      "packs": ["toolkit", "full"],
       "obtainium": {
         "verifyLatestTag": true,
         "trackOnly": true

@@ -16,7 +16,7 @@
       "artifact": "zip",
       "mode": "analyze",
       "url": "https://github.com/zenithblue-oss/panvk-kbase-android",
-      "packs": ["full"],
+      "packs": ["toolkit", "full"],
       "obtainium": {
         "apkFilterRegEx": "\\.adpkg\\.zip$",
         "trackOnly": true

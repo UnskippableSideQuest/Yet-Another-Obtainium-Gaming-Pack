@@ -14,7 +14,7 @@
       "mode": "analyze",
       "packageId": "com.chimeragaming.pixelnavigator",
       "url": "https://github.com/ChimeraGaming/PixelNavigator",
-      "packs": ["full"],
+      "packs": ["toolkit", "full"],
       "notes": {
         "resolution": "Use the release title because the tag omits the minor version from the Android version name. Select the APK and exclude its checksum file."
       },

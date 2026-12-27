@@ -13,7 +13,7 @@
       "mode": "analyze",
       "packageId": "dev.armbat",
       "url": "https://github.com/dima-xd/armbat",
-      "packs": ["full"],
+      "packs": ["toolkit", "full"],
       "notes": {
         "resolution": "Strip the leading v from the release tag to match the Android version name."
       },

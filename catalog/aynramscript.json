@@ -16,7 +16,7 @@
       "artifact": "zip",
       "mode": "analyze",
       "url": "https://github.com/asa07-salihg/AynRamScript",
-      "packs": ["full"],
+      "packs": ["toolkit", "full"],
       "obtainium": {
         "verifyLatestTag": true,
         "apkFilterRegEx": "^AynRamScript-auto\\.zip$",

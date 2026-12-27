@@ -16,7 +16,7 @@
       "artifact": "zip",
       "mode": "analyze",
       "url": "https://github.com/nihui/mesa-turnip-android-driver",
-      "packs": ["full"],
+      "packs": ["toolkit", "full"],
       "obtainium": {
         "filterReleaseTitlesByRegEx": "^mesa turnip driver for android [0-9]",
         "trackOnly": true

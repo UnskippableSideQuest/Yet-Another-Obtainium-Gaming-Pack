@@ -3,7 +3,7 @@
   "id": "yet-another-obtainium-gaming-pack",
   "name": "Yet Another Obtainium Gaming Pack",
   "author": "UnskippableSideQuest",
-  "description": "Android gaming catalog for Obtainium with Standard and Full packs.",
+  "description": "Android gaming catalog for Obtainium with Standard, Full, and Toolkit packs.",
   "category": "resources",
   "homepage": "https://github.com/UnskippableSideQuest/yet-another-obtainium-gaming-pack",
   "channels": {
@@ -28,6 +28,18 @@
       "obtainium": {
         "apkFilterRegEx": "^obtainium-gaming-pack-full\\.json$",
         "about": "Tracks the Full pack, including alternative versions and nightly builds. To update, download and import obtainium-gaming-pack-full.json.",
+        "trackOnly": true
+      }
+    },
+    "toolkit": {
+      "resolver": "obtainium",
+      "artifact": "json",
+      "mode": "analyze",
+      "url": "https://github.com/UnskippableSideQuest/yet-another-obtainium-gaming-pack",
+      "packs": ["toolkit"],
+      "obtainium": {
+        "apkFilterRegEx": "^obtainium-gaming-pack-toolkit\\.json$",
+        "about": "Tracks the Toolkit pack of gaming tools, GPU drivers, and add-ons. To update, download and import obtainium-gaming-pack-toolkit.json.",
         "trackOnly": true
       }
     }

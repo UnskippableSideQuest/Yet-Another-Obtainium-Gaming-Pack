@@ -14,7 +14,7 @@
       "mode": "analyze",
       "packageId": "com.example.thorspeedrunsplits",
       "url": "https://github.com/JonJon2005/Thor-SpeedrunSplits",
-      "packs": ["full"],
+      "packs": ["toolkit", "full"],
       "notes": {
         "resolution": "Strip the leading v from the release tag to match the Android version name."
       },

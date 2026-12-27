@@ -16,7 +16,7 @@
       "mode": "analyze",
       "packageId": "com.producdevity.emureadylite",
       "url": "https://github.com/Producdevity/EmuReadyAppReleases",
-      "packs": ["standard", "full"],
+      "packs": ["standard", "toolkit", "full"],
       "obtainium": {
         "fallbackToOlderReleases": false,
         "verifyLatestTag": true,

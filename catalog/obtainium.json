@@ -16,7 +16,7 @@
       "mode": "analyze",
       "packageId": "dev.imranr.obtainium",
       "url": "https://github.com/ImranR98/Obtainium",
-      "packs": ["standard", "full"],
+      "packs": ["standard", "toolkit", "full"],
       "obtainium": {
         "fallbackToOlderReleases": false,
         "verifyLatestTag": true,

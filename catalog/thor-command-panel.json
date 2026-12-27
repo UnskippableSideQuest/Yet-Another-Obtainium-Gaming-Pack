@@ -14,7 +14,7 @@
       "mode": "analyze",
       "packageId": "jr.brian.commandpannel",
       "url": "https://github.com/BrianJr03/command-panel",
-      "packs": ["full"],
+      "packs": ["toolkit", "full"],
       "notes": {
         "resolution": "Select the Command Panel APK because the same release includes a separate TCP Save Clip shortcut. Strip the leading v from the tag to match the Android version name."
       },

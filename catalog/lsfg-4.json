@@ -13,7 +13,7 @@
       "mode": "analyze",
       "packageId": "com.lsfg.android.lsfg4",
       "url": "https://github.com/snoozeGG/LSFG4-Android",
-      "packs": ["full"],
+      "packs": ["toolkit", "full"],
       "notes": {
         "resolution": "Include prereleases because LSFG 4 Android only publishes development builds. Strip the leading v and keep the dev suffix to match the Android version name."
       },

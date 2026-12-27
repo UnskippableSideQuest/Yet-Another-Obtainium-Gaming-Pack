@@ -16,7 +16,7 @@
       "artifact": "zip",
       "mode": "analyze",
       "url": "https://github.com/bmdhacks/malisx2",
-      "packs": ["full"],
+      "packs": ["toolkit", "full"],
       "obtainium": {
         "apkFilterRegEx": "^malisx2-.*\\.zip$",
         "trackOnly": true

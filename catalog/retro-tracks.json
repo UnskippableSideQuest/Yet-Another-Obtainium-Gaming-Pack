@@ -13,7 +13,7 @@
       "mode": "analyze",
       "packageId": "app.retrotracks",
       "url": "https://github.com/retrotracks/retro-tracks",
-      "packs": ["standard", "full"],
+      "packs": ["standard", "toolkit", "full"],
       "notes": {
         "resolution": "Strip the leading v from the release tag to match the Android version name."
       },

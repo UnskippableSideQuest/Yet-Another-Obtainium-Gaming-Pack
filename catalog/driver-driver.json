@@ -13,7 +13,7 @@
       "mode": "analyze",
       "packageId": "com.ubercharged.driverdriver",
       "url": "https://github.com/chosen-man/driver-driver",
-      "packs": ["full"],
+      "packs": ["toolkit", "full"],
       "notes": {
         "resolution": "Select the signed APK and exclude its checksum file. Strip the leading v from the release tag to match the Android version name."
       },

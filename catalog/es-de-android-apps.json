@@ -16,7 +16,7 @@
       "mode": "analyze",
       "packageId": "com.quantumsoul.esde_android",
       "url": "https://github.com/BinaryQuantumSoul/esde_android_apps",
-      "packs": ["full"],
+      "packs": ["toolkit", "full"],
       "obtainium": {
         "fallbackToOlderReleases": false,
         "verifyLatestTag": true,

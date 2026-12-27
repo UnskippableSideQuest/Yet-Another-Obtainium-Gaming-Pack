@@ -16,7 +16,7 @@
       "artifact": "zip",
       "mode": "analyze",
       "url": "https://github.com/The412Banner/Banners-Turnip",
-      "packs": ["full"],
+      "packs": ["toolkit", "full"],
       "obtainium": {
         "filterReleaseTitlesByRegEx": "^Turnip v[0-9]",
         "apkFilterRegEx": "^Turnip-v[0-9.]+-[0-9]+(?:-r[0-9]+)?\\.zip$",

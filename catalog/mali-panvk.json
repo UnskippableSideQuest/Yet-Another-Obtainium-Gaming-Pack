@@ -16,7 +16,7 @@
       "artifact": "zip",
       "mode": "analyze",
       "url": "https://github.com/JimVulkan/mali-panvk",
-      "packs": ["full"],
+      "packs": ["toolkit", "full"],
       "obtainium": {
         "apkFilterRegEx": "^mali-panvk-[0-9].*\\.zip$",
         "trackOnly": true

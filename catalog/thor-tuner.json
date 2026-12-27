@@ -17,7 +17,7 @@
       "mode": "analyze",
       "packageId": "dev.claude.thortuner",
       "url": "https://github.com/CamdenDk/thor-tuner",
-      "packs": ["full"],
+      "packs": ["toolkit", "full"],
       "obtainium": {
         "fallbackToOlderReleases": false,
         "verifyLatestTag": true,

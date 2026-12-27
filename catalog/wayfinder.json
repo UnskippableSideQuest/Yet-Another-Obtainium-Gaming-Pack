@@ -14,7 +14,7 @@
       "mode": "analyze",
       "packageId": "app.wayfinder",
       "url": "https://github.com/Thor-Wayfinder/thor-wayfinder",
-      "packs": ["full"],
+      "packs": ["toolkit", "full"],
       "notes": {
         "resolution": "Follow the latest stable GitHub release and strip the leading v from the tag to match the Android version name."
       },

@@ -14,7 +14,7 @@
       "mode": "analyze",
       "packageId": "dev.steinhorst.backbuttonhero",
       "url": "https://github.com/denissteinhorst/thor-back-button-hero",
-      "packs": ["full"],
+      "packs": ["toolkit", "full"],
       "notes": {
         "resolution": "Follow the latest GitHub release and strip the leading v from the tag to match the Android version name."
       },

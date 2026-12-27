@@ -18,7 +18,7 @@
       "mode": "analyze",
       "packageId": "com.moonbench.bifrost",
       "url": "https://github.com/Pollux-MoonBench/Bifrost",
-      "packs": ["full"],
+      "packs": ["toolkit", "full"],
       "obtainium": {
         "fallbackToOlderReleases": false,
         "verifyLatestTag": true

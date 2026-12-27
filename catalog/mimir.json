@@ -16,7 +16,7 @@
       "mode": "analyze",
       "packageId": "pup.app.mimir",
       "url": "https://github.com/ItsRetroPup/Mimir",
-      "packs": ["standard", "full"],
+      "packs": ["standard", "toolkit", "full"],
       "obtainium": {
         "fallbackToOlderReleases": false,
         "verifyLatestTag": true,

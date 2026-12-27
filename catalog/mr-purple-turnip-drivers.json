@@ -16,7 +16,7 @@
       "artifact": "zip",
       "mode": "analyze",
       "url": "https://github.com/MrPurple666/purple-turnip",
-      "packs": ["full"],
+      "packs": ["toolkit", "full"],
       "obtainium": {
         "filterReleaseTitlesByRegEx": "^turnip_mrpurple[-_]T[0-9].*-toasted(?:\\.adpkg)?$",
         "apkFilterRegEx": "^turnip_mrpurple[-_]T.*-toasted\\.adpkg\\.zip$",

@@ -16,7 +16,7 @@
       "mode": "analyze",
       "packageId": "com.raofflineproxy",
       "url": "https://github.com/misantronic/RAOfflineProxy",
-      "packs": ["full"],
+      "packs": ["toolkit", "full"],
       "obtainium": {
         "fallbackToOlderReleases": false,
         "verifyLatestTag": true,

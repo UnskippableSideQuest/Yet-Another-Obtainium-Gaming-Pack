@@ -13,7 +13,7 @@
       "mode": "analyze",
       "packageId": "io.github.somecomputerguy.cia3dsnds",
       "url": "https://github.com/SomeComputerGuy/cia3dsnds-android",
-      "packs": ["full"],
+      "packs": ["toolkit", "full"],
       "notes": {
         "resolution": "Select the Android APK among the desktop assets. Strip the leading v from the release tag to match the Android version name."
       },

@@ -17,7 +17,7 @@
       "mode": "analyze",
       "packageId": "com.emulnk",
       "url": "https://github.com/EmuLnk/emulnk",
-      "packs": ["full"],
+      "packs": ["toolkit", "full"],
       "obtainium": {
         "includePrereleases": true,
         "fallbackToOlderReleases": false,

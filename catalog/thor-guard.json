@@ -17,7 +17,7 @@
       "mode": "analyze",
       "packageId": "com.thorguard.app",
       "url": "https://github.com/iReported504/ayn-thor-guard",
-      "packs": ["full"],
+      "packs": ["toolkit", "full"],
       "obtainium": {
         "fallbackToOlderReleases": false,
         "verifyLatestTag": true,

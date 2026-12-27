@@ -16,7 +16,7 @@
       "mode": "analyze",
       "packageId": "org.retroshelf.app",
       "url": "https://github.com/retroshelf-org/android",
-      "packs": ["full"],
+      "packs": ["toolkit", "full"],
       "obtainium": {
         "fallbackToOlderReleases": false,
         "verifyLatestTag": true

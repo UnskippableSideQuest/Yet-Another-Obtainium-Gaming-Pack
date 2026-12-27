@@ -14,7 +14,7 @@
       "mode": "analyze",
       "packageId": "com.mastercook777.heimdall",
       "url": "https://github.com/mastercook777/Heimdall-AYN-Thor-Assistant",
-      "packs": ["full"],
+      "packs": ["toolkit", "full"],
       "notes": {
         "resolution": "Include prereleases because Heimdall only publishes public alpha builds. Strip the leading v from the tag and keep the alpha suffix to match the Android version name."
       },

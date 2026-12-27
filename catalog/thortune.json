@@ -17,7 +17,7 @@
       "mode": "analyze",
       "packageId": "com.androosio.thortune",
       "url": "https://github.com/androosio/thortune",
-      "packs": ["full"],
+      "packs": ["toolkit", "full"],
       "obtainium": {
         "fallbackToOlderReleases": false,
         "verifyLatestTag": true,

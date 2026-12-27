@@ -13,7 +13,7 @@
       "mode": "analyze",
       "packageId": "com.shigarui.sorted",
       "url": "https://github.com/Shigarui/sorted-android",
-      "packs": ["full"],
+      "packs": ["toolkit", "full"],
       "notes": {
         "resolution": "Strip the leading v from the release tag to match the Android version name."
       },

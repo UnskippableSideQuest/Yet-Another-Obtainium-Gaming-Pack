@@ -16,7 +16,7 @@
       "artifact": "zip",
       "mode": "analyze",
       "url": "https://github.com/soulexit/panvk-bifrost-soulexit",
-      "packs": ["full"],
+      "packs": ["toolkit", "full"],
       "obtainium": {
         "apkFilterRegEx": "^soulexit-panvk-[0-9.]+\\.zip$",
         "trackOnly": true
