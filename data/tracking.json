@@ -62,13 +62,13 @@
   "alpine/main": [
     {
       "configHash": "f1ccee1ef7d53487",
-      "filename": "Alpine-test-2.0.836-Thor-Max.apk",
-      "version": "2.0.836",
-      "sha256": "8047e64def1d69a3c4059cec6ad5466e475404a99953d5a3a0b1d640f3ea4a7e",
+      "filename": "Alpine-test-2.0.840-Thor-Max.apk",
+      "version": "2.0.840",
+      "sha256": "b358007e4b1066dbb824f1a1b9d44e418237234f1e98379cfe4b18004710fe40",
       "vt": null,
       "vtAnalysisDate": null,
       "vtSavedDate": null,
-      "size": 49961951
+      "size": 50015199
     }
   ],
   "aps3e/main": [
@@ -89,9 +89,9 @@
       "filename": "argosy-v3.13.0-arm32.apk",
       "version": "v3.13.0",
       "sha256": "8b3d7167b7562072311275f0ff8b1e367bbd2248374b4a596ca84b7e28b3c2c1",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/65",
+      "vtAnalysisDate": 1798356118,
+      "vtSavedDate": 1798385393,
       "size": 29971366
     }
   ],
@@ -110,13 +110,13 @@
   "armbat/main": [
     {
       "configHash": "dbd630a113d692a4",
-      "filename": "armbat-0.2.2-9.apk",
-      "version": "0.2.2",
-      "sha256": "712747e679a20cbdea87586cbaaaaf3ff07eeba495f04fc26d359af137e36ead",
-      "vt": "1/67",
-      "vtAnalysisDate": 1798279545,
-      "vtSavedDate": 1798280402,
-      "size": 36259191
+      "filename": "armbat-0.3.0-10.apk",
+      "version": "0.3.0",
+      "sha256": "76aff76d10aad8f5ad1570c9754599a71e25b58a384da9919c9cda22df79eb01",
+      "vt": "0/68",
+      "vtAnalysisDate": 1798381923,
+      "vtSavedDate": 1798385345,
+      "size": 39657210
     }
   ],
   "armsx1/main": [
@@ -158,13 +158,13 @@
   "armsx3/main": [
     {
       "configHash": "49762d10c7fd5bdf",
-      "filename": "ARMSX3-1.10-a11-armv8.2-sdk29.apk",
-      "version": "1.10",
-      "sha256": "8f48c0a68fd1626fd20216bc52d2f14bdcfc553f296b4651b2328b6697d2e980",
+      "filename": "ARMSX3-1.10.1-a11-armv8.2-sdk29.apk",
+      "version": "1.10.1",
+      "sha256": "6dc516ca7d5dbf78cf76b19274c908944d82a8e7288cdf7e0b4698a44f396e90",
       "vt": null,
       "vtAnalysisDate": null,
       "vtSavedDate": null,
-      "size": 86386587
+      "size": 86405783
     }
   ],
   "artemis/main": [
@@ -185,9 +185,9 @@
       "filename": "avalon-0.9.0-beta.33.apk",
       "version": "0.9.0-beta.33",
       "sha256": "78cd2d97c1d197a036175efccec9ab8d6d2cedf1969e324c1dde765aba6ffe2c",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/59",
+      "vtAnalysisDate": 1798356164,
+      "vtSavedDate": 1798385409,
       "size": 196464969
     }
   ],
@@ -242,13 +242,13 @@
   "banners-turnip/main": [
     {
       "configHash": "378c5acdd182ab22",
-      "filename": "Turnip-v27.0.0-20261227.zip",
-      "version": "v27.0.0-20261227",
-      "sha256": "dbd74edb477e0b3b28bcd2707dd8bda62c3e4f6cf201232a444a2b52d3e1f18d",
+      "filename": "Turnip-v27.0.0-20261227-r2.zip",
+      "version": "v27.0.0-20261227-r2",
+      "sha256": "6d712b126818272539ffcc2eb0920fff0da520f92a22513a9aff06d72937e507",
       "vt": null,
       "vtAnalysisDate": null,
       "vtSavedDate": null,
-      "size": 2642920
+      "size": 2642965
     }
   ],
   "bifrost/main": [
@@ -386,13 +386,13 @@
   "dolphin/dev": [
     {
       "configHash": "28c4a8518eeb460a",
-      "filename": "dolphin-master-2612-86.apk",
-      "version": "2612-86",
-      "sha256": "3b9b6b738bbe1cef944912b0eedc33dd4e57b030b3e5fa132acbc2a92f34b242",
-      "vt": "0/65",
-      "vtAnalysisDate": 1798332871,
-      "vtSavedDate": 1798356241,
-      "size": 22545495
+      "filename": "dolphin-master-2612-93.apk",
+      "version": "2612-93",
+      "sha256": "00bc145f35c57aa35408f4861cbd3bbd7e4d0b49844df8f8c7f308e2d257e755",
+      "vt": "0/64",
+      "vtAnalysisDate": 1798374496,
+      "vtSavedDate": 1798385137,
+      "size": 22541399
     }
   ],
   "dolphin/main": [
@@ -926,13 +926,13 @@
   "nori/main": [
     {
       "configHash": "f479f90d47227f0e",
-      "filename": "Nori-0.8.8.apk",
-      "version": "0.8.8",
-      "sha256": "f0e261b8f2ec30397eef6b5a2836b85706fb0a08c5c699ba0a8dc5b543982512",
-      "vt": "0/60",
-      "vtAnalysisDate": 1798280327,
-      "vtSavedDate": 1798302958,
-      "size": 27225475
+      "filename": "Nori-0.8.9.apk",
+      "version": "0.8.9",
+      "sha256": "d6a21d964d93c20e9d7ccb4093f7f9f1b13cfde8fbbc5362e0c43fbcfcc48c8b",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 31336609
     }
   ],
   "nova-display-calibration/main": [
@@ -1119,12 +1119,12 @@
     {
       "configHash": "6e9b383ab0afc049",
       "filename": "pocket-ui-android.apk",
-      "version": "1.0.2-android.1",
-      "sha256": "22197b08b4895ee9a81cc7a57e043e81ee387f62ee362910a86c65d380e1d08e",
-      "vt": "0/65",
-      "vtAnalysisDate": 1798302799,
-      "vtSavedDate": 1798318836,
-      "size": 78054860
+      "version": "1.0.2-android.2",
+      "sha256": "392f1d6867bee403e99f5acee79c8e2c773347f1b3adedd975d57a0304db323b",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 78067148
     }
   ],
   "pokedaisy/main": [
@@ -1238,13 +1238,13 @@
   "retroarch/nightly": [
     {
       "configHash": "0ad7842381b1b29e",
-      "filename": "2026-12-26-RetroArch.apk",
-      "version": "2026-12-26",
-      "sha256": "10901bb193c7534d93899aa8aa8e9d5766c2131b166d2fc891e2fea3bd6434c2",
-      "vt": "0/43",
-      "vtAnalysisDate": 1798318711,
-      "vtSavedDate": 1798333027,
-      "size": 225753755
+      "filename": "2026-12-27-RetroArch.apk",
+      "version": "2026-12-27",
+      "sha256": "117e16dd074e96f6286a3eba1240edaf4a8b3b0751f2f3a6126d5227e5ef8b0c",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 226412288
     }
   ],
   "retrohrai/main": [
@@ -1502,13 +1502,13 @@
   "vita3k/main": [
     {
       "configHash": "b0788960ff626720",
-      "filename": "vita3k-4787-3e58f6fd3-android.apk",
-      "version": "4787",
-      "sha256": "0c723bd43ac4d4d8de42d666837d013f42cc5b4637ebf1d33990dcf68b623331",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
-      "size": 30401863
+      "filename": "vita3k-4790-4cd05ed48-android.apk",
+      "version": "4790",
+      "sha256": "789b5027f6bc7329392e4686b633d1383c4b91f9a8a06c386ee028fd42538cc3",
+      "vt": "0/68",
+      "vtAnalysisDate": 1798371100,
+      "vtSavedDate": 1798385201,
+      "size": 30408263
     }
   ],
   "voimathor/main": [
@@ -1685,9 +1685,9 @@
       "filename": "ZNeko-Launcher.apk",
       "version": "v0.7.9",
       "sha256": "ccc105973869a31674d8e042830fd23b8bdc6cfe9cc6d148bdde50b65219b0b3",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/66",
+      "vtAnalysisDate": 1798356194,
+      "vtSavedDate": 1798385425,
       "size": 4658807
     }
   ]
