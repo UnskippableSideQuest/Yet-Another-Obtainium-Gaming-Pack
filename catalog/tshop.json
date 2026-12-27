@@ -13,7 +13,7 @@
       "mode": "analyze",
       "packageId": "dev.anais.tshop",
       "url": "https://github.com/tshop-app/tshop",
-      "packs": ["standard", "toolkit", "full"],
+      "packs": ["toolkit", "full"],
       "notes": {
         "resolution": "Fall back to the previous release with an APK because tShop uploads the APK after publishing the release. Strip the leading v to match the Android version name."
       },
