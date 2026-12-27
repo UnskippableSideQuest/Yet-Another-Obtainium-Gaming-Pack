@@ -28,7 +28,7 @@ New to Obtainium? See the {{ 'installation instructions'|link(project.url ~ '#im
 Catalog changes that do not affect the packs.
 {% endif %}
 {%- for entry in entries %}
-- {% if entry.name %}{{ entry.name|markdown }} ({{ entry.id|code }}){{ credits(entry.credits) }}{% else %}{{ entry.id|code }}{% endif %}
+- {% if entry.name %}{{ entry.name|markdown }}{% if title == 'Added' and entry.project.homepage %} - {{ entry.project.homepage|link(entry.project.homepage) }}{% endif %} ({{ entry.id|code }}){{ credits(entry.credits) }}{% else %}{{ entry.id|code }}{% endif %}
 {%- if entry.settings %}
   - Project settings changed{% endif %}
 {%- for name, ids in entry.added.items() %}
