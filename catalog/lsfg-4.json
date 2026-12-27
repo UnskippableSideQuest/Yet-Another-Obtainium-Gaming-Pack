@@ -1,0 +1,28 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "lsfg-4",
+  "name": "LSFG 4 Android",
+  "author": "snoozeGG",
+  "description": "Generates extra frames for Android games using your own copy of Lossless Scaling",
+  "category": "tools",
+  "homepage": "https://github.com/snoozeGG/LSFG4-Android",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.lsfg.android.lsfg4",
+      "url": "https://github.com/snoozeGG/LSFG4-Android",
+      "packs": ["full"],
+      "notes": {
+        "resolution": "Include prereleases because LSFG 4 Android only publishes development builds. Strip the leading v and keep the dev suffix to match the Android version name."
+      },
+      "obtainium": {
+        "includePrereleases": true,
+        "fallbackToOlderReleases": false,
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
