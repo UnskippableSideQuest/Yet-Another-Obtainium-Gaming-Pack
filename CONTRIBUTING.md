@@ -4,9 +4,11 @@ You can add a project directly on GitHub by creating one file in [catalog/](cata
 
 ## Add a new project
 
-1. In [catalog/](catalog/), select **Add file**, then **Create new file**.
-2. Copy the example below and paste it into the editor.
-3. Replace the sample values. Follow [Configure an entry](#configure-an-entry) in the order shown.
+1. [Open the JSON template in GitHub](https://github.com/UnskippableSideQuest/Yet-Another-Obtainium-Gaming-Pack/new/main?filename=catalog/example-app.json&value=%7B%0A%20%20%22%24schema%22%3A%20%22..%2Fcatalog.schema.json%22%2C%0A%20%20%22id%22%3A%20%22example-app%22%2C%0A%20%20%22name%22%3A%20%22Example%20App%22%2C%0A%20%20%22author%22%3A%20%22example-dev%22%2C%0A%20%20%22description%22%3A%20%22Nintendo%20DS%20emulator%22%2C%0A%20%20%22category%22%3A%20%22emulator%22%2C%0A%20%20%22tags%22%3A%20%5B%22nds%22%5D%2C%0A%20%20%22homepage%22%3A%20%22https%3A%2F%2Fgithub.com%2Fexample-dev%2Fexample-app%22%2C%0A%20%20%22channels%22%3A%20%7B%0A%20%20%20%20%22main%22%3A%20%7B%0A%20%20%20%20%20%20%22resolver%22%3A%20%22obtainium%22%2C%0A%20%20%20%20%20%20%22artifact%22%3A%20%22apk%22%2C%0A%20%20%20%20%20%20%22packageId%22%3A%20%22com.example.app%22%2C%0A%20%20%20%20%20%20%22url%22%3A%20%22https%3A%2F%2Fgithub.com%2Fexample-dev%2Fexample-app%22%2C%0A%20%20%20%20%20%20%22packs%22%3A%20%5B%22standard%22%2C%20%22full%22%5D%0A%20%20%20%20%7D%0A%20%20%7D%0A%7D%0A). GitHub fills in `catalog/example-app.json` and the example below.
+
+   To start manually, go to [catalog/](catalog/), select **Add file** > **Create new file** and paste the example.
+
+2. Name the file `<id>.json` and replace the sample values, including `id`. Follow [Configure an entry](#configure-an-entry).
 
 ```json
 {
