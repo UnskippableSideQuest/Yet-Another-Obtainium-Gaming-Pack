@@ -1,0 +1,29 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "kohakux",
+  "name": "KohakuX",
+  "author": "pandavaurien",
+  "description": "Fork of the original Xbox emulator hakuX with optional Lossless Scaling frame generation",
+  "category": "emulator",
+  "tags": ["xbox"],
+  "homepage": "https://github.com/pandavaurien/KohakuX",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "io.github.pandavaurien.kohakux",
+      "url": "https://github.com/pandavaurien/KohakuX",
+      "packs": ["standard", "full"],
+      "notes": {
+        "resolution": "Strip the leading v from the release tag to match the Android version name."
+      },
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
