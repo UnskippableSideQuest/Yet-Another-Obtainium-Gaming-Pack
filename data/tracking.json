@@ -65,9 +65,9 @@
       "filename": "Alpine-test-2.0.854-Thor-Max.apk",
       "version": "2.0.854",
       "sha256": "1db30d89e0c77d2ea6a46c44e075cd54b1d264c31f30e86e3865cbcff51ccb51",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/67",
+      "vtAnalysisDate": 1798409963,
+      "vtSavedDate": 1798424254,
       "size": 50088927
     }
   ],
@@ -161,9 +161,9 @@
       "filename": "ARMSX3-1.10.2-a11-armv8.2-sdk29.apk",
       "version": "1.10.2",
       "sha256": "1595a5c9717373ef6e903e97fd8ecc47f68e5f1591e0976c108fdff248e5b292",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/66",
+      "vtAnalysisDate": 1798409915,
+      "vtSavedDate": 1798424238,
       "size": 86413575
     }
   ],
@@ -242,13 +242,13 @@
   "banners-turnip/main": [
     {
       "configHash": "378c5acdd182ab22",
-      "filename": "Turnip-v27.0.0-20261227-r3.zip",
-      "version": "v27.0.0-20261227-r3",
-      "sha256": "61d0bd6c8c7f2ac463f217d41bd97b432a324616dc8cdf6daaf32c22997cdb46",
-      "vt": "0/67",
-      "vtAnalysisDate": 1798393907,
-      "vtSavedDate": 1798395561,
-      "size": 2641916
+      "filename": "Turnip-v27.0.0-20261228.zip",
+      "version": "v27.0.0-20261228",
+      "sha256": "48530e3f9a35aace86f041eb3bd0dff174bb828a5f977553ffcba8b8f4c4bc88",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 2643297
     }
   ],
   "bifrost/main": [
@@ -386,13 +386,13 @@
   "dolphin/dev": [
     {
       "configHash": "28c4a8518eeb460a",
-      "filename": "dolphin-master-2612-93.apk",
-      "version": "2612-93",
-      "sha256": "00bc145f35c57aa35408f4861cbd3bbd7e4d0b49844df8f8c7f308e2d257e755",
-      "vt": "0/64",
-      "vtAnalysisDate": 1798374496,
-      "vtSavedDate": 1798385137,
-      "size": 22541399
+      "filename": "dolphin-master-2612-104.apk",
+      "version": "2612-104",
+      "sha256": "5c903a50e1573b8693a99aee96fcf0765783cc4ea426de836b1eab11e1388dca",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 22545495
     }
   ],
   "dolphin/main": [
@@ -425,9 +425,9 @@
       "filename": "Driver-Driver-v0.9.3.apk",
       "version": "0.9.3",
       "sha256": "e9f52d948c53e97b2955ad27af79f63b20ff38f29cabd82dfc2b9b934676b082",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/68",
+      "vtAnalysisDate": 1798410026,
+      "vtSavedDate": 1798424270,
       "size": 2722377
     }
   ],
@@ -590,13 +590,13 @@
   "game-log-tracker/main": [
     {
       "configHash": "b954aeabb117e5d3",
-      "filename": "Game-Log-Tracker-v1.5.5.apk",
-      "version": "1.5.5",
-      "sha256": "f5352e339d5ed7349274674d7c73680bbdee189f9198dc3b7ab9cd44f7561b17",
+      "filename": "Game-Log-Tracker-v1.5.6.apk",
+      "version": "1.5.6",
+      "sha256": "cf53900ba06c7ca061dbc003ebb821904b33e065e5a0d04ac58499bf5e0e4dab",
       "vt": null,
       "vtAnalysisDate": null,
       "vtSavedDate": null,
-      "size": 30104266
+      "size": 30113566
     }
   ],
   "game-twin/main": [
@@ -806,13 +806,13 @@
   "md-companion/main": [
     {
       "configHash": "25d78d04f49231c7",
-      "filename": "MDCompanion-0.70-android.apk",
-      "version": "0.70",
-      "sha256": "3ce3420780fb82b7e1f821ba341dd6c852452d1f61c435f61d394d102b10f576",
-      "vt": "0/63",
-      "vtAnalysisDate": 1798016132,
-      "vtSavedDate": 1798393682,
-      "size": 2712000
+      "filename": "MDCompanion-0.71-android.apk",
+      "version": "0.71",
+      "sha256": "6777fb7ef6973dd5e0083cda9da83e7c456f0602ed8478346cdd97b0bd9bfe01",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 27579063
     }
   ],
   "melonds/main": [
@@ -1289,9 +1289,9 @@
       "filename": "RetroTracks-0.7.apk",
       "version": "0.7",
       "sha256": "6b30d24adcec946f295a340c4ad0788c451f241397dbc8cd515d37cc608fcb1a",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/68",
+      "vtAnalysisDate": 1798410063,
+      "vtSavedDate": 1798424286,
       "size": 30538556
     }
   ],
@@ -1586,13 +1586,13 @@
   "vita3k/main": [
     {
       "configHash": "b0788960ff626720",
-      "filename": "vita3k-4790-4cd05ed48-android.apk",
-      "version": "4790",
-      "sha256": "789b5027f6bc7329392e4686b633d1383c4b91f9a8a06c386ee028fd42538cc3",
+      "filename": "vita3k-4799-9f0e9cb00-android.apk",
+      "version": "4799",
+      "sha256": "41e353ba056d1dcb44d018535663ff6fd6ca1dde38d239e0a0e20b967813a774",
       "vt": "0/68",
-      "vtAnalysisDate": 1798371100,
-      "vtSavedDate": 1798385201,
-      "size": 30408263
+      "vtAnalysisDate": 1798422846,
+      "vtSavedDate": 1798424158,
+      "size": 30419971
     }
   ],
   "voimathor/main": [
