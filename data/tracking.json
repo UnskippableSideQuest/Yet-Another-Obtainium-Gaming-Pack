@@ -62,13 +62,13 @@
   "alpine/main": [
     {
       "configHash": "f1ccee1ef7d53487",
-      "filename": "Alpine-test-2.0.872-Thor-Max.apk",
-      "version": "2.0.872",
-      "sha256": "d1361380256dbdd3eb365764f9bc52c93b0827b45287228b2a2b6edf3f6fcaee",
+      "filename": "Alpine-test-2.0.891-Thor-Max.apk",
+      "version": "2.0.891",
+      "sha256": "756ecca5270a28193868195abf459acc478bb590195d92b3a3175c0add2641c4",
       "vt": null,
       "vtAnalysisDate": null,
       "vtSavedDate": null,
-      "size": 53722171
+      "size": 54410391
     }
   ],
   "aps3e/main": [
@@ -122,13 +122,13 @@
   "armsx1/main": [
     {
       "configHash": "43cfdfb333651114",
-      "filename": "ARMSX1-0.7.1.apk",
-      "version": "0.7.1",
-      "sha256": "d88c45fba6a4a4485505e5c2a8a97a2f3672311c83de9a19d96bece999cc09ab",
-      "vt": "0/65",
-      "vtAnalysisDate": 1797928945,
-      "vtSavedDate": 1798137518,
-      "size": 68054070
+      "filename": "ARMSX1-0.7.2.apk",
+      "version": "0.7.2",
+      "sha256": "902c7828ec385224db36f2ad91747545f931cadcf304c2bb67891451469b6b73",
+      "vt": "0/61",
+      "vtAnalysisDate": 1798490636,
+      "vtSavedDate": 1798491101,
+      "size": 68191926
     }
   ],
   "armsx2/main": [
@@ -146,13 +146,13 @@
   "armsx2/nightly": [
     {
       "configHash": "92bd29f2fa33388d",
-      "filename": "ARMSX2-nightly-20261226-cae5f600e0-Android-arm64.apk",
-      "version": "1798299789000000",
-      "sha256": "85a46ae7ab8ca6a71004cbbaf04b6a4db06a2b5e3047f41ee9682a0f236fe3b1",
-      "vt": "0/67",
-      "vtAnalysisDate": 1798302607,
-      "vtSavedDate": 1798318788,
-      "size": 64739661
+      "filename": "ARMSX2-nightly-20261228-2ea868cb8c-Android-arm64.apk",
+      "version": "1798488586000000",
+      "sha256": "4a849d25e0efdc3d752282891b1f150315378e5179f22f602bbea8639ec9194e",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 66754893
     }
   ],
   "armsx3/main": [
@@ -182,25 +182,25 @@
   "avalon/main": [
     {
       "configHash": "9726711caa238185",
-      "filename": "avalon-0.9.0-beta.34.apk",
-      "version": "0.9.0-beta.34",
-      "sha256": "0ade37ad843c7deb68dfeba72bd4e4d5198cacd8df7a37217222f08bfc3c39e3",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
-      "size": 157108228
+      "filename": "avalon-0.9.0-beta.35.apk",
+      "version": "0.9.0-beta.35",
+      "sha256": "bb96f8efa7c5cdd20b4f14db884ea078410abe010698dbc4c9b4380e23236d57",
+      "vt": "0/67",
+      "vtAnalysisDate": 1798481565,
+      "vtSavedDate": 1798491229,
+      "size": 157115656
     }
   ],
   "aynramscript/main": [
     {
       "configHash": "797d01b81ebd4e7f",
       "filename": "AynRamScript-auto.zip",
-      "version": "9.5",
-      "sha256": "15ee3aefa311596c9fc52cf4692bf1bd1d654b10657d7cae9a9dc1e5121ce3ca",
-      "vt": "0/65",
-      "vtAnalysisDate": 1798220892,
-      "vtSavedDate": 1798238018,
-      "size": 86548
+      "version": "10.0",
+      "sha256": "ba5c0f6ecf49625bb9b6f60902b1b4568151601aa2f715230f489d02b72ddbac",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 89643
     }
   ],
   "azahar-rf/main": [
@@ -242,13 +242,13 @@
   "banners-turnip/main": [
     {
       "configHash": "378c5acdd182ab22",
-      "filename": "Turnip-v27.0.0-20261228-r3.zip",
-      "version": "v27.0.0-20261228-r3",
-      "sha256": "b5f8e78a2ed04df1464db9bef6857c6d330e01fa077a4fe196d75e1e5856725a",
+      "filename": "Turnip-v27.0.0-20261228-r4.zip",
+      "version": "v27.0.0-20261228-r4",
+      "sha256": "dfb87f1c5eb7f36d753a0a2a6c9220d26269984b2738b51a079e555d4f342637",
       "vt": null,
       "vtAnalysisDate": null,
       "vtSavedDate": null,
-      "size": 2643280
+      "size": 2643454
     }
   ],
   "bifrost/main": [
@@ -389,9 +389,9 @@
       "filename": "dolphin-master-2612-106.apk",
       "version": "2612-106",
       "sha256": "46c904d64c9ead80cf3bd5a66ff54e4aeba68c2df88fe14837b0476c7a7702b0",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/63",
+      "vtAnalysisDate": 1798451602,
+      "vtSavedDate": 1798491357,
       "size": 22545495
     }
   ],
@@ -1289,9 +1289,9 @@
       "filename": "RetroTracks-0.8.1.apk",
       "version": "0.8.1",
       "sha256": "387cccd621346eff0a668f09e8d9bc410a8cff59f9e372394382494ffe680e2c",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/67",
+      "vtAnalysisDate": 1798451820,
+      "vtSavedDate": 1798491389,
       "size": 44096453
     }
   ],
@@ -1313,9 +1313,9 @@
       "filename": "2026-12-28-RetroArch.apk",
       "version": "2026-12-28",
       "sha256": "a3765760df57eea8c5ec1d59c8ed39e05a69a3589e69b98935cc09f7d4310367",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/56",
+      "vtAnalysisDate": 1798451646,
+      "vtSavedDate": 1798491373,
       "size": 226520012
     }
   ],
@@ -1334,13 +1334,13 @@
   "retroshelf/main": [
     {
       "configHash": "58b2a3bf87467498",
-      "filename": "retroshelf-android-v0.9.0.apk",
-      "version": "0.9.0",
-      "sha256": "08825e6e9e32ffcd0707577231bf0f061b0875383bf6599e48a0c87ce5635a60",
-      "vt": "0/67",
-      "vtAnalysisDate": 1797692914,
-      "vtSavedDate": 1798139058,
-      "size": 58201591
+      "filename": "retroshelf-android-v0.9.1.apk",
+      "version": "0.9.1",
+      "sha256": "72ba2da3d21863a99f1678a5b12f05e66c42bc98d3fab1f56959bab831dfb7df",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 58316439
     }
   ],
   "rpcsx/development": [
@@ -1586,13 +1586,13 @@
   "vita3k/main": [
     {
       "configHash": "b0788960ff626720",
-      "filename": "vita3k-4805-8fa902b88-android.apk",
-      "version": "4805",
-      "sha256": "37836ffa891f5f210b4f8a05424466b4da90f719007336cf9a406332521432af",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
-      "size": 30420263
+      "filename": "vita3k-4806-7b6b9c312-android.apk",
+      "version": "4806",
+      "sha256": "59d7b24e12e74da9df6a5bac877288ae15d432072a042d14c25262b7731bd143",
+      "vt": "0/68",
+      "vtAnalysisDate": 1798469958,
+      "vtSavedDate": 1798491165,
+      "size": 30418187
     }
   ],
   "voimathor/main": [
