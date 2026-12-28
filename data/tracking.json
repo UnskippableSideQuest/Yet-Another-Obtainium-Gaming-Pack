@@ -62,13 +62,13 @@
   "alpine/main": [
     {
       "configHash": "f1ccee1ef7d53487",
-      "filename": "Alpine-test-2.0.854-Thor-Max.apk",
-      "version": "2.0.854",
-      "sha256": "1db30d89e0c77d2ea6a46c44e075cd54b1d264c31f30e86e3865cbcff51ccb51",
-      "vt": "0/67",
-      "vtAnalysisDate": 1798409963,
-      "vtSavedDate": 1798424254,
-      "size": 50088927
+      "filename": "Alpine-test-2.0.872-Thor-Max.apk",
+      "version": "2.0.872",
+      "sha256": "d1361380256dbdd3eb365764f9bc52c93b0827b45287228b2a2b6edf3f6fcaee",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 53722171
     }
   ],
   "aps3e/main": [
@@ -182,13 +182,13 @@
   "avalon/main": [
     {
       "configHash": "9726711caa238185",
-      "filename": "avalon-0.9.0-beta.33.apk",
-      "version": "0.9.0-beta.33",
-      "sha256": "78cd2d97c1d197a036175efccec9ab8d6d2cedf1969e324c1dde765aba6ffe2c",
-      "vt": "0/59",
-      "vtAnalysisDate": 1798356164,
-      "vtSavedDate": 1798385409,
-      "size": 196464969
+      "filename": "avalon-0.9.0-beta.34.apk",
+      "version": "0.9.0-beta.34",
+      "sha256": "0ade37ad843c7deb68dfeba72bd4e4d5198cacd8df7a37217222f08bfc3c39e3",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 157108228
     }
   ],
   "aynramscript/main": [
@@ -242,13 +242,13 @@
   "banners-turnip/main": [
     {
       "configHash": "378c5acdd182ab22",
-      "filename": "Turnip-v27.0.0-20261228.zip",
-      "version": "v27.0.0-20261228",
-      "sha256": "48530e3f9a35aace86f041eb3bd0dff174bb828a5f977553ffcba8b8f4c4bc88",
+      "filename": "Turnip-v27.0.0-20261228-r3.zip",
+      "version": "v27.0.0-20261228-r3",
+      "sha256": "b5f8e78a2ed04df1464db9bef6857c6d330e01fa077a4fe196d75e1e5856725a",
       "vt": null,
       "vtAnalysisDate": null,
       "vtSavedDate": null,
-      "size": 2643297
+      "size": 2643280
     }
   ],
   "bifrost/main": [
@@ -386,9 +386,9 @@
   "dolphin/dev": [
     {
       "configHash": "28c4a8518eeb460a",
-      "filename": "dolphin-master-2612-104.apk",
-      "version": "2612-104",
-      "sha256": "5c903a50e1573b8693a99aee96fcf0765783cc4ea426de836b1eab11e1388dca",
+      "filename": "dolphin-master-2612-106.apk",
+      "version": "2612-106",
+      "sha256": "46c904d64c9ead80cf3bd5a66ff54e4aeba68c2df88fe14837b0476c7a7702b0",
       "vt": null,
       "vtAnalysisDate": null,
       "vtSavedDate": null,
@@ -593,9 +593,9 @@
       "filename": "Game-Log-Tracker-v1.5.6.apk",
       "version": "1.5.6",
       "sha256": "cf53900ba06c7ca061dbc003ebb821904b33e065e5a0d04ac58499bf5e0e4dab",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/68",
+      "vtAnalysisDate": 1798424196,
+      "vtSavedDate": 1798451883,
       "size": 30113566
     }
   ],
@@ -809,9 +809,9 @@
       "filename": "MDCompanion-0.71-android.apk",
       "version": "0.71",
       "sha256": "6777fb7ef6973dd5e0083cda9da83e7c456f0602ed8478346cdd97b0bd9bfe01",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/68",
+      "vtAnalysisDate": 1798424146,
+      "vtSavedDate": 1798451867,
       "size": 27579063
     }
   ],
@@ -1286,13 +1286,13 @@
   "retro-tracks/main": [
     {
       "configHash": "f253361ab2d8b9cb",
-      "filename": "RetroTracks-0.7.apk",
-      "version": "0.7",
-      "sha256": "6b30d24adcec946f295a340c4ad0788c451f241397dbc8cd515d37cc608fcb1a",
-      "vt": "0/68",
-      "vtAnalysisDate": 1798410063,
-      "vtSavedDate": 1798424286,
-      "size": 30538556
+      "filename": "RetroTracks-0.8.1.apk",
+      "version": "0.8.1",
+      "sha256": "387cccd621346eff0a668f09e8d9bc410a8cff59f9e372394382494ffe680e2c",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 44096453
     }
   ],
   "retroarch/main": [
@@ -1310,13 +1310,13 @@
   "retroarch/nightly": [
     {
       "configHash": "0ad7842381b1b29e",
-      "filename": "2026-12-27-RetroArch.apk",
-      "version": "2026-12-27",
-      "sha256": "117e16dd074e96f6286a3eba1240edaf4a8b3b0751f2f3a6126d5227e5ef8b0c",
-      "vt": "0/57",
-      "vtAnalysisDate": 1798385188,
-      "vtSavedDate": 1798394034,
-      "size": 226412288
+      "filename": "2026-12-28-RetroArch.apk",
+      "version": "2026-12-28",
+      "sha256": "a3765760df57eea8c5ec1d59c8ed39e05a69a3589e69b98935cc09f7d4310367",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 226520012
     }
   ],
   "retrohrai/main": [
@@ -1586,13 +1586,13 @@
   "vita3k/main": [
     {
       "configHash": "b0788960ff626720",
-      "filename": "vita3k-4799-9f0e9cb00-android.apk",
-      "version": "4799",
-      "sha256": "41e353ba056d1dcb44d018535663ff6fd6ca1dde38d239e0a0e20b967813a774",
-      "vt": "0/68",
-      "vtAnalysisDate": 1798422846,
-      "vtSavedDate": 1798424158,
-      "size": 30419971
+      "filename": "vita3k-4805-8fa902b88-android.apk",
+      "version": "4805",
+      "sha256": "37836ffa891f5f210b4f8a05424466b4da90f719007336cf9a406332521432af",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 30420263
     }
   ],
   "voimathor/main": [
