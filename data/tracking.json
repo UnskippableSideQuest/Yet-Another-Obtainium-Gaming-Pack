@@ -62,13 +62,13 @@
   "alpine/main": [
     {
       "configHash": "f1ccee1ef7d53487",
-      "filename": "Alpine-test-2.0.913-Thor-Max.apk",
-      "version": "2.0.913",
-      "sha256": "3e447ff9f980ca64f3a06545552f824161a7ce7bbe0b7da20802e9b192c35d54",
-      "vt": "0/64",
-      "vtAnalysisDate": 1798531118,
-      "vtSavedDate": 1798547730,
-      "size": 55074098
+      "filename": "Alpine-test-2.0.920-Thor-Max.apk",
+      "version": "2.0.920",
+      "sha256": "e110d42ef34e8f7841524ac4fd6c54bd20e52c3d423eaebb7802f3cb355228f1",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 54603058
     }
   ],
   "aps3e/main": [
@@ -89,9 +89,9 @@
       "filename": "argosy-v3.15.0-arm32.apk",
       "version": "v3.15.0",
       "sha256": "e019596d7f7c91b075e53f42c1c219b97ca21c295c96e2ddb7ec672feb4286fa",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/63",
+      "vtAnalysisDate": 1798547768,
+      "vtSavedDate": 1798557116,
       "size": 30450275
     }
   ],
@@ -158,13 +158,13 @@
   "armsx3/main": [
     {
       "configHash": "49762d10c7fd5bdf",
-      "filename": "ARMSX3-1.10.2-a11-armv8.2-sdk29.apk",
-      "version": "1.10.2",
-      "sha256": "1595a5c9717373ef6e903e97fd8ecc47f68e5f1591e0976c108fdff248e5b292",
-      "vt": "0/66",
-      "vtAnalysisDate": 1798409915,
-      "vtSavedDate": 1798424238,
-      "size": 86413575
+      "filename": "ARMSX3-1.10.3-a11-armv8.2-sdk29.apk",
+      "version": "1.10.3",
+      "sha256": "ff74be61ca236dacac47645aaf72d4817a8824c3adbe059859e56a9e0fdfba10",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 86431463
     }
   ],
   "artemis/main": [
@@ -245,9 +245,9 @@
       "filename": "Turnip-v27.0.0-20261229-r2.zip",
       "version": "v27.0.0-20261229-r2",
       "sha256": "8b80a8c1ad7ca207b05497f9dc38a90741d5ac3c57c914f6f55e43639384093a",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/65",
+      "vtAnalysisDate": 1798547859,
+      "vtSavedDate": 1798557164,
       "size": 2643512
     }
   ],
@@ -458,13 +458,13 @@
   "duckstation/main": [
     {
       "configHash": "81da0c7b031fed3b",
-      "filename": "duckstation-12813.apk",
-      "version": "12813",
-      "sha256": "d5c8def9b58e1af323ad54d981d0e5a047478b36e39754f7e6d19f480e4f0407",
+      "filename": "duckstation-12914.apk",
+      "version": "12914",
+      "sha256": "6a0acb8a07ac78c7b31bcaf955114b5eb2845a0a5b5fe21754706a85dfa7094b",
       "vt": "1/64",
-      "vtAnalysisDate": 1798137728,
-      "vtSavedDate": 1798149691,
-      "size": 114834484
+      "vtAnalysisDate": 1798556865,
+      "vtSavedDate": 1798557036,
+      "size": 116608136
     }
   ],
   "eden-duo/main": [
@@ -737,9 +737,9 @@
       "filename": "KohakuX-1.3.0.2.apk",
       "version": "1.3.0.2",
       "sha256": "b990c4194e731a3db3462895d51e969b5b8a0779cafb74b6d5fef5323d796ed5",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/68",
+      "vtAnalysisDate": 1798547683,
+      "vtSavedDate": 1798557100,
       "size": 7935902
     }
   ],
@@ -917,9 +917,9 @@
       "filename": "muos-observer-linux-amd64.tar.gz",
       "version": "v1.5.1",
       "sha256": "6fdee60da2642ecb7c1fb25618bbfcc1e82175252f9b429f3cadfb90eba53333",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/63",
+      "vtAnalysisDate": 1798547828,
+      "vtSavedDate": 1798557148,
       "size": 7450488
     }
   ],
@@ -989,9 +989,9 @@
       "filename": "Nori-0.9.0.apk",
       "version": "0.9.0",
       "sha256": "59bdca16585f295a38173c14d58f0f04e2bf58beabbaac311cb7826151bfbf46",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/66",
+      "vtAnalysisDate": 1798547800,
+      "vtSavedDate": 1798557132,
       "size": 30076121
     }
   ],
