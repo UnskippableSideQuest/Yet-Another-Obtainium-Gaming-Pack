@@ -1,0 +1,29 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "homie",
+  "name": "Homie",
+  "author": "VictorRedondo",
+  "description": "Provides a shared pause menu for Android games and emulators with screenshots, playtime and achievements",
+  "category": "tools",
+  "tags": ["dual-screen", "firmware-root"],
+  "homepage": "https://vredondo.com/homie/",
+  "notes": {
+    "general": "In AYN mode, Homie uses the firmware's built-in root service to pause and close games on supported devices."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "io.github.victorredondo.homie",
+      "url": "https://github.com/VictorRedondo/homie-app",
+      "packs": ["toolkit", "full"],
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
