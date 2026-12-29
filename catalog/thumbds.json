@@ -1,0 +1,29 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "thumbds",
+  "name": "ThumbDS",
+  "author": "gpressutto5",
+  "description": "Nintendo DS and DSi emulator based on melonDS with one-handed controls and automatic save and resume",
+  "category": "emulator",
+  "tags": ["nds", "nintendo-dsi", "dual-screen"],
+  "homepage": "https://github.com/gpressutto5/thumbDS-android",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "io.github.gpressutto5.thumbds",
+      "url": "https://github.com/gpressutto5/thumbDS-android",
+      "packs": ["standard", "full"],
+      "notes": {
+        "resolution": "The GitHub APK omits the leading v from the release tag and appends \" PS\" to the Android version name."
+      },
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1 PS"
+      }
+    }
+  }
+}
