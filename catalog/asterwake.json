@@ -1,0 +1,30 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "asterwake",
+  "name": "Asterwake",
+  "author": "Link-248",
+  "description": "Runs Nintendo Switch and Switch 2 games natively on Android with live stats and companion apps on a second screen",
+  "category": "recomps",
+  "tags": ["switch", "switch-2", "dual-screen"],
+  "homepage": "https://github.com/Link-248/asterwake",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "dev.asterwake.android",
+      "url": "https://github.com/Link-248/asterwake",
+      "packs": ["standard", "full"],
+      "notes": {
+        "resolution": "Skip releases of the optional Asterwake NPU package, which the app manages separately. Strip the leading v from the tag to match the Android version name."
+      },
+      "obtainium": {
+        "fallbackToOlderReleases": true,
+        "verifyLatestTag": true,
+        "apkFilterRegEx": "^asterwake-[0-9].*\\.apk$",
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
