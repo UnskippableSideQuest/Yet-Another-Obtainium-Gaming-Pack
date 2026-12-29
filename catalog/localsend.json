@@ -1,0 +1,29 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "localsend",
+  "name": "LocalSend",
+  "author": "localsend",
+  "description": "Transfers files and text between devices on the same local network",
+  "category": "tools",
+  "homepage": "https://localsend.org/",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "org.localsend.localsend_app",
+      "url": "https://github.com/localsend/localsend",
+      "packs": ["toolkit", "full"],
+      "notes": {
+        "resolution": "Keep the three architecture-specific APKs for direct installation. The Google Play build uses a different version code series."
+      },
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "apkFilterRegEx": "^LocalSend-.*-android-(?:arm32v7|arm64v8|x64)\\.apk$",
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
