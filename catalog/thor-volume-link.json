@@ -1,0 +1,30 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "thor-volume-link",
+  "name": "Thor Volume Link",
+  "author": "pth2000",
+  "description": "Controls the volume of either or both AYN Thor screens with the hardware volume buttons",
+  "category": "tools",
+  "tags": ["ayn-thor", "dual-screen"],
+  "homepage": "https://github.com/pth2000/ThorVolumeLink",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "io.github.thorvolume.control.lite",
+      "url": "https://github.com/pth2000/ThorVolumeLink",
+      "packs": ["toolkit", "full"],
+      "notes": {
+        "resolution": "Select Lite, the recommended edition for stock AYN Thor firmware. The Standard edition uses a different Android package and requires Shizuku or root for secondary volume control."
+      },
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "apkFilterRegEx": "^ThorVolumeLink-.*-lite\\.apk$",
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
