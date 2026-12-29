@@ -1,0 +1,29 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "bettersuspend",
+  "name": "BetterSuspend",
+  "author": "acrylicus",
+  "description": "Puts the AYN Thor into deep sleep when the lid closes while keeping the current game suspended",
+  "category": "tools",
+  "tags": ["ayn-thor", "firmware-root"],
+  "homepage": "https://github.com/acrylicus/BetterSuspend",
+  "notes": {
+    "general": "BetterSuspend can use the AYN Thor's built-in root service to enable deep sleep when the lid closes."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "io.github.acrylicus.bettersuspend",
+      "url": "https://github.com/acrylicus/BetterSuspend",
+      "packs": ["toolkit", "full"],
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
