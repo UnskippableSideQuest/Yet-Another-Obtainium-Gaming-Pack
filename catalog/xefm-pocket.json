@@ -1,0 +1,26 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "xefm-pocket",
+  "name": "XeFM Pocket",
+  "author": "crftwr",
+  "description": "Dual-pane file manager with gamepad controls, archive browsing and SFTP support",
+  "category": "tools",
+  "tags": ["dual-screen"],
+  "homepage": "https://crftwr.github.io/xefm/",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "dev.xefm.pocket",
+      "url": "https://github.com/crftwr/xefm",
+      "packs": ["toolkit", "full"],
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
