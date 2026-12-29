@@ -1,0 +1,26 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "gba-ds",
+  "name": "GBA DS",
+  "author": "kyannon",
+  "description": "Nintendo Game Boy Advance emulator that displays live maps and game information on a second screen",
+  "category": "emulator",
+  "tags": ["gba", "dual-screen"],
+  "homepage": "https://github.com/kyannon/gba-ds",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "io.github.kyannon.gbads",
+      "url": "https://github.com/kyannon/gba-ds",
+      "packs": ["standard", "full"],
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
