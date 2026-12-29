@@ -1,0 +1,33 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "pocket-tweak",
+  "name": "Pocket_Tweak",
+  "author": "annoanon2",
+  "description": "Controls display brightness, stick lighting, charging and audio settings on Retroid handhelds",
+  "category": "tools",
+  "tags": ["retroid", "dual-screen", "firmware-root"],
+  "homepage": "https://annoanon2.github.io/Pocket_Tweak/",
+  "notes": {
+    "general": "Pocket_Tweak uses the built-in root service on supported Retroid devices to control charging separation and screen color."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "dev.nova.deck",
+      "url": "https://github.com/annoanon2/Pocket_Tweak",
+      "packs": ["toolkit", "full"],
+      "notes": {
+        "resolution": "Select the dashboard APK because some releases also include PocketJDSP as a separate app."
+      },
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "apkFilterRegEx": "^Pocket_Tweak-.*\\.apk$",
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
