@@ -1,0 +1,32 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "thor-rescreen",
+  "name": "Thor Rescreen",
+  "author": "DarkLucario",
+  "description": "Adjusts color and gamma on both AYN Thor screens and enables 120 Hz on the bottom screen",
+  "category": "tools",
+  "tags": ["ayn-thor", "dual-screen", "firmware-root"],
+  "homepage": "https://github.com/DarkLucario/Thor-Rescreen",
+  "notes": {
+    "general": "On a stock AYN Thor, the user starts the display bridge with the firmware's Run script as Root option."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.thor.fix120hz",
+      "url": "https://github.com/DarkLucario/Thor-Rescreen",
+      "packs": ["toolkit", "full"],
+      "notes": {
+        "resolution": "Follow the release marked Latest on GitHub. Strip the leading v to match the Android version name."
+      },
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
