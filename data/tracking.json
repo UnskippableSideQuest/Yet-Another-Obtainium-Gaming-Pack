@@ -65,9 +65,9 @@
       "filename": "Alpine-test-2.0.924-Thor-Max.apk",
       "version": "2.0.924",
       "sha256": "a053a632dc1783e6c2479a5bfe7bb095e9a26ad8ae2c7dc6391a9d5a062b5493",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/68",
+      "vtAnalysisDate": 1798562891,
+      "vtSavedDate": 1798577500,
       "size": 54717746
     }
   ],
@@ -170,13 +170,13 @@
   "armsx2/nightly": [
     {
       "configHash": "92bd29f2fa33388d",
-      "filename": "ARMSX2-nightly-20261228-2ea868cb8c-Android-arm64.apk",
-      "version": "1798488586000000",
-      "sha256": "4a849d25e0efdc3d752282891b1f150315378e5179f22f602bbea8639ec9194e",
-      "vt": "0/64",
-      "vtAnalysisDate": 1798491151,
-      "vtSavedDate": 1798516190,
-      "size": 66754893
+      "filename": "ARMSX2-nightly-20261229-8eb38b7168-Android-arm64.apk",
+      "version": "1798564869000000",
+      "sha256": "d1fc538467654c8295564360a42b1163349b1eb649a5de45d6125d7ceec59bc5",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 66906445
     }
   ],
   "armsx3/main": [
@@ -206,13 +206,13 @@
   "asterwake/main": [
     {
       "configHash": "96c94e59cca9c398",
-      "filename": "asterwake-2.0.3.apk",
-      "version": "2.0.3",
-      "sha256": "47ad09893598650b596f8d1f6b2977a1656ab3344e894aa670833dcbd2c4d3cc",
-      "vt": "0/63",
-      "vtAnalysisDate": 1798560937,
-      "vtSavedDate": 1798562905,
-      "size": 262849111
+      "filename": "asterwake-2.0.4.apk",
+      "version": "2.0.4",
+      "sha256": "881c51a33ab299f7b0c54c8b4f601c0cf1ec6ec624e6d8f4b32f3607c49bc36c",
+      "vt": "0/61",
+      "vtAnalysisDate": 1798576431,
+      "vtSavedDate": 1798577419,
+      "size": 262876363
     }
   ],
   "avalon/main": [
@@ -278,13 +278,13 @@
   "banners-turnip/main": [
     {
       "configHash": "378c5acdd182ab22",
-      "filename": "Turnip-v27.0.0-20261229-r2.zip",
-      "version": "v27.0.0-20261229-r2",
-      "sha256": "8b80a8c1ad7ca207b05497f9dc38a90741d5ac3c57c914f6f55e43639384093a",
-      "vt": "0/65",
-      "vtAnalysisDate": 1798547859,
-      "vtSavedDate": 1798557164,
-      "size": 2643512
+      "filename": "Turnip-v27.0.0-20261229-r3.zip",
+      "version": "v27.0.0-20261229-r3",
+      "sha256": "efa2637d33850797642b01d58bea6c19253e6f4c8b19f4c2e0403728f3bfbe4e",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 2643592
     }
   ],
   "bettersuspend/main": [
@@ -773,9 +773,9 @@
       "filename": "Homie-0.2.0.apk",
       "version": "0.2.0",
       "sha256": "f50995dcf277c181fa06fbe661b16a7a8d5b363537fb972ea93b3f6ca117e4dc",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/68",
+      "vtAnalysisDate": 1798563018,
+      "vtSavedDate": 1798577516,
       "size": 6201879
     }
   ],
@@ -1289,9 +1289,9 @@
       "filename": "Pocket_Tweak-1.2.apk",
       "version": "1.2",
       "sha256": "58a6ee57d48f7390778b9f60f0cea47aa7fb2b02ae30098740a91d4465aa1674",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "1/66",
+      "vtAnalysisDate": 1798563099,
+      "vtSavedDate": 1798577532,
       "size": 37615290
     }
   ],
@@ -1310,13 +1310,13 @@
   "pokedaisy/main": [
     {
       "configHash": "85e7178cec2deeb4",
-      "filename": "PokeDaisy-1.7.2.apk",
-      "version": "1.7.2",
-      "sha256": "6447ba42bd509be1332c9f7c9e93f31fc6012471bd2a17dd68d9591c40eff76f",
-      "vt": "0/67",
-      "vtAnalysisDate": 1798001035,
-      "vtSavedDate": 1798138046,
-      "size": 53933407
+      "filename": "PokeDaisy-1.7.3.apk",
+      "version": "1.7.3",
+      "sha256": "fbf1a4f7d1317a93931b191d60379a2d25ed2c3a2a4a55060e8cd04d62dca20b",
+      "vt": "0/66",
+      "vtAnalysisDate": 1798573752,
+      "vtSavedDate": 1798577404,
+      "size": 51545784
     }
   ],
   "ppsspp-duo/main": [
@@ -1721,9 +1721,9 @@
       "filename": "ThumbDS.apk",
       "version": "0.3.0 PS",
       "sha256": "50c470774d1ab826b5ec4bd6e54960aa16695bfec9108ac483f58929bc2b66a7",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/68",
+      "vtAnalysisDate": 1798562796,
+      "vtSavedDate": 1798577469,
       "size": 16435011
     }
   ],
@@ -1889,9 +1889,9 @@
       "filename": "XD-1.8.apk",
       "version": "1.8",
       "sha256": "27054aa661569983044ceaa46aee36bc67d43a32c8c1432e27485b016ab01379",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/67",
+      "vtAnalysisDate": 1798562845,
+      "vtSavedDate": 1798577484,
       "size": 14753108
     }
   ],
@@ -1901,9 +1901,9 @@
       "filename": "XeFM-1.21.0-android.apk",
       "version": "1.21.0",
       "sha256": "e1d6ea040aed39c080d9e3e1a030f1b05670719ee61a49a12c1587ad24352536",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/68",
+      "vtAnalysisDate": 1798563180,
+      "vtSavedDate": 1798577548,
       "size": 86306791
     }
   ],
@@ -1937,9 +1937,9 @@
       "filename": "obtainium-gaming-pack-full.json",
       "version": "v2026.12.3",
       "sha256": "5d39d6bc7949691ec5d7445a857453680a694daafbaca6edf095bb06bb5f7b5e",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/60",
+      "vtAnalysisDate": 1798563241,
+      "vtSavedDate": 1798577580,
       "size": 66988
     }
   ],
@@ -1949,9 +1949,9 @@
       "filename": "obtainium-gaming-pack-standard.json",
       "version": "v2026.12.3",
       "sha256": "881b7a4465aa71c3c44ca0e72e6806338246d671654678599d82b7d0ff7711ad",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/61",
+      "vtAnalysisDate": 1798563209,
+      "vtSavedDate": 1798577563,
       "size": 36903
     }
   ],
@@ -1961,9 +1961,9 @@
       "filename": "obtainium-gaming-pack-toolkit.json",
       "version": "v2026.12.3",
       "sha256": "029d4584151a66b2c05902e2369e6deb562ccfdff5be832e8de746fc76362266",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/61",
+      "vtAnalysisDate": 1798563273,
+      "vtSavedDate": 1798577596,
       "size": 28232
     }
   ],
