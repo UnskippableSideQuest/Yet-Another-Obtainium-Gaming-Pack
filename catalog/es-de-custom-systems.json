@@ -3,7 +3,7 @@
   "id": "es-de-custom-systems",
   "name": "ES-DE Custom Systems",
   "author": "GlazedBelmont",
-  "description": "Custom system definitions and emulator detection rules for ES-DE on Android. Copy both es_systems.xml and es_find_rules.xml to ES-DE/custom_systems.",
+  "description": "Custom system definitions and emulator detection rules for ES-DE on Android",
   "category": "addons",
   "homepage": "https://github.com/GlazedBelmont/es-de-android-custom-systems",
   "channels": {

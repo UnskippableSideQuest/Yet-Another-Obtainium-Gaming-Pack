@@ -3,7 +3,7 @@
   "id": "pxplay",
   "name": "PXPlay",
   "author": "streamingdv",
-  "description": "Remote Play client for PS4 and PS5. The standalone APK requires an Android license key.",
+  "description": "Remote Play client for PS4 and PS5 (standalone APK requires an Android license key)",
   "category": "streaming",
   "tags": ["dual-screen"],
   "homepage": "https://streamingdv.com/",

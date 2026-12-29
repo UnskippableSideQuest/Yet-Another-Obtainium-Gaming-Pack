@@ -3,7 +3,7 @@
   "id": "driver-driver",
   "name": "Driver Driver",
   "author": "Chosen Man Studio",
-  "description": "Driver Driver by Chosen Man Studio downloads Turnip drivers and records which builds work for each game.\nReleases - https://github.com/chosen-man/driver-driver/releases\nAPK license - https://github.com/chosen-man/driver-driver/blob/main/LICENSE",
+  "description": "Downloads Turnip drivers and lets you record which versions work for each game",
   "category": "tools",
   "homepage": "https://chosenman.studio/driver-driver/",
   "channels": {

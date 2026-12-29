@@ -3,7 +3,7 @@
   "id": "watermelonu",
   "name": "WatermelonU",
   "author": "SapphireRhodonite",
-  "description": "Nintendo Wii U emulator based on Cemu for Android with support for displaying the GamePad on a second screen",
+  "description": "Cemu-based Nintendo Wii U emulator that can show the GamePad view on a second screen",
   "category": "emulator",
   "tags": ["wiiu", "dual-screen"],
   "homepage": "https://github.com/SapphireRhodonite/Cemu",

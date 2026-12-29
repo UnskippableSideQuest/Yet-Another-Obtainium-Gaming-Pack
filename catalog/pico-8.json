@@ -3,7 +3,7 @@
   "id": "pico-8",
   "name": "PICO-8 Android",
   "author": "Macs75",
-  "description": "Android frontend for PICO-8. Requires your own copy of the Raspberry Pi version of PICO-8.",
+  "description": "Android frontend for running your own copy of the Raspberry Pi version of PICO-8",
   "category": "frontend",
   "homepage": "https://github.com/Macs75/pico8-android",
   "channels": {

@@ -3,7 +3,7 @@
   "id": "swiff",
   "name": "Swiff",
   "author": "NaviVani-dev",
-  "description": "Player for Flash games and animations, J2ME, Scratch, HTML5 and PICO-8 games",
+  "description": "Plays Flash animations and runs games made with Flash, J2ME, Scratch, HTML5 and PICO-8",
   "category": "emulator",
   "tags": ["flash", "dual-screen"],
   "homepage": "https://github.com/NaviVani-dev/Swiff",

@@ -3,7 +3,7 @@
   "id": "azahar-rf",
   "name": "Azahar RF",
   "author": "rfandango",
-  "description": "Experimental fork of the Azahar Nintendo 3DS emulator for devices with Qualcomm Adreno GPUs only",
+  "description": "Experimental Nintendo 3DS emulator based on Azahar, exclusively for devices with Qualcomm Adreno GPUs",
   "category": "emulator",
   "tags": ["3ds", "new-3ds", "dual-screen"],
   "homepage": "https://github.com/rfandango/azahar-rf",

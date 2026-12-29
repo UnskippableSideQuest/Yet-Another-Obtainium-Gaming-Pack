@@ -3,7 +3,7 @@
   "id": "emuready-lite",
   "name": "EmuReady Lite",
   "author": "Producdevity",
-  "description": "Browses game compatibility reports for handhelds and PCs and syncs your EmuReady watchlist",
+  "description": "Syncs your EmuReady watchlist and shows game compatibility reports for handhelds and PCs",
   "category": "tools",
   "homepage": "https://www.emuready.com/",
   "notes": {
