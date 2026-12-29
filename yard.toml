@@ -34,7 +34,10 @@ description = "Extended selection including alternative versions and nightly bui
 filename = "obtainium-gaming-pack-full.json"
 
 [templates]
-readme = "templates/README.md.j2"
 release = "templates/release-notes.md.j2"
 tracking = "templates/tracking-summary.md.j2"
 tracking_commit = "templates/tracking-commit.txt.j2"
+
+[templates.readme]
+default = "templates/README.md.j2"
+catalog = "templates/CATALOG.md.j2"

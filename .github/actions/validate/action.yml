@@ -38,6 +38,8 @@ runs:
           yard --diagnostics-fd 3 template-preview "${preview%.*}" --output "$RUNNER_TEMP/$preview" 3>&2 >/dev/null 2>&1
           test -s "$RUNNER_TEMP/$preview"
         done
+        yard --diagnostics-fd 3 template-preview readme --template catalog --output "$RUNNER_TEMP/catalog.md" 3>&2 >/dev/null 2>&1
+        test -s "$RUNNER_TEMP/catalog.md"
         IFS= read -r subject < "$RUNNER_TEMP/tracking_commit.txt"
         [[ $subject == '[tracking] '[A-Z]* ]]
     - name: Check formatting on a copy

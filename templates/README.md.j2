@@ -50,9 +50,19 @@
 3. In Obtainium, go to **Settings** > **Import/export**, tap **Obtainium import** and select the file.
 4. Open **Resources**, select the pack and tap **Mark Installed** to get notified when a new version of the pack is available.
 
+<a name="catalog-top"></a>
+
 ## 🎮 Catalog
 
-Use **Add** in the Obtainium column for individual apps or download the **{{ packs.full.name|download(packs.full.url) }}** pack for extra versions like nightly builds.
+{% if categories %}<p align="center">
+{% for cat in categories %}  <a href="#category-{{ cat.id|tooltip }}">
+    {%- for char in cat.name -%}
+      {% if char == ' ' %}&nbsp;{% elif char == '-' %}-&#8288;{% else %}{{ char|tooltip }}{% endif %}
+    {%- endfor -%}
+  </a>{% if not loop.last %}&nbsp;·{% endif %}
+{% endfor %}</p>
+
+{% endif %}Use **Add** in the Obtainium column for individual apps or download the **{{ packs.full.name|download(packs.full.url) }}** pack for extra versions like nightly builds.
 
 - **In pack** - Included in the Standard pack.
 - {{ icon('alternative-version') }} **Alternative version** - Install this version instead of the regular one. You can't have both installed at the same time.
@@ -90,15 +100,19 @@ VirusTotal data is subject to its own terms of service.
 
 </details>
 {% for category in categories %}
-{% if category.name %}### {{ category.name|heading }}
+<a name="category-{{ category.id|heading }}"></a>
 
-{% endif %}{% for group in category.groups %}{% if group.name %}#### {{ group.name|heading }}
+### {{ category.name|heading }}
+
+{% for group in category.groups %}{% if group.name %}#### {{ group.name|heading }}
 
 {% endif %}| Project | In pack | Obtainium | Version | VirusTotal |
 |---|:---:|:---:|:---:|:---:|{% for row in group.rows %}
 | {{ title(row) }} | {{ mark('standard' in row.packs) }} | {{ 'Add'|import_link(row.import_url) }} | {% if row.version %}{{ row.version|version(12, 4) }}{% else %}-{% endif %} | {{ report(row) }} |{% endfor %}
 {% if not loop.last %}
-{% endif %}{% endfor %}{% endfor %}
+{% endif %}{% endfor %}
+[↑ Back to catalog](#catalog-top)
+{% endfor %}
 ## 💡 Acknowledgment
 
 Inspired by [Obtainium Emulation Pack](https://github.com/RJNY/Obtainium-Emulation-Pack) by RJNY.

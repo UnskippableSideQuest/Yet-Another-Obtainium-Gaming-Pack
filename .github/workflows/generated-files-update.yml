@@ -111,14 +111,9 @@ jobs:
           yard --diagnostics-fd 3 readme-generate --repository "$GITHUB_REPOSITORY" \
             --catalog "$data/catalog" --state "$out/tracking.json" \
             --output "$out/README.md" 3>&2 >/dev/null 2>&1
-          catalog=$(awk '
-            $0 == "## 🎮 Catalog" { starts++ }
-            $0 == "## 💡 Acknowledgment" { ends++ }
-            starts && !ends && NF { lines++ }
-            starts && !ends
-            END { exit !(starts == 1 && ends == 1 && lines > 1) }
-          ' "$out/README.md")
-          printf '%s\n' "$catalog" > "$out/CATALOG.md"
+          yard --diagnostics-fd 3 readme-generate --template catalog --repository "$GITHUB_REPOSITORY" \
+            --catalog "$data/catalog" --state "$out/tracking.json" \
+            --output "$out/CATALOG.md" 3>&2 >/dev/null 2>&1
 
           files=("$out"/*)
           test "${#files[@]}" = 4
