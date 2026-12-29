@@ -1,0 +1,25 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "amaze-file-manager",
+  "name": "Amaze File Manager",
+  "author": "TeamAmaze",
+  "description": "Manages local and network files and extracts compressed archives",
+  "category": "tools",
+  "homepage": "https://teamamaze.xyz/",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.amaze.filemanager",
+      "url": "https://github.com/TeamAmaze/AmazeFileManager",
+      "packs": ["toolkit", "full"],
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
