@@ -5,9 +5,10 @@
   "author": "keiretrogaming",
   "description": "Tunes CPU and GPU limits and monitors performance on AYN and Retroid handhelds, with experimental support for the AYANEO Pocket FIT Elite",
   "category": "tools",
-  "tags": ["dual-screen"],
+  "tags": ["dual-screen", "firmware-root"],
   "homepage": "https://github.com/keiretrogaming/pulse",
   "notes": {
+    "general": "PULSE can use built-in root to tune CPU and GPU limits on supported AYN and Retroid handhelds and the AYANEO Pocket FIT Elite.",
     "resolution": "Follow the release marked Latest on GitHub. Strip the leading v to match the Android version name."
   },
   "channels": {

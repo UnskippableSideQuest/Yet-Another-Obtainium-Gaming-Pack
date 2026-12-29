@@ -5,9 +5,10 @@
   "author": "FeralAI",
   "description": "Adjusts speaker equalization, volume and display density on the AYN Odin 2 Portal",
   "category": "tools",
-  "tags": ["ayn-odin"],
+  "tags": ["ayn-odin", "firmware-root"],
   "homepage": "https://github.com/FeralAI/o2ptweaks.app",
   "notes": {
+    "general": "O2P Tweaks can use the AYN Odin 2 Portal's built-in root service to adjust speaker audio and display density.",
     "resolution": "Follow the release marked Latest on GitHub. Strip the leading v to match the Android version name."
   },
   "channels": {

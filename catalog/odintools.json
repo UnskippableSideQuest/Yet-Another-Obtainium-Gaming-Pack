@@ -5,9 +5,10 @@
   "author": "langerhans",
   "description": "Customizes controls, performance profiles, fan modes and display saturation on the AYN Odin 2",
   "category": "tools",
-  "tags": ["ayn-odin"],
+  "tags": ["ayn-odin", "firmware-root"],
   "homepage": "https://github.com/langerhans/OdinTools",
   "notes": {
+    "general": "OdinTools uses the AYN Odin 2's built-in root service to change fan modes and controller settings.",
     "resolution": "Follow the release marked Latest on GitHub."
   },
   "channels": {

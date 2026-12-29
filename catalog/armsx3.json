@@ -5,8 +5,11 @@
   "author": "ARMSX2",
   "description": "PlayStation 3 emulator based on RPCS3",
   "category": "emulator",
-  "tags": ["ps3", "arcade", "dual-screen"],
+  "tags": ["ps3", "arcade", "dual-screen", "firmware-root"],
   "homepage": "https://github.com/ARMSX2/ARMSX3",
+  "notes": {
+    "general": "ARMSX3 uses the firmware's root service to limit CPU and GPU clock speeds on supported AYN and Retroid handhelds."
+  },
   "channels": {
     "main": {
       "resolver": "obtainium",

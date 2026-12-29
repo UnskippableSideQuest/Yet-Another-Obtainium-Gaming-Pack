@@ -5,9 +5,10 @@
   "author": "androosio",
   "description": "Controls JamesDSP audio processing and screen saturation on the AYN Thor from either display",
   "category": "tools",
-  "tags": ["ayn-thor", "dual-screen"],
+  "tags": ["ayn-thor", "dual-screen", "firmware-root"],
   "homepage": "https://github.com/androosio/thortune",
   "notes": {
+    "general": "ThorTune uses the AYN Thor's built-in root service to apply audio and screen saturation settings.",
     "resolution": "Follow the release marked Latest on GitHub. Strip the leading v to match the Android version name."
   },
   "channels": {

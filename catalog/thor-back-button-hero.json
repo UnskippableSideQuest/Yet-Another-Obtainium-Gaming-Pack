@@ -5,8 +5,11 @@
   "author": "denissteinhorst",
   "description": "Maps the AYN Thor's Back button and button combinations to shortcuts for switching apps and swapping screens",
   "category": "tools",
-  "tags": ["ayn-thor", "dual-screen"],
+  "tags": ["ayn-thor", "dual-screen", "firmware-root"],
   "homepage": "https://github.com/denissteinhorst/thor-back-button-hero",
+  "notes": {
+    "general": "Thor Back Button Hero uses the AYN Thor's built-in root service to play back controller macros."
+  },
   "channels": {
     "main": {
       "resolver": "obtainium",

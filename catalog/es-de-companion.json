@@ -5,9 +5,10 @@
   "author": "RobZombie9043",
   "description": "Displays artwork, videos and widgets on a second screen while browsing games in ES-DE",
   "category": "addons",
-  "tags": ["dual-screen"],
+  "tags": ["dual-screen", "firmware-root"],
   "homepage": "https://github.com/RobZombie9043/es-de-companion",
   "notes": {
+    "general": "ES-DE Companion uses the AYN Thor's built-in root service to set the display refresh rate.",
     "resolution": "Follow the release marked Latest on GitHub. Strip the leading v to match the Android version name."
   },
   "channels": {

@@ -5,8 +5,11 @@
   "author": "BruhMeh",
   "description": "Manages performance, fan speed and charging limits on AYANEO and KONKR handhelds",
   "category": "tools",
-  "tags": ["ayaneo", "dual-screen"],
+  "tags": ["ayaneo", "dual-screen", "firmware-root"],
   "homepage": "https://github.com/BruhMeh/pocket-nuts",
+  "notes": {
+    "general": "Pocket Nuts can use AYANEO's built-in root service to set CPU and GPU limits on supported handhelds."
+  },
   "channels": {
     "main": {
       "resolver": "obtainium",

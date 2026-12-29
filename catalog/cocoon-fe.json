@@ -5,8 +5,11 @@
   "author": "KansoMirai",
   "description": "Android frontend for organizing game libraries and launching games through emulators",
   "category": "frontend",
-  "tags": ["dual-screen"],
+  "tags": ["dual-screen", "firmware-root"],
   "homepage": "https://cocoon-shell.com/",
+  "notes": {
+    "general": "Cocoon FE can use built-in root on supported AYN and AYANEO handhelds to move games between screens."
+  },
   "channels": {
     "main": {
       "resolver": "obtainium",

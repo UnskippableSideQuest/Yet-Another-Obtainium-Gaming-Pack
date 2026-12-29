@@ -5,8 +5,11 @@
   "author": "Thor-Wayfinder",
   "description": "Moves apps between the AYN Thor's screens and customizes controller buttons for each game",
   "category": "tools",
-  "tags": ["ayn-thor", "dual-screen"],
+  "tags": ["ayn-thor", "dual-screen", "firmware-root"],
   "homepage": "https://github.com/Thor-Wayfinder/thor-wayfinder",
+  "notes": {
+    "general": "Wayfinder uses the AYN Thor's built-in root service to move apps between screens and apply audio effects."
+  },
   "channels": {
     "main": {
       "resolver": "obtainium",

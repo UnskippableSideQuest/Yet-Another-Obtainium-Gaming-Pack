@@ -5,8 +5,11 @@
   "author": "BrianJr03",
   "description": "Android game launcher and emulation frontend for single-screen and dual-screen devices",
   "category": "frontend",
-  "tags": ["dual-screen"],
+  "tags": ["dual-screen", "firmware-root"],
   "homepage": "https://github.com/BrianJr03/Jarngreipr",
+  "notes": {
+    "general": "On the AYN Thor, users can run Járngreipr's script through the firmware's Run script as Root option to copy ES-DE themes."
+  },
   "channels": {
     "main": {
       "resolver": "obtainium",

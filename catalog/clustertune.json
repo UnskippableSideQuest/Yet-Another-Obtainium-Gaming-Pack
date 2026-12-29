@@ -5,8 +5,10 @@
   "author": "AurelioB",
   "description": "Applies per-game CPU and GPU frequency limits on AYN and Retroid handhelds and rooted Android devices",
   "category": "tools",
+  "tags": ["firmware-root"],
   "homepage": "https://github.com/AurelioB/ClusterTune",
   "notes": {
+    "general": "ClusterTune can use the firmware's root service to set CPU and GPU limits on supported AYN and Retroid handhelds.",
     "resolution": "Exclude the SHA-256 checksum file. Strip the leading v to match the Android version name."
   },
   "channels": {

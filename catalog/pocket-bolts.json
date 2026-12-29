@@ -5,8 +5,11 @@
   "author": "BruhMeh",
   "description": "Sets up RetroArch and standalone emulators on AYANEO and KONKR handhelds",
   "category": "tools",
-  "tags": ["ayaneo", "dual-screen"],
+  "tags": ["ayaneo", "dual-screen", "firmware-root"],
   "homepage": "https://github.com/BruhMeh/pocket-bolts",
+  "notes": {
+    "general": "Pocket Bolts can use AYANEO's built-in root helper to configure emulators on supported handhelds."
+  },
   "channels": {
     "main": {
       "resolver": "obtainium",

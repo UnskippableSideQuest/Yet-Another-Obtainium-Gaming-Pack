@@ -5,9 +5,10 @@
   "author": "asa07-salihg",
   "description": "Memory management script for AYN and Retroid handhelds that helps prevent games from closing during loading screens",
   "category": "tools",
-  "tags": ["ayn"],
+  "tags": ["ayn", "firmware-root"],
   "homepage": "https://github.com/asa07-salihg/AynRamScript",
   "notes": {
+    "general": "On supported AYN and Retroid handhelds, users apply memory profiles through the firmware's Run script as Root option.",
     "resolution": "All RAM profiles ship together in the same release. Preselect the ZIP that detects the device's RAM for manual downloads."
   },
   "channels": {

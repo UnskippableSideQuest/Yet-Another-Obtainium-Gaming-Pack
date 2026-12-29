@@ -5,7 +5,11 @@
   "author": "tshop-app",
   "description": "Curated store for homebrew games, emulators and utilities on Android handhelds",
   "category": "tools",
+  "tags": ["firmware-root"],
   "homepage": "https://tshop.dev/",
+  "notes": {
+    "general": "tShop can use the AYN Thor's built-in root service to install APKs and collect crash logs."
+  },
   "channels": {
     "main": {
       "resolver": "obtainium",

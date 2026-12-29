@@ -5,8 +5,11 @@
   "author": "utkarshdalal",
   "description": "Runs PC games from Steam, Epic Games, GOG and Amazon directly on Android",
   "category": "pc-gaming",
-  "tags": ["windows", "dual-screen"],
+  "tags": ["windows", "dual-screen", "firmware-root"],
   "homepage": "https://gamenative.app/",
+  "notes": {
+    "general": "GameNative can use the built-in root service on supported AYN and Retroid handhelds to adjust CPU and GPU performance."
+  },
   "channels": {
     "main": {
       "resolver": "obtainium",
