@@ -1,0 +1,26 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "easywolf",
+  "name": "EasyWolf",
+  "author": "Mysterken",
+  "description": "Open-source engine for running WOLF RPG Editor games on Android",
+  "category": "recomps",
+  "tags": ["pc"],
+  "homepage": "https://mysterken.github.io/EasyWolf/",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.easywolf.engine",
+      "url": "https://github.com/Mysterken/EasyWolf",
+      "packs": ["full"],
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
