@@ -1,0 +1,25 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "andro-nsz",
+  "name": "Andro-NSZ",
+  "author": "Fast-and-Pythonic",
+  "description": "Unpacks compressed Nintendo Switch NSZ and XCZ files into NSP and XCI files",
+  "category": "tools",
+  "homepage": "https://github.com/Fast-and-Pythonic/Andro-NSZ-unpacker",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.androNSZ",
+      "url": "https://github.com/Fast-and-Pythonic/Andro-NSZ-unpacker",
+      "packs": ["toolkit", "full"],
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
