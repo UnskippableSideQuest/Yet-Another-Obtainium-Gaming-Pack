@@ -1,0 +1,26 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "recomp-boy",
+  "name": "Recomp Boy",
+  "author": "zmolabs",
+  "description": "Recompiles Game Boy and Game Boy Color games on Android and displays maps and guides on a second screen",
+  "category": "recomps",
+  "tags": ["gb", "gbc", "dual-screen"],
+  "homepage": "https://github.com/zmolabs/recomp-boy",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.recompboy",
+      "url": "https://github.com/zmolabs/recomp-boy",
+      "packs": ["full"],
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
