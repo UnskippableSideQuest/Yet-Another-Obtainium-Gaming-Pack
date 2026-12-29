@@ -1,5 +1,6 @@
 {
   "features": {
-    "dual-screen": "Dual Screen"
+    "dual-screen": "Dual Screen",
+    "firmware-root": "Firmware Root"
   }
 }

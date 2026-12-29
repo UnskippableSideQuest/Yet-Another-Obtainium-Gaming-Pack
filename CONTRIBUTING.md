@@ -62,6 +62,8 @@ You can add a project directly on GitHub by creating one file in [catalog/](cata
 
    You can combine multiple tags allowed for your category. For example, an emulator that supports Nintendo DS and Nintendo Switch can use `"tags": ["nds", "switch"]`.
 
+   Add `firmware-root` only when project documentation or source code confirms that the app uses root access built into the firmware. If the evidence differs between channels, ask the maintainer before adding the tag.
+
 ### Configure the main channel
 
 A channel tells Obtainium where to find a version of the app. Every project needs a `main` channel.
@@ -103,13 +105,13 @@ A channel tells Obtainium where to find a version of the app. Every project need
 
 4. If two or more channels share the same `packageId`, add `"preferred": true` to exactly one of them. Otherwise, omit `preferred`.
 
-   Obtainium uses the real Android package ID for the preferred channel and temporary IDs for the others. These alternative versions appear with 🔄 in the README.
+   Obtainium uses the real Android package ID for the preferred channel and temporary IDs for the others. The README marks the other channels as alternative versions.
 
 ### Optional fields
 
 Add these only when needed. See [catalog.schema.json](catalog.schema.json) for the full list of fields.
 
-- `status` defaults to `active`. Use `archived` 🗄️ if development has stopped but downloads still work. Both `closed` and `banned` hide the project from the README and both packs. For `banned`, explain why in `notes.general`.
+- `status` defaults to `active`. Use `archived` if development has stopped but downloads still work. Both `closed` and `banned` hide the project from the README and both packs. For `banned`, explain why in `notes.general`.
 - `notes` - Explain decisions that may not be obvious to other contributors. Write one or two sentences in English, either at the project level or inside a specific channel. You can use either or both fields.
   - `general` - Explain why a particular configuration was chosen, such as why a nightly build was excluded.
   - `resolution` - Explain how Obtainium finds the correct release, version or download file.

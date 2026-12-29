@@ -616,7 +616,8 @@
           "retroid-pocket-nova",
           "adreno",
           "mali",
-          "dual-screen"
+          "dual-screen",
+          "firmware-root"
         ]
       },
       "title": "tags",
@@ -937,7 +938,8 @@
                 "vic-20",
                 "x1",
                 "zxs",
-                "dual-screen"
+                "dual-screen",
+                "firmware-root"
               ]
             },
             "contains": {
@@ -1360,7 +1362,8 @@
                 "vic-20",
                 "x1",
                 "zxs",
-                "dual-screen"
+                "dual-screen",
+                "firmware-root"
               ]
             },
             "contains": {
@@ -1585,7 +1588,8 @@
           "tags": {
             "items": {
               "enum": [
-                "dual-screen"
+                "dual-screen",
+                "firmware-root"
               ]
             }
           }
@@ -1607,7 +1611,8 @@
               "enum": [
                 "windows",
                 "linux",
-                "dual-screen"
+                "dual-screen",
+                "firmware-root"
               ]
             },
             "contains": {
@@ -1636,7 +1641,8 @@
           "tags": {
             "items": {
               "enum": [
-                "dual-screen"
+                "dual-screen",
+                "firmware-root"
               ]
             }
           }
@@ -1664,7 +1670,8 @@
                 "retroid-pocket",
                 "retroid-pocket-duo",
                 "retroid-pocket-nova",
-                "dual-screen"
+                "dual-screen",
+                "firmware-root"
               ]
             }
           }
@@ -1686,7 +1693,8 @@
               "enum": [
                 "adreno",
                 "mali",
-                "dual-screen"
+                "dual-screen",
+                "firmware-root"
               ]
             },
             "contains": {
@@ -1715,7 +1723,8 @@
           "tags": {
             "items": {
               "enum": [
-                "dual-screen"
+                "dual-screen",
+                "firmware-root"
               ]
             }
           }
@@ -1735,7 +1744,8 @@
           "tags": {
             "items": {
               "enum": [
-                "dual-screen"
+                "dual-screen",
+                "firmware-root"
               ]
             }
           }

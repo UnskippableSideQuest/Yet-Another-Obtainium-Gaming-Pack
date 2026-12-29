@@ -1,0 +1,9 @@
+<!-- SPDX-FileCopyrightText: UnskippableSideQuest -->
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+  fill="none" stroke="#778491" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round">
+  <title>Archived</title>
+  <path d="M4 8.5v10.3A1.7 1.7 0 0 0 5.7 20.5h12.6a1.7 1.7 0 0 0 1.7-1.7V8.5" fill="#778491" fill-opacity=".16"/>
+  <rect x="2.2" y="3.5" width="19.6" height="5" rx="1.25" fill="#778491" fill-opacity=".35"/>
+  <path d="M9.5 13h5"/>
+</svg>

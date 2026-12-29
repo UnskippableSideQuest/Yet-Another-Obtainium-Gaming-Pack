@@ -1,0 +1,8 @@
+<!-- SPDX-FileCopyrightText: UnskippableSideQuest -->
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+  fill="none" stroke="#00897d" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round">
+  <title>Track only</title>
+  <path d="M5.2 10A6.8 6.8 0 0 1 18.8 10c0 3.2.9 4.6 2 6.2.5.8.1 1.8-1 1.8H4.2c-1.1 0-1.5-1-1-1.8 1.1-1.6 2-3 2-6.2Z" fill="#00897d" fill-opacity=".26"/>
+  <path d="M12 1.5v1.6M9.6 21a3.4 3.4 0 0 0 4.8 0"/>
+</svg>
