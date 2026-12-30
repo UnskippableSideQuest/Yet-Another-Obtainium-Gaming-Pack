@@ -17,9 +17,11 @@
 ## 📥 Import the pack
 
 1. Install [Obtainium](https://github.com/ImranR98/Obtainium/releases/latest).
-2. On your device download the **[Standard](https://github.com/UnskippableSideQuest/Yet-Another-Obtainium-Gaming-Pack/releases/latest/download/obtainium-gaming-pack-standard.json)** pack.
+2. Choose your flavour from the **[releases page](https://github.com/UnskippableSideQuest/Yet-Another-Obtainium-Gaming-Pack/releases/latest)** and download it to your device. **[Standard](https://github.com/UnskippableSideQuest/Yet-Another-Obtainium-Gaming-Pack/releases/latest/download/obtainium-gaming-pack-standard.json)** is recommended for most users.
 3. In Obtainium, go to **Settings** > **Import/export**, tap **Obtainium import** and select the file.
-4. Open **Resources**, select the pack and tap **Mark Installed** to get notified when a new version of the pack is available.
+4. Go to **Settings** > **Appearance** and set **Group by** to **Category**.
+5. In **Apps**, select the pack under **Resources** and tap **Mark installed** to get notified when a new version of the pack is available.
+6. **Optional** - Go to **Settings** > **Updates** and enable **Only check installed and track-only apps for updates**.
 
 <a name="catalog-top"></a>
 
@@ -37,8 +39,6 @@
   <a href="#category-resources">Resources</a>
 </p>
 
-Use **Add** in the Obtainium column for individual apps or download the **[Full](https://github.com/UnskippableSideQuest/Yet-Another-Obtainium-Gaming-Pack/releases/latest/download/obtainium-gaming-pack-full.json)** pack for extra versions like nightly builds.
-
 - **Packs** - Lists the packs that include each channel. **Individual only** means the channel is available only through **Add**.
 - <picture><img src="assets/icons/alternative-version.svg" width="18" height="18" align="absmiddle" alt=""></picture> **Alternative version** - Install this version instead of the regular one. You can't have both installed at the same time.
 - <picture><img src="assets/icons/track-only.svg" width="18" height="18" align="absmiddle" alt=""></picture> **Track only** - Not installable through Obtainium. Update notifications only.
@@ -47,10 +47,9 @@ Use **Add** in the Obtainium column for individual apps or download the **[Full]
 - <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt=""></picture> **Firmware root** - Uses root access built into the firmware on supported devices.
 
 <details>
-<summary>About the packs</summary>
+<summary>About the catalog</summary>
 
-- A fresh install of Obtainium is recommended.
-- Obtainium will notify you of pack updates only if you tap **Mark Installed** in **Resources**.
+- Obtainium will notify you of pack updates only if you tap **Mark installed** in **Resources**.
 - Obtainium updates apps independently of pack releases.
 - Hover over shortened versions to see their full names. All dates are in UTC.
 
@@ -66,10 +65,10 @@ Click any badge to view the full report.
 <details>
 <summary>How VirusTotal reports work</summary>
 
-- **Detections** - We count vendors that flag the file as malicious or suspicious. Counts can change or differ from VirusTotal. Outages can delay updates.
-- **File** - We check the first file that meets the configured filters. We select APKs before filtering by architecture, so your device may use a different APK.
+- **Detections** - The badge shows how many vendors flagged the file as malicious or suspicious. Counts can change or differ from those shown on VirusTotal. Outages can delay updates.
+- **File** - The report covers the first file that matches the configured filters. APK selection happens before filtering by architecture, so your device may use a different APK.
 - **Analysis date** - The badge shows the date of the VirusTotal analysis in UTC.
-- **SHA-256** - A published hash lets us reuse a report without downloading the file. Compare the full hash in the report with the SHA-256 of your download.
+- **SHA-256** - A published hash allows an existing report to be reused without downloading the file. Compare the full hash in the report with the SHA-256 of your download.
 
 VirusTotal data is subject to its own terms of service.
 
@@ -77,11 +76,58 @@ VirusTotal data is subject to its own terms of service.
 
 <a name="category-emulator"></a>
 
-### Emulators
+## Emulators - Multi-system
+
+<a name="project-dreamboy"></a>
+
+### DreamBoy
+
+Emulates Game Boy, Game Boy Color, Game Boy Advance, NES, SNES, Master System, Game Gear and SG\-1000<br>
+<sub>By tengencode · [Homepage](https://github.com/tengencode/DreamBoy)</sub>
+
+| Channel | Packs | Obtainium | Version | VirusTotal |
+|---|:---:|:---:|:---:|:---:|
+| main | Standard, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.tengen.dreamboy%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Ftengencode%2FDreamBoy%22%2C%22author%22%3A%22tengencode%22%2C%22name%22%3A%22DreamBoy%22%2C%22categories%22%3A%5B%22Emulators%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22fallbackToOlderReleases%5C%22%3Afalse%2C%5C%22verifyLatestTag%5C%22%3Atrue%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%5Ev%28.%2B%29%24%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%241%5C%22%2C%5C%22about%5C%22%3A%5C%22Emulates%20Game%20Boy%2C%20Game%20Boy%20Color%2C%20Game%20Boy%20Advance%2C%20NES%2C%20SNES%2C%20Master%20System%2C%20Game%20Gear%20and%20SG-1000%5C%22%7D%22%7D) | `1.7.0` | [![VirusTotal 0/67, analyzed 2026\-12\-26 UTC, DreamBoy\-1\.7\.0\.apk](https://img.shields.io/badge/0%2F67-brightgreen?label=26%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/db61707105e0d679b7985f76bd2cb95080a4d7a5846f2f56388153e02bb8e5ec) |
+
+<a name="project-pokedaisy"></a>
+
+### PokeDaisy <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
+
+Pokémon emulator with a live companion that shows your party, map and battle details<br>
+<sub>By Lidor Itzhari · [Homepage](https://pokedaisy.com/)</sub>
+
+| Channel | Packs | Obtainium | Version | VirusTotal |
+|---|:---:|:---:|:---:|:---:|
+| main | Standard, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.pokedaisy.app%22%2C%22url%22%3A%22https%3A%2F%2Fpokedaisy.com%2Freleases%2Flatest%22%2C%22author%22%3A%22Lidor%20Itzhari%22%2C%22name%22%3A%22PokeDaisy%22%2C%22overrideSource%22%3A%22HTML%22%2C%22categories%22%3A%5B%22Emulators%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22PokeDaisy-%5B0-9.%5D%2B%5C%5C%5C%5C.apk%24%5C%22%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22PokeDaisy-%28%5B%5E%2F%5D%2B%29%5C%5C%5C%5C.apk%24%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%241%5C%22%2C%5C%22about%5C%22%3A%5C%22Pok%C3%A9mon%20emulator%20with%20a%20live%20companion%20that%20shows%20your%20party%2C%20map%20and%20battle%20details%5C%22%7D%22%7D) | `1.7.3` | [![VirusTotal 0/66, analyzed 2026\-12\-29 UTC, PokeDaisy\-1\.7\.3\.apk](https://img.shields.io/badge/0%2F66-brightgreen?label=29%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/fbf1a4f7d1317a93931b191d60379a2d25ed2c3a2a4a55060e8cd04d62dca20b) |
+
+<a name="project-retroarch"></a>
+
+### RetroArch
+
+Multi\-system emulator and frontend for Libretro cores<br>
+<sub>By libretro · [Homepage](https://www.retroarch.com/)</sub>
+
+| Channel | Packs | Obtainium | Version | VirusTotal |
+|---|:---:|:---:|:---:|:---:|
+| main | Standard, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.retroarch%22%2C%22url%22%3A%22https%3A%2F%2Fbuildbot.libretro.com%2Fstable%2F%22%2C%22author%22%3A%22libretro%22%2C%22name%22%3A%22RetroArch%22%2C%22overrideSource%22%3A%22HTML%22%2C%22categories%22%3A%5B%22Emulators%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22intermediateLink%5C%22%3A%5B%7B%5C%22customLinkFilterRegex%5C%22%3A%5C%22%2Fstable%2F%5C%5C%5C%5Cd%2B%28%3F%3A%5C%5C%5C%5C.%5C%5C%5C%5Cd%2B%29%2B%2F%24%5C%22%7D%2C%7B%5C%22customLinkFilterRegex%5C%22%3A%5C%22%2Fandroid%2F%24%5C%22%7D%5D%2C%5C%22customLinkFilterRegex%5C%22%3A%5C%22%2FRetroArch%5C%5C%5C%5C.apk%24%5C%22%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%2Fstable%2F%28%5B%5E%2F%5D%2B%29%2Fandroid%2F%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%241_GIT%5C%22%2C%5C%22about%5C%22%3A%5C%22Multi-system%20emulator%20and%20frontend%20for%20Libretro%20cores%5C%22%7D%22%7D) | `1.22.2_GIT` | [![VirusTotal 0/53, analyzed 2026\-12\-24 UTC, RetroArch\.apk](https://img.shields.io/badge/0%2F53-brightgreen?label=24%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/2eca60b3a540697cd7676edea2fbabdfaf54c3ae958584168231981099d2868a) |
+| nightly <picture><img src="assets/icons/alternative-version.svg" width="18" height="18" align="absmiddle" alt="Alternative version" title="Cannot be installed alongside the preferred version"></picture> | Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22ae3a37688241%22%2C%22url%22%3A%22https%3A%2F%2Fbuildbot.libretro.com%2Fnightly%2Fandroid%2F%22%2C%22author%22%3A%22libretro%22%2C%22name%22%3A%22RetroArch%20%28nightly%29%22%2C%22overrideSource%22%3A%22HTML%22%2C%22categories%22%3A%5B%22Emulators%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22customLinkFilterRegex%5C%22%3A%5C%22%2F%5C%5C%5C%5Cd%7B4%7D-%5C%5C%5C%5Cd%7B2%7D-%5C%5C%5C%5Cd%7B2%7D-RetroArch%5C%5C%5C%5C.apk%24%5C%22%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%5C%5C%5C%5Cd%7B4%7D-%5C%5C%5C%5Cd%7B2%7D-%5C%5C%5C%5Cd%7B2%7D%5C%22%2C%5C%22versionDetection%5C%22%3Afalse%2C%5C%22about%5C%22%3A%5C%22Multi-system%20emulator%20and%20frontend%20for%20Libretro%20cores%5C%22%7D%22%7D) | `2026-12-30` | [![VirusTotal 0/47, analyzed 2026\-12\-30 UTC, 2026\-12\-30\-RetroArch\.apk](https://img.shields.io/badge/0%2F47-brightgreen?label=30%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/48991f32899d328649e3c0b6092b59787d592c3f9c9f84e7ccae33917f078b01) |
+
+<a name="project-slot"></a>
+
+### slot
+
+Multi\-system emulator for Android handhelds that displays games as cartridges on virtual shelves<br>
+<sub>By Baggio94 · [Homepage](https://github.com/Baggio94/slot-for-android)</sub>
+
+| Channel | Packs | Obtainium | Version | VirusTotal |
+|---|:---:|:---:|:---:|:---:|
+| main | Standard, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22fyi.slot.konkr%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FBaggio94%2Fslot-for-android%22%2C%22author%22%3A%22Baggio94%22%2C%22name%22%3A%22slot%22%2C%22categories%22%3A%5B%22Emulators%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22fallbackToOlderReleases%5C%22%3Afalse%2C%5C%22verifyLatestTag%5C%22%3Atrue%2C%5C%22about%5C%22%3A%5C%22Multi-system%20emulator%20for%20Android%20handhelds%20that%20displays%20games%20as%20cartridges%20on%20virtual%20shelves%5C%22%7D%22%7D) | `v3.4.0` | [![VirusTotal 1/66, analyzed 2026\-12\-16 UTC, slot\-for\-android\-3\.4\.0\-arm64\.apk](https://img.shields.io/badge/1%2F66-orange?label=16%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/194b4dacb3b0c040996db8e94b6c3dd44faa00b7508ee797b03982c686531772) |
+
+## Emulators - Consoles
 
 <a name="project-aps3e"></a>
 
-#### aPS3e
+### aPS3e
 
 Sony PlayStation 3 emulator based on RPCS3<br>
 <sub>By aenu1 · [Homepage](https://aenu.cc/aps3e/)</sub>
@@ -92,7 +138,7 @@ Sony PlayStation 3 emulator based on RPCS3<br>
 
 <a name="project-armsx1"></a>
 
-#### ARMSX1 <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
+### ARMSX1 <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
 
 Sony PlayStation emulator<br>
 <sub>By ARMSX2 · [Homepage](https://github.com/ARMSX2/ARMSX1)</sub>
@@ -103,7 +149,7 @@ Sony PlayStation emulator<br>
 
 <a name="project-armsx2"></a>
 
-#### ARMSX2 <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture> <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
+### ARMSX2 <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture> <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
 
 PlayStation 2 emulator based on PCSX2 for ARM64 devices<br>
 <sub>By ARMSX2 · [Homepage](https://armsx2.net/)</sub>
@@ -115,7 +161,7 @@ PlayStation 2 emulator based on PCSX2 for ARM64 devices<br>
 
 <a name="project-armsx3"></a>
 
-#### ARMSX3 <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture> <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
+### ARMSX3 <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture> <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
 
 PlayStation 3 emulator based on RPCS3<br>
 <sub>By ARMSX2 · [Homepage](https://github.com/ARMSX2/ARMSX3)</sub>
@@ -126,7 +172,7 @@ PlayStation 3 emulator based on RPCS3<br>
 
 <a name="project-azahar"></a>
 
-#### Azahar <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
+### Azahar <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
 
 Nintendo 3DS emulator<br>
 <sub>By azahar\-emu · [Homepage](https://azahar-emu.org/)</sub>
@@ -137,7 +183,7 @@ Nintendo 3DS emulator<br>
 
 <a name="project-azahar-rf"></a>
 
-#### Azahar RF <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
+### Azahar RF <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
 
 Experimental fork of the Azahar Nintendo 3DS emulator for devices with Qualcomm Adreno GPUs only<br>
 <sub>By rfandango · [Homepage](https://github.com/rfandango/azahar-rf)</sub>
@@ -148,7 +194,7 @@ Experimental fork of the Azahar Nintendo 3DS emulator for devices with Qualcomm 
 
 <a name="project-cemu"></a>
 
-#### Cemu
+### Cemu
 
 Nintendo Wii U emulator<br>
 <sub>By SSimco · [Homepage](https://github.com/SSimco/Cemu)</sub>
@@ -159,7 +205,7 @@ Nintendo Wii U emulator<br>
 
 <a name="project-citra-mmj"></a>
 
-#### Citra MMJ
+### Citra MMJ
 
 Nintendo 3DS emulator based on Citra<br>
 <sub>By weihuoya · [Homepage](https://github.com/weihuoya/citra)</sub>
@@ -170,7 +216,7 @@ Nintendo 3DS emulator based on Citra<br>
 
 <a name="project-citron-neo"></a>
 
-#### Citron Neo
+### Citron Neo
 
 Nintendo Switch emulator<br>
 <sub>By Citron\-NEO · [Homepage](https://git.mythrax-rs.org/Citron-NEO/emulator)</sub>
@@ -181,7 +227,7 @@ Nintendo Switch emulator<br>
 
 <a name="project-dolphin"></a>
 
-#### Dolphin
+### Dolphin
 
 Nintendo GameCube and Wii emulator<br>
 <sub>By dolphin\-emu · [Homepage](https://dolphin-emu.org/)</sub>
@@ -191,20 +237,9 @@ Nintendo GameCube and Wii emulator<br>
 | main | Standard, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22org.dolphinemu.dolphinemu%22%2C%22url%22%3A%22https%3A%2F%2Fdolphin-emu.org%2Fupdate%2Flatest%2Fbeta%22%2C%22author%22%3A%22dolphin-emu%22%2C%22name%22%3A%22Dolphin%22%2C%22overrideSource%22%3A%22HTML%22%2C%22categories%22%3A%5B%22Emulators%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22customLinkFilterRegex%5C%22%3A%5C%22%5Ehttps%3A%2F%2Fdl%5C%5C%5C%5C.dolphin-emu%5C%5C%5C%5C.org%2F.%2B%2Fdolphin-%5B%5E%2F%5D%2B%5C%5C%5C%5C.apk%24%5C%22%2C%5C%22matchLinksOutsideATags%5C%22%3Atrue%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%2Fdolphin-%28%3F%3Amaster-%29%3F%28%5B%5E%2F%5D%2B%29%5C%5C%5C%5C.apk%24%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%241%5C%22%2C%5C%22about%5C%22%3A%5C%22Nintendo%20GameCube%20and%20Wii%20emulator%5C%22%7D%22%7D) | `2612` | [![VirusTotal 0/62, analyzed 2026\-12\-25 UTC, dolphin\-2612\.apk](https://img.shields.io/badge/0%2F62-brightgreen?label=25%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/a9011900cd96ffe9a5eca65382ef3e7b0346ab963c1a334ab4b4b4b73fac83a7) |
 | dev <picture><img src="assets/icons/alternative-version.svg" width="18" height="18" align="absmiddle" alt="Alternative version" title="Cannot be installed alongside the preferred version"></picture> | Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%228da36e58951b%22%2C%22url%22%3A%22https%3A%2F%2Fdolphin-emu.org%2Fupdate%2Flatest%2Fdev%22%2C%22author%22%3A%22dolphin-emu%22%2C%22name%22%3A%22Dolphin%20%28dev%29%22%2C%22overrideSource%22%3A%22HTML%22%2C%22categories%22%3A%5B%22Emulators%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22customLinkFilterRegex%5C%22%3A%5C%22%5Ehttps%3A%2F%2Fdl%5C%5C%5C%5C.dolphin-emu%5C%5C%5C%5C.org%2F.%2B%2Fdolphin-%5B%5E%2F%5D%2B%5C%5C%5C%5C.apk%24%5C%22%2C%5C%22matchLinksOutsideATags%5C%22%3Atrue%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%2Fdolphin-%28%3F%3Amaster-%29%3F%28%5B%5E%2F%5D%2B%29%5C%5C%5C%5C.apk%24%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%241%5C%22%2C%5C%22about%5C%22%3A%5C%22Nintendo%20GameCube%20and%20Wii%20emulator%5C%22%7D%22%7D) | `2612-108` | [![VirusTotal 0/61, analyzed 2026\-12\-29 UTC, dolphin\-master\-2612\-108\.apk](https://img.shields.io/badge/0%2F61-brightgreen?label=29%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/824b6b6e66853f3df011d1fcacb5e1dc1baa8332a9b3e8bab91ea4bd4df27391) |
 
-<a name="project-dreamboy"></a>
-
-#### DreamBoy
-
-Emulates Game Boy, Game Boy Color, Game Boy Advance, NES, SNES, Master System, Game Gear and SG\-1000<br>
-<sub>By tengencode · [Homepage](https://github.com/tengencode/DreamBoy)</sub>
-
-| Channel | Packs | Obtainium | Version | VirusTotal |
-|---|:---:|:---:|:---:|:---:|
-| main | Standard, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.tengen.dreamboy%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Ftengencode%2FDreamBoy%22%2C%22author%22%3A%22tengencode%22%2C%22name%22%3A%22DreamBoy%22%2C%22categories%22%3A%5B%22Emulators%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22fallbackToOlderReleases%5C%22%3Afalse%2C%5C%22verifyLatestTag%5C%22%3Atrue%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%5Ev%28.%2B%29%24%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%241%5C%22%2C%5C%22about%5C%22%3A%5C%22Emulates%20Game%20Boy%2C%20Game%20Boy%20Color%2C%20Game%20Boy%20Advance%2C%20NES%2C%20SNES%2C%20Master%20System%2C%20Game%20Gear%20and%20SG-1000%5C%22%7D%22%7D) | `1.7.0` | [![VirusTotal 0/67, analyzed 2026\-12\-26 UTC, DreamBoy\-1\.7\.0\.apk](https://img.shields.io/badge/0%2F67-brightgreen?label=26%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/db61707105e0d679b7985f76bd2cb95080a4d7a5846f2f56388153e02bb8e5ec) |
-
 <a name="project-duckstation"></a>
 
-#### DuckStation
+### DuckStation
 
 Sony PlayStation emulator \(official Android beta\)<br>
 <sub>By Stenzek · [Homepage](https://duckstation.org/)</sub>
@@ -215,7 +250,7 @@ Sony PlayStation emulator \(official Android beta\)<br>
 
 <a name="project-eden"></a>
 
-#### Eden
+### Eden
 
 Nintendo Switch emulator<br>
 <sub>By eden\-emu · [Homepage](https://eden-emu.dev/)</sub>
@@ -223,11 +258,11 @@ Nintendo Switch emulator<br>
 | Channel | Packs | Obtainium | Version | VirusTotal |
 |---|:---:|:---:|:---:|:---:|
 | main | Standard, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22dev.eden.eden_emulator%22%2C%22url%22%3A%22https%3A%2F%2Fstable.eden-emu.dev%2Flatest%2Frelease.json%22%2C%22author%22%3A%22eden-emu%22%2C%22name%22%3A%22Eden%22%2C%22overrideSource%22%3A%22HTML%22%2C%22categories%22%3A%5B%22Emulators%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22customLinkFilterRegex%5C%22%3A%5C%22%5Ehttps%3A%2F%2Fstable%5C%5C%5C%5C.eden-emu%5C%5C%5C%5C.dev%2Fv%5B%5E%2F%5D%2B%2FEden-Android-%5B%5E%2F%5D%2B-standard%5C%5C%5C%5C.apk%24%5C%22%2C%5C%22matchLinksOutsideATags%5C%22%3Atrue%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%2Fv%28%5B%5E%2F%5D%2B%29%2FEden-Android-%5B%5E%2F%5D%2B-standard%5C%5C%5C%5C.apk%24%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%241%5C%22%2C%5C%22versionDetection%5C%22%3Afalse%2C%5C%22about%5C%22%3A%5C%22Nintendo%20Switch%20emulator%5C%22%7D%22%7D) | `0.2.1` | [![VirusTotal 0/67, analyzed 2026\-12\-23 UTC, Eden\-Android\-v0\.2\.1\-standard\.apk](https://img.shields.io/badge/0%2F67-brightgreen?label=23%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/befbf70b1a05715811fe092ef9cf71e6f1c1672008a6c5caa31d633e99615668) |
-| nightly | Standard, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22dev.eden.eden_emulator.nightly%22%2C%22url%22%3A%22https%3A%2F%2Fnightly.eden-emu.dev%2Flatest%2Frelease.json%22%2C%22author%22%3A%22eden-emu%22%2C%22name%22%3A%22Eden%20%28nightly%29%22%2C%22overrideSource%22%3A%22HTML%22%2C%22categories%22%3A%5B%22Emulators%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22customLinkFilterRegex%5C%22%3A%5C%22%5Ehttps%3A%2F%2Fnightly%5C%5C%5C%5C.eden-emu%5C%5C%5C%5C.dev%2Fv%5B%5E%2F%5D%2B%2FEden-Android-%5B%5E%2F%5D%2B-standard%5C%5C%5C%5C.apk%24%5C%22%2C%5C%22matchLinksOutsideATags%5C%22%3Atrue%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%2Fv%28%5B%5E%2F%5D%2B%29%2FEden-Android-%5B%5E%2F%5D%2B-standard%5C%5C%5C%5C.apk%24%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%241%5C%22%2C%5C%22versionDetection%5C%22%3Afalse%2C%5C%22about%5C%22%3A%5C%22Nintendo%20Switch%20emulator%5C%22%7D%22%7D) | <span title="1798585052.276b9eff70">`1798585…ff70`</span> | - |
+| nightly | Standard, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22dev.eden.eden_emulator.nightly%22%2C%22url%22%3A%22https%3A%2F%2Fnightly.eden-emu.dev%2Flatest%2Frelease.json%22%2C%22author%22%3A%22eden-emu%22%2C%22name%22%3A%22Eden%20%28nightly%29%22%2C%22overrideSource%22%3A%22HTML%22%2C%22categories%22%3A%5B%22Emulators%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22customLinkFilterRegex%5C%22%3A%5C%22%5Ehttps%3A%2F%2Fnightly%5C%5C%5C%5C.eden-emu%5C%5C%5C%5C.dev%2Fv%5B%5E%2F%5D%2B%2FEden-Android-%5B%5E%2F%5D%2B-standard%5C%5C%5C%5C.apk%24%5C%22%2C%5C%22matchLinksOutsideATags%5C%22%3Atrue%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%2Fv%28%5B%5E%2F%5D%2B%29%2FEden-Android-%5B%5E%2F%5D%2B-standard%5C%5C%5C%5C.apk%24%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%241%5C%22%2C%5C%22versionDetection%5C%22%3Afalse%2C%5C%22about%5C%22%3A%5C%22Nintendo%20Switch%20emulator%5C%22%7D%22%7D) | <span title="1798585052.276b9eff70">`1798585…ff70`</span> | [![VirusTotal 0/59, analyzed 2026\-12\-30 UTC, Eden\-Android\-276b9eff70\-standard\.apk](https://img.shields.io/badge/0%2F59-brightgreen?label=30%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/a1256f173e75099545eb7d54d28ab4b7191d25304b09e60aa7261ba3921cc3b4) |
 
 <a name="project-eden-duo"></a>
 
-#### Eden Duo <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
+### Eden Duo <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
 
 Nintendo Switch emulator based on Eden with interactive maps and menus on a second screen or alongside the game<br>
 <sub>By igawa6 · [Homepage](https://github.com/igawa6/eden-duo)</sub>
@@ -238,7 +273,7 @@ Nintendo Switch emulator based on Eden with interactive maps and menus on a seco
 
 <a name="project-flycast"></a>
 
-#### Flycast
+### Flycast
 
 Sega Dreamcast, NAOMI, NAOMI 2 and Atomiswave emulator<br>
 <sub>By flyinghead · [Homepage](https://www.flyca.st/)</sub>
@@ -249,7 +284,7 @@ Sega Dreamcast, NAOMI, NAOMI 2 and Atomiswave emulator<br>
 
 <a name="project-gba-ds"></a>
 
-#### GBA DS <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
+### GBA DS <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
 
 Nintendo Game Boy Advance emulator that displays live maps and game information on a second screen<br>
 <sub>By kyannon · [Homepage](https://github.com/kyannon/gba-ds)</sub>
@@ -260,7 +295,7 @@ Nintendo Game Boy Advance emulator that displays live maps and game information 
 
 <a name="project-gba-duo"></a>
 
-#### GBA Duo <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
+### GBA Duo <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
 
 Game Boy, Game Boy Color and Game Boy Advance emulator with live maps and stats on a second screen<br>
 <sub>By khumam · [Homepage](https://gbaduo.com/)</sub>
@@ -271,7 +306,7 @@ Game Boy, Game Boy Color and Game Boy Advance emulator with live maps and stats 
 
 <a name="project-gopher64"></a>
 
-#### Gopher64
+### Gopher64
 
 Nintendo 64 emulator<br>
 <sub>By gopher64 · [Homepage](https://gopher64.com/)</sub>
@@ -282,7 +317,7 @@ Nintendo 64 emulator<br>
 
 <a name="project-hakux"></a>
 
-#### hakuX
+### hakuX
 
 Original Xbox emulator for Android, optimized for Adreno GPUs<br>
 <sub>By rfandango · [Homepage](https://github.com/rfandango/hakuX)</sub>
@@ -293,7 +328,7 @@ Original Xbox emulator for Android, optimized for Adreno GPUs<br>
 
 <a name="project-joey64"></a>
 
-#### Joey64
+### Joey64
 
 Nintendo 64 and 64DD emulator<br>
 <sub>By JoeysRetroHandhelds · [Homepage](https://github.com/JoeysRetroHandhelds/Joey64)</sub>
@@ -304,7 +339,7 @@ Nintendo 64 and 64DD emulator<br>
 
 <a name="project-kohakux"></a>
 
-#### KohakuX
+### KohakuX
 
 Fork of the original Xbox emulator hakuX with optional Lossless Scaling frame generation<br>
 <sub>By pandavaurien · [Homepage](https://github.com/pandavaurien/KohakuX)</sub>
@@ -315,7 +350,7 @@ Fork of the original Xbox emulator hakuX with optional Lossless Scaling frame ge
 
 <a name="project-lemon"></a>
 
-#### Lemon
+### Lemon
 
 Nintendo Switch emulator for Android devices with Adreno or Mali GPUs<br>
 <sub>By Team Lemon · [Homepage](https://lemon-emu.org/)</sub>
@@ -327,7 +362,7 @@ Nintendo Switch emulator for Android devices with Adreno or Mali GPUs<br>
 
 <a name="project-md-companion"></a>
 
-#### MD Companion <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
+### MD Companion <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
 
 Sega Mega Drive and Genesis emulator with interactive maps and game\-specific panels on a second screen or over the game<br>
 <sub>By MDCompanion · [Homepage](https://github.com/MDCompanion/md-companion)</sub>
@@ -338,7 +373,7 @@ Sega Mega Drive and Genesis emulator with interactive maps and game\-specific pa
 
 <a name="project-melonds"></a>
 
-#### melonDS <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
+### melonDS <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
 
 Nintendo DS and DSi emulator<br>
 <sub>By rafaelvcaetano · [Homepage](https://github.com/rafaelvcaetano/melonDS-android)</sub>
@@ -350,7 +385,7 @@ Nintendo DS and DSi emulator<br>
 
 <a name="project-nethersx2"></a>
 
-#### NetherSX2
+### NetherSX2
 
 PlayStation 2 emulator based on AetherSX2<br>
 <sub>By Trixarian · [Homepage](https://github.com/Trixarian/NetherSX2-patch)</sub>
@@ -362,7 +397,7 @@ PlayStation 2 emulator based on AetherSX2<br>
 
 <a name="project-nethersx2-turnip"></a>
 
-#### NetherSX2-Turnip
+### NetherSX2-Turnip
 
 PlayStation 2 emulator with built\-in Turnip drivers for Qualcomm Adreno GPUs<br>
 <sub>By nckstwrt · [Homepage](https://github.com/nckstwrt/NetherSX2-Turnip)</sub>
@@ -374,7 +409,7 @@ PlayStation 2 emulator with built\-in Turnip drivers for Qualcomm Adreno GPUs<br
 
 <a name="project-play"></a>
 
-#### Play\!
+### Play\!
 
 Sony PlayStation 2 emulator<br>
 <sub>By Jean\-Philip Desjardins · [Homepage](https://purei.org/)</sub>
@@ -383,20 +418,9 @@ Sony PlayStation 2 emulator<br>
 |---|:---:|:---:|:---:|:---:|
 | main | Standard, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.virtualapplications.play%22%2C%22url%22%3A%22https%3A%2F%2Fpurei.org%2Fdownloads%2Fplay%2Fstable%2F%22%2C%22author%22%3A%22Jean-Philip%20Desjardins%22%2C%22name%22%3A%22Play%21%22%2C%22overrideSource%22%3A%22HTML%22%2C%22categories%22%3A%5B%22Emulators%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22intermediateLink%5C%22%3A%5B%7B%5C%22customLinkFilterRegex%5C%22%3A%5C%22%2Fstable%2F%5C%5C%5C%5Cd%2B%28%3F%3A%5C%5C%5C%5C.%5C%5C%5C%5Cd%2B%29%2B%2F%24%5C%22%7D%5D%2C%5C%22customLinkFilterRegex%5C%22%3A%5C%22%2FPlay-release%5C%5C%5C%5C.apk%24%5C%22%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%2Fstable%2F%28%5B%5E%2F%5D%2B%29%2F%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%241%5C%22%2C%5C%22about%5C%22%3A%5C%22Sony%20PlayStation%202%20emulator%5C%22%7D%22%7D) | `0.72` | [![VirusTotal 0/67, analyzed 2026\-02\-19 UTC, Play\-release\.apk](https://img.shields.io/badge/0%2F67-brightgreen?label=19%20Feb%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/571aa713aef3f981d23dee85033a21afa6a6167d7822f8fbedf409f8c7110be8) |
 
-<a name="project-pokedaisy"></a>
-
-#### PokeDaisy <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
-
-Pokémon emulator with a live companion that shows your party, map and battle details<br>
-<sub>By Lidor Itzhari · [Homepage](https://pokedaisy.com/)</sub>
-
-| Channel | Packs | Obtainium | Version | VirusTotal |
-|---|:---:|:---:|:---:|:---:|
-| main | Standard, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.pokedaisy.app%22%2C%22url%22%3A%22https%3A%2F%2Fpokedaisy.com%2Freleases%2Flatest%22%2C%22author%22%3A%22Lidor%20Itzhari%22%2C%22name%22%3A%22PokeDaisy%22%2C%22overrideSource%22%3A%22HTML%22%2C%22categories%22%3A%5B%22Emulators%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22PokeDaisy-%5B0-9.%5D%2B%5C%5C%5C%5C.apk%24%5C%22%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22PokeDaisy-%28%5B%5E%2F%5D%2B%29%5C%5C%5C%5C.apk%24%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%241%5C%22%2C%5C%22about%5C%22%3A%5C%22Pok%C3%A9mon%20emulator%20with%20a%20live%20companion%20that%20shows%20your%20party%2C%20map%20and%20battle%20details%5C%22%7D%22%7D) | `1.7.3` | [![VirusTotal 0/66, analyzed 2026\-12\-29 UTC, PokeDaisy\-1\.7\.3\.apk](https://img.shields.io/badge/0%2F66-brightgreen?label=29%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/fbf1a4f7d1317a93931b191d60379a2d25ed2c3a2a4a55060e8cd04d62dca20b) |
-
 <a name="project-ppsspp"></a>
 
-#### PPSSPP
+### PPSSPP
 
 Sony PlayStation Portable emulator<br>
 <sub>By Henrik Rydgård · [Homepage](https://www.ppsspp.org/)</sub>
@@ -407,7 +431,7 @@ Sony PlayStation Portable emulator<br>
 
 <a name="project-ppsspp-duo"></a>
 
-#### PPSSPP Duo <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
+### PPSSPP Duo <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
 
 Sony PlayStation Portable emulator based on PPSSPP with controls and game\-specific tools on a second screen<br>
 <sub>By mkaflowski · [Homepage](https://github.com/mkaflowski/PPSSPP-Duo)</sub>
@@ -416,21 +440,9 @@ Sony PlayStation Portable emulator based on PPSSPP with controls and game\-speci
 |---|:---:|:---:|:---:|:---:|
 | main | Standard, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22org.ppsspp.ppssppduo%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fmkaflowski%2FPPSSPP-Duo%22%2C%22author%22%3A%22mkaflowski%22%2C%22name%22%3A%22PPSSPP%20Duo%22%2C%22categories%22%3A%5B%22Emulators%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22fallbackToOlderReleases%5C%22%3Afalse%2C%5C%22verifyLatestTag%5C%22%3Atrue%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%5B0-9%5D%2B%28%3F%3A%5C%5C%5C%5C.%5B0-9%5D%2B%29%7B2%7D%5C%22%2C%5C%22about%5C%22%3A%5C%22Sony%20PlayStation%20Portable%20emulator%20based%20on%20PPSSPP%20with%20controls%20and%20game-specific%20tools%20on%20a%20second%20screen%5C%22%7D%22%7D) | `0.14.0` | [![VirusTotal 0/66, analyzed 2026\-12\-16 UTC, PPSSPP\-Duo\-v0\.14\.0\-arm64\.apk](https://img.shields.io/badge/0%2F66-brightgreen?label=16%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/86033ba659480dfc1c59e93b363e89f7d94623dbc9a7a3ef3f0dc0f26aec8838) |
 
-<a name="project-retroarch"></a>
-
-#### RetroArch
-
-Multi\-system emulator and frontend for Libretro cores<br>
-<sub>By libretro · [Homepage](https://www.retroarch.com/)</sub>
-
-| Channel | Packs | Obtainium | Version | VirusTotal |
-|---|:---:|:---:|:---:|:---:|
-| main | Standard, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.retroarch%22%2C%22url%22%3A%22https%3A%2F%2Fbuildbot.libretro.com%2Fstable%2F%22%2C%22author%22%3A%22libretro%22%2C%22name%22%3A%22RetroArch%22%2C%22overrideSource%22%3A%22HTML%22%2C%22categories%22%3A%5B%22Emulators%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22intermediateLink%5C%22%3A%5B%7B%5C%22customLinkFilterRegex%5C%22%3A%5C%22%2Fstable%2F%5C%5C%5C%5Cd%2B%28%3F%3A%5C%5C%5C%5C.%5C%5C%5C%5Cd%2B%29%2B%2F%24%5C%22%7D%2C%7B%5C%22customLinkFilterRegex%5C%22%3A%5C%22%2Fandroid%2F%24%5C%22%7D%5D%2C%5C%22customLinkFilterRegex%5C%22%3A%5C%22%2FRetroArch%5C%5C%5C%5C.apk%24%5C%22%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%2Fstable%2F%28%5B%5E%2F%5D%2B%29%2Fandroid%2F%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%241_GIT%5C%22%2C%5C%22about%5C%22%3A%5C%22Multi-system%20emulator%20and%20frontend%20for%20Libretro%20cores%5C%22%7D%22%7D) | `1.22.2_GIT` | [![VirusTotal 0/53, analyzed 2026\-12\-24 UTC, RetroArch\.apk](https://img.shields.io/badge/0%2F53-brightgreen?label=24%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/2eca60b3a540697cd7676edea2fbabdfaf54c3ae958584168231981099d2868a) |
-| nightly <picture><img src="assets/icons/alternative-version.svg" width="18" height="18" align="absmiddle" alt="Alternative version" title="Cannot be installed alongside the preferred version"></picture> | Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22ae3a37688241%22%2C%22url%22%3A%22https%3A%2F%2Fbuildbot.libretro.com%2Fnightly%2Fandroid%2F%22%2C%22author%22%3A%22libretro%22%2C%22name%22%3A%22RetroArch%20%28nightly%29%22%2C%22overrideSource%22%3A%22HTML%22%2C%22categories%22%3A%5B%22Emulators%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22customLinkFilterRegex%5C%22%3A%5C%22%2F%5C%5C%5C%5Cd%7B4%7D-%5C%5C%5C%5Cd%7B2%7D-%5C%5C%5C%5Cd%7B2%7D-RetroArch%5C%5C%5C%5C.apk%24%5C%22%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%5C%5C%5C%5Cd%7B4%7D-%5C%5C%5C%5Cd%7B2%7D-%5C%5C%5C%5Cd%7B2%7D%5C%22%2C%5C%22versionDetection%5C%22%3Afalse%2C%5C%22about%5C%22%3A%5C%22Multi-system%20emulator%20and%20frontend%20for%20Libretro%20cores%5C%22%7D%22%7D) | `2026-12-29` | [![VirusTotal 0/45, analyzed 2026\-12\-29 UTC, 2026\-12\-29\-RetroArch\.apk](https://img.shields.io/badge/0%2F45-brightgreen?label=29%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/cb896c665b853920d0b2e0c8884fa6ab85eb9a72872d78f6123f1e30dd9dc620) |
-
 <a name="project-rpcsx"></a>
 
-#### RPCSX
+### RPCSX
 
 Experimental Sony PlayStation 3 emulator for Android<br>
 <sub>By RPCSX · [Homepage](https://github.com/RPCSX/rpcsx-ui-android)</sub>
@@ -440,31 +452,9 @@ Experimental Sony PlayStation 3 emulator for Android<br>
 | main | Standard, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22net.rpcsx%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FRPCSX%2Frpcsx-ui-android%22%2C%22author%22%3A%22RPCSX%22%2C%22name%22%3A%22RPCSX%22%2C%22categories%22%3A%5B%22Emulators%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22fallbackToOlderReleases%5C%22%3Afalse%2C%5C%22verifyLatestTag%5C%22%3Atrue%2C%5C%22apkFilterRegEx%5C%22%3A%5C%22%5Erpcsx-release%5C%5C%5C%5C.apk%24%5C%22%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%5Ev%28.%2B%29%24%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%241%5C%22%2C%5C%22about%5C%22%3A%5C%22Experimental%20Sony%20PlayStation%203%20emulator%20for%20Android%5C%22%7D%22%7D) | `20250425` | [![VirusTotal 0/67, analyzed 2026\-11\-30 UTC, rpcsx\-release\.apk](https://img.shields.io/badge/0%2F67-brightgreen?label=30%20Nov%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/558cfc1e9363dea42feab8b4b26f4e9fe28f7894cf3a115a8f0b835f763fcd8c) |
 | development <picture><img src="assets/icons/alternative-version.svg" width="18" height="18" align="absmiddle" alt="Alternative version" title="Cannot be installed alongside the preferred version"></picture> | Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%224b4f0cb9c5e0%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FRPCSX%2Frpcsx-ui-android-build%22%2C%22author%22%3A%22RPCSX%22%2C%22name%22%3A%22RPCSX%20%28development%29%22%2C%22categories%22%3A%5B%22Emulators%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22fallbackToOlderReleases%5C%22%3Afalse%2C%5C%22verifyLatestTag%5C%22%3Atrue%2C%5C%22apkFilterRegEx%5C%22%3A%5C%22%5Erpcsx-release%5C%5C%5C%5C.apk%24%5C%22%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%5Ev%28.%2B%29%24%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%241%5C%22%2C%5C%22about%5C%22%3A%5C%22Experimental%20Sony%20PlayStation%203%20emulator%20for%20Android%5C%22%7D%22%7D) | <span title="20260829-1e588cb">`2026082…88cb`</span> | [![VirusTotal 0/65, analyzed 2026\-08\-31 UTC, rpcsx\-release\.apk](https://img.shields.io/badge/0%2F65-brightgreen?label=31%20Aug%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/cc96eb3dfdf76ee84b6e3664ebaf698b8319e5d38618fdc505e03b44c52f38f9) |
 
-<a name="project-slot"></a>
-
-#### slot
-
-Multi\-system emulator for Android handhelds that displays games as cartridges on virtual shelves<br>
-<sub>By Baggio94 · [Homepage](https://github.com/Baggio94/slot-for-android)</sub>
-
-| Channel | Packs | Obtainium | Version | VirusTotal |
-|---|:---:|:---:|:---:|:---:|
-| main | Standard, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22fyi.slot.konkr%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FBaggio94%2Fslot-for-android%22%2C%22author%22%3A%22Baggio94%22%2C%22name%22%3A%22slot%22%2C%22categories%22%3A%5B%22Emulators%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22fallbackToOlderReleases%5C%22%3Afalse%2C%5C%22verifyLatestTag%5C%22%3Atrue%2C%5C%22about%5C%22%3A%5C%22Multi-system%20emulator%20for%20Android%20handhelds%20that%20displays%20games%20as%20cartridges%20on%20virtual%20shelves%5C%22%7D%22%7D) | `v3.4.0` | [![VirusTotal 1/66, analyzed 2026\-12\-16 UTC, slot\-for\-android\-3\.4\.0\-arm64\.apk](https://img.shields.io/badge/1%2F66-orange?label=16%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/194b4dacb3b0c040996db8e94b6c3dd44faa00b7508ee797b03982c686531772) |
-
-<a name="project-swiff"></a>
-
-#### Swiff <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
-
-Player for Flash games and animations, J2ME, Scratch, HTML5 and PICO\-8 games<br>
-<sub>By NaviVani\-dev · [Homepage](https://github.com/NaviVani-dev/Swiff)</sub>
-
-| Channel | Packs | Obtainium | Version | VirusTotal |
-|---|:---:|:---:|:---:|:---:|
-| main | Standard, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22io.navivani.swiff%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FNaviVani-dev%2FSwiff%22%2C%22author%22%3A%22NaviVani-dev%22%2C%22name%22%3A%22Swiff%22%2C%22categories%22%3A%5B%22Emulators%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22fallbackToOlderReleases%5C%22%3Afalse%2C%5C%22verifyLatestTag%5C%22%3Atrue%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%5Ev%28.%2B%29%24%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%241F%5C%22%2C%5C%22about%5C%22%3A%5C%22Player%20for%20Flash%20games%20and%20animations%2C%20J2ME%2C%20Scratch%2C%20HTML5%20and%20PICO-8%20games%5C%22%7D%22%7D) | `1.5.1F` | - |
-
 <a name="project-thumbds"></a>
 
-#### ThumbDS <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
+### ThumbDS <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
 
 Nintendo DS and DSi emulator based on melonDS with one\-handed controls and automatic save and resume<br>
 <sub>By gpressutto5 · [Homepage](https://github.com/gpressutto5/thumbDS-android)</sub>
@@ -475,7 +465,7 @@ Nintendo DS and DSi emulator based on melonDS with one\-handed controls and auto
 
 <a name="project-vita3k"></a>
 
-#### Vita3K
+### Vita3K
 
 Sony PlayStation Vita emulator<br>
 <sub>By Vita3K · [Homepage](https://vita3k.org/)</sub>
@@ -486,7 +476,7 @@ Sony PlayStation Vita emulator<br>
 
 <a name="project-vita3k-plus"></a>
 
-#### Vita3K Plus
+### Vita3K Plus
 
 Fork of the Vita3K PlayStation Vita emulator with game compatibility and rendering fixes<br>
 <sub>By nckstwrt · [Homepage](https://github.com/nckstwrt/Vita3K-Plus)</sub>
@@ -497,7 +487,7 @@ Fork of the Vita3K PlayStation Vita emulator with game compatibility and renderi
 
 <a name="project-watermelonds"></a>
 
-#### WatermelonDS <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
+### WatermelonDS <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
 
 Nintendo DS and DSi emulator based on melonDS Android<br>
 <sub>By SapphireRhodonite · [Homepage](https://github.com/SapphireRhodonite/WatermelonDS)</sub>
@@ -508,7 +498,7 @@ Nintendo DS and DSi emulator based on melonDS Android<br>
 
 <a name="project-watermelonu"></a>
 
-#### WatermelonU <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
+### WatermelonU <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
 
 Nintendo Wii U emulator based on Cemu for Android with support for displaying the GamePad on a second screen<br>
 <sub>By SapphireRhodonite · [Homepage](https://github.com/SapphireRhodonite/Cemu)</sub>
@@ -519,7 +509,7 @@ Nintendo Wii U emulator based on Cemu for Android with support for displaying th
 
 <a name="project-x1-box"></a>
 
-#### X1 BOX
+### X1 BOX
 
 Original Xbox and Sega Chihiro emulator for Android with xemu and hakuX cores<br>
 <sub>By izzy2lost · [Homepage](https://izzy2lost.com/x1box)</sub>
@@ -530,7 +520,7 @@ Original Xbox and Sega Chihiro emulator for Android with xemu and hakuX cores<br
 
 <a name="project-x360-mobile"></a>
 
-#### X360 Mobile
+### X360 Mobile
 
 Experimental Xbox 360 emulator for Android<br>
 <sub>By X360 Mobile Team · [Homepage](https://www.x360mobile.com/)</sub>
@@ -541,7 +531,7 @@ Experimental Xbox 360 emulator for Android<br>
 
 <a name="project-xd"></a>
 
-#### XD <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
+### XD <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
 
 Sega Dreamcast emulator based on Flycast with a playable VMU on the second screen and Wi\-Fi VMU linking<br>
 <sub>By TheXeffect · [Homepage](https://github.com/TheXeffect/xd)</sub>
@@ -552,7 +542,7 @@ Sega Dreamcast emulator based on Flycast with a playable VMU on the second scree
 
 <a name="project-xendroid"></a>
 
-#### XenDroid
+### XenDroid
 
 Xbox 360 emulator for Android based on Xenia Edge<br>
 <sub>By rfandango · [Homepage](https://github.com/rfandango/XenDroid)</sub>
@@ -563,7 +553,7 @@ Xbox 360 emulator for Android based on Xenia Edge<br>
 
 <a name="project-xendroid-plus"></a>
 
-#### Xendroid-Plus
+### Xendroid-Plus
 
 Xbox 360 emulator based on XenDroid with per\-game settings and optimizations for Snapdragon devices<br>
 <sub>By phforner0 · [Homepage](https://phforner0.github.io/Xendroid-Plus/)</sub>
@@ -572,26 +562,88 @@ Xbox 360 emulator based on XenDroid with per\-game settings and optimizations fo
 |---|:---:|:---:|:---:|:---:|
 | main | Standard, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22xendroid.compose.fork%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fphforner0%2FXendroid-Plus%22%2C%22author%22%3A%22phforner0%22%2C%22name%22%3A%22Xendroid-Plus%22%2C%22categories%22%3A%5B%22Emulators%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22fallbackToOlderReleases%5C%22%3Afalse%2C%5C%22verifyLatestTag%5C%22%3Atrue%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%5B0-9%5D%2B%28%3F%3A%5C%5C%5C%5C.%5B0-9%5D%2B%29%2B%5C%22%2C%5C%22releaseTitleAsVersion%5C%22%3Atrue%2C%5C%22about%5C%22%3A%5C%22Xbox%20360%20emulator%20based%20on%20XenDroid%20with%20per-game%20settings%20and%20optimizations%20for%20Snapdragon%20devices%5C%22%7D%22%7D) | `0.6.0` | [![VirusTotal 0/64, analyzed 2026\-12\-26 UTC, XenDroid\_Release\_678b2dad\.apk](https://img.shields.io/badge/0%2F64-brightgreen?label=26%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/0b45ace80cae2ba874866662ebab196b715d21afb7e1fd8aa2cf23f3a50e83bc) |
 
+## Emulators - Arcade
+
+### ARMSX2 <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture> <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
+
+PlayStation 2 emulator based on PCSX2 for ARM64 devices<br>
+<sub>By ARMSX2 · [Homepage](https://armsx2.net/)</sub>
+
+| Channel | Packs | Obtainium | Version | VirusTotal |
+|---|:---:|:---:|:---:|:---:|
+| main | Standard, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.armsx2%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FARMSX2%2FARMSX2%22%2C%22author%22%3A%22ARMSX2%22%2C%22name%22%3A%22ARMSX2%22%2C%22categories%22%3A%5B%22Emulators%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22fallbackToOlderReleases%5C%22%3Atrue%2C%5C%22about%5C%22%3A%5C%22PlayStation%202%20emulator%20based%20on%20PCSX2%20for%20ARM64%20devices%5C%22%7D%22%7D) | `3.1` | [![VirusTotal 0/68, analyzed 2026\-12\-27 UTC, ARMSX2\-3\.1\-a11\-armv8\.2\-sdk30\.apk](https://img.shields.io/badge/0%2F68-brightgreen?label=27%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/56b79cebb847ddce4589a04e528156a9b13ad5c813beeea004abb119e2bbed53) |
+| nightly | Standard, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.armsx2.nightly%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FARMSX2%2FARMSX2%22%2C%22author%22%3A%22ARMSX2%22%2C%22name%22%3A%22ARMSX2%20%28nightly%29%22%2C%22categories%22%3A%5B%22Emulators%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22includePrereleases%5C%22%3Atrue%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%2C%5C%22filterReleaseTitlesByRegEx%5C%22%3A%5C%22%5EARMSX2%20nightly%20%5B0-9%5D%7B8%7D%5C%5C%5C%5Cb%5C%22%2C%5C%22releaseDateAsVersion%5C%22%3Atrue%2C%5C%22useLatestAssetDateAsReleaseDate%5C%22%3Atrue%2C%5C%22versionDetection%5C%22%3Afalse%2C%5C%22about%5C%22%3A%5C%22PlayStation%202%20emulator%20based%20on%20PCSX2%20for%20ARM64%20devices%5C%22%7D%22%7D) | `2026-12-29` | [![VirusTotal 0/68, analyzed 2026\-12\-29 UTC, ARMSX2\-nightly\-20261229\-8eb38b7168\-Android\-arm64\.apk](https://img.shields.io/badge/0%2F68-brightgreen?label=29%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/d1fc538467654c8295564360a42b1163349b1eb649a5de45d6125d7ceec59bc5) |
+
+### ARMSX3 <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture> <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
+
+PlayStation 3 emulator based on RPCS3<br>
+<sub>By ARMSX2 · [Homepage](https://github.com/ARMSX2/ARMSX3)</sub>
+
+| Channel | Packs | Obtainium | Version | VirusTotal |
+|---|:---:|:---:|:---:|:---:|
+| main | Standard, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.armsx3%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FARMSX2%2FARMSX3%22%2C%22author%22%3A%22ARMSX2%22%2C%22name%22%3A%22ARMSX3%22%2C%22categories%22%3A%5B%22Emulators%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22fallbackToOlderReleases%5C%22%3Atrue%2C%5C%22verifyLatestTag%5C%22%3Atrue%2C%5C%22about%5C%22%3A%5C%22PlayStation%203%20emulator%20based%20on%20RPCS3%5C%22%7D%22%7D) | `1.10.4` | [![VirusTotal 0/67, analyzed 2026\-12\-30 UTC, ARMSX3\-1\.10\.4\-a11\-armv8\.2\-sdk29\.apk](https://img.shields.io/badge/0%2F67-brightgreen?label=30%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/aa8abf25521dca95a9395bfc88f821094b70e1dde469148100e03fc00db13a33) |
+
+### Dolphin
+
+Nintendo GameCube and Wii emulator<br>
+<sub>By dolphin\-emu · [Homepage](https://dolphin-emu.org/)</sub>
+
+| Channel | Packs | Obtainium | Version | VirusTotal |
+|---|:---:|:---:|:---:|:---:|
+| main | Standard, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22org.dolphinemu.dolphinemu%22%2C%22url%22%3A%22https%3A%2F%2Fdolphin-emu.org%2Fupdate%2Flatest%2Fbeta%22%2C%22author%22%3A%22dolphin-emu%22%2C%22name%22%3A%22Dolphin%22%2C%22overrideSource%22%3A%22HTML%22%2C%22categories%22%3A%5B%22Emulators%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22customLinkFilterRegex%5C%22%3A%5C%22%5Ehttps%3A%2F%2Fdl%5C%5C%5C%5C.dolphin-emu%5C%5C%5C%5C.org%2F.%2B%2Fdolphin-%5B%5E%2F%5D%2B%5C%5C%5C%5C.apk%24%5C%22%2C%5C%22matchLinksOutsideATags%5C%22%3Atrue%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%2Fdolphin-%28%3F%3Amaster-%29%3F%28%5B%5E%2F%5D%2B%29%5C%5C%5C%5C.apk%24%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%241%5C%22%2C%5C%22about%5C%22%3A%5C%22Nintendo%20GameCube%20and%20Wii%20emulator%5C%22%7D%22%7D) | `2612` | [![VirusTotal 0/62, analyzed 2026\-12\-25 UTC, dolphin\-2612\.apk](https://img.shields.io/badge/0%2F62-brightgreen?label=25%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/a9011900cd96ffe9a5eca65382ef3e7b0346ab963c1a334ab4b4b4b73fac83a7) |
+| dev <picture><img src="assets/icons/alternative-version.svg" width="18" height="18" align="absmiddle" alt="Alternative version" title="Cannot be installed alongside the preferred version"></picture> | Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%228da36e58951b%22%2C%22url%22%3A%22https%3A%2F%2Fdolphin-emu.org%2Fupdate%2Flatest%2Fdev%22%2C%22author%22%3A%22dolphin-emu%22%2C%22name%22%3A%22Dolphin%20%28dev%29%22%2C%22overrideSource%22%3A%22HTML%22%2C%22categories%22%3A%5B%22Emulators%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22customLinkFilterRegex%5C%22%3A%5C%22%5Ehttps%3A%2F%2Fdl%5C%5C%5C%5C.dolphin-emu%5C%5C%5C%5C.org%2F.%2B%2Fdolphin-%5B%5E%2F%5D%2B%5C%5C%5C%5C.apk%24%5C%22%2C%5C%22matchLinksOutsideATags%5C%22%3Atrue%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%2Fdolphin-%28%3F%3Amaster-%29%3F%28%5B%5E%2F%5D%2B%29%5C%5C%5C%5C.apk%24%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%241%5C%22%2C%5C%22about%5C%22%3A%5C%22Nintendo%20GameCube%20and%20Wii%20emulator%5C%22%7D%22%7D) | `2612-108` | [![VirusTotal 0/61, analyzed 2026\-12\-29 UTC, dolphin\-master\-2612\-108\.apk](https://img.shields.io/badge/0%2F61-brightgreen?label=29%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/824b6b6e66853f3df011d1fcacb5e1dc1baa8332a9b3e8bab91ea4bd4df27391) |
+
+### Flycast
+
+Sega Dreamcast, NAOMI, NAOMI 2 and Atomiswave emulator<br>
+<sub>By flyinghead · [Homepage](https://www.flyca.st/)</sub>
+
+| Channel | Packs | Obtainium | Version | VirusTotal |
+|---|:---:|:---:|:---:|:---:|
+| main | Standard, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.flycast.emulator%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fflyinghead%2Fflycast%22%2C%22author%22%3A%22flyinghead%22%2C%22name%22%3A%22Flycast%22%2C%22categories%22%3A%5B%22Emulators%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22fallbackToOlderReleases%5C%22%3Afalse%2C%5C%22verifyLatestTag%5C%22%3Atrue%2C%5C%22versionDetection%5C%22%3Afalse%2C%5C%22about%5C%22%3A%5C%22Sega%20Dreamcast%2C%20NAOMI%2C%20NAOMI%202%20and%20Atomiswave%20emulator%5C%22%7D%22%7D) | `v2.7` | [![VirusTotal 0/66, analyzed 2026\-12\-24 UTC, flycast\-2\.7\.apk](https://img.shields.io/badge/0%2F66-brightgreen?label=24%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/1ac54d77b8283f6d58d077396d0916ec12c15b7e4ada9d957836a64590756c00) |
+
+### X1 BOX
+
+Original Xbox and Sega Chihiro emulator for Android with xemu and hakuX cores<br>
+<sub>By izzy2lost · [Homepage](https://izzy2lost.com/x1box)</sub>
+
+| Channel | Packs | Obtainium | Version | VirusTotal |
+|---|:---:|:---:|:---:|:---:|
+| main | Standard, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.izzy2lost.x1box%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fizzy2lost%2Fxemu%22%2C%22author%22%3A%22izzy2lost%22%2C%22name%22%3A%22X1%20BOX%22%2C%22categories%22%3A%5B%22Emulators%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22fallbackToOlderReleases%5C%22%3Afalse%2C%5C%22verifyLatestTag%5C%22%3Atrue%2C%5C%22about%5C%22%3A%5C%22Original%20Xbox%20and%20Sega%20Chihiro%20emulator%20for%20Android%20with%20xemu%20and%20hakuX%20cores%5C%22%7D%22%7D) | `1.3.6` | [![VirusTotal 1/66, analyzed 2026\-12\-21 UTC, X1BOX\-1\_3\_6\.apk](https://img.shields.io/badge/1%2F66-orange?label=21%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/7a414711abcd0c04b8782ee62379c62fdf5047888d0e3521e2d99b6198f226de) |
+
+## Emulators - Computers
+
+<a name="project-swiff"></a>
+
+### Swiff <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
+
+Player for Flash games and animations, J2ME, Scratch, HTML5 and PICO\-8 games<br>
+<sub>By NaviVani\-dev · [Homepage](https://github.com/NaviVani-dev/Swiff)</sub>
+
+| Channel | Packs | Obtainium | Version | VirusTotal |
+|---|:---:|:---:|:---:|:---:|
+| main | Standard, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22io.navivani.swiff%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FNaviVani-dev%2FSwiff%22%2C%22author%22%3A%22NaviVani-dev%22%2C%22name%22%3A%22Swiff%22%2C%22categories%22%3A%5B%22Emulators%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22fallbackToOlderReleases%5C%22%3Afalse%2C%5C%22verifyLatestTag%5C%22%3Atrue%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%5Ev%28.%2B%29%24%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%241F%5C%22%2C%5C%22about%5C%22%3A%5C%22Player%20for%20Flash%20games%20and%20animations%2C%20J2ME%2C%20Scratch%2C%20HTML5%20and%20PICO-8%20games%5C%22%7D%22%7D) | `1.5.1F` | [![VirusTotal 0/47, analyzed 2026\-12\-30 UTC, swiff\-release\-1\-5\-1\-arm64\-v8a\.apk](https://img.shields.io/badge/0%2F47-brightgreen?label=30%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/531ede41e92d7df3a59063db62fa9d388a02868a5a52b93b4b23d68cb5b74412) |
+
 [↑ Back to catalog](#catalog-top)
 
 <a name="category-recomps"></a>
 
-### Recomps & Ports
+## Recomps & Ports
 
 <a name="project-alpine"></a>
 
-#### Alpine <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
+### Alpine <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
 
 Runs supported Nintendo Switch 2 games natively on Android with interactive maps and other tools on a second screen<br>
 <sub>By AlpineBuilds · [Homepage](https://github.com/AlpineBuilds/alpine-releases)</sub>
 
 | Channel | Packs | Obtainium | Version | VirusTotal |
 |---|:---:|:---:|:---:|:---:|
-| main | Standard, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22dev.nxnative.android.thormesh%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FAlpineBuilds%2Falpine-releases%22%2C%22author%22%3A%22AlpineBuilds%22%2C%22name%22%3A%22Alpine%22%2C%22categories%22%3A%5B%22Recomps%20%26%20Ports%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22includePrereleases%5C%22%3Atrue%2C%5C%22fallbackToOlderReleases%5C%22%3Afalse%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%5Ev%28.%2B%29%24%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%241%5C%22%2C%5C%22about%5C%22%3A%5C%22Runs%20supported%20Nintendo%20Switch%202%20games%20natively%20on%20Android%20with%20interactive%20maps%20and%20other%20tools%20on%20a%20second%20screen%5C%22%7D%22%7D) | `2.0.939` | - |
+| main | Standard, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22dev.nxnative.android.thormesh%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FAlpineBuilds%2Falpine-releases%22%2C%22author%22%3A%22AlpineBuilds%22%2C%22name%22%3A%22Alpine%22%2C%22categories%22%3A%5B%22Recomps%20%26%20Ports%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22includePrereleases%5C%22%3Atrue%2C%5C%22fallbackToOlderReleases%5C%22%3Afalse%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%5Ev%28.%2B%29%24%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%241%5C%22%2C%5C%22about%5C%22%3A%5C%22Runs%20supported%20Nintendo%20Switch%202%20games%20natively%20on%20Android%20with%20interactive%20maps%20and%20other%20tools%20on%20a%20second%20screen%5C%22%7D%22%7D) | `2.0.949` | [![VirusTotal 0/68, analyzed 2026\-12\-30 UTC, Alpine\-test\-2\.0\.949\-Thor\-Max\.apk](https://img.shields.io/badge/0%2F68-brightgreen?label=30%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/7898d66d61de16655b8d9cf96f446e6abd1f3201edb9768ad07680ee62dd7c67) |
 
 <a name="project-asterwake"></a>
 
-#### Asterwake <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
+### Asterwake <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
 
 Runs Nintendo Switch and Switch 2 games natively on Android with live stats and companion apps on a second screen<br>
 <sub>By Link\-248 · [Homepage](https://github.com/Link-248/asterwake)</sub>
@@ -602,7 +654,7 @@ Runs Nintendo Switch and Switch 2 games natively on Android with live stats and 
 
 <a name="project-banana-native"></a>
 
-#### Banana Native
+### Banana Native
 
 Runs supported Nintendo Switch 2 games natively on Android and translates their graphics to Vulkan<br>
 <sub>By Wick3dPhant0m · [Homepage](https://git.eden-emu.dev/Wick3dPhant0m/BananaNative)</sub>
@@ -613,7 +665,7 @@ Runs supported Nintendo Switch 2 games natively on Android and translates their 
 
 <a name="project-boomdroid"></a>
 
-#### BoomDroid <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
+### BoomDroid <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
 
 Runs classic PC shooters through bundled engine ports and displays live maps on a second screen<br>
 <sub>By ItsRetroPup · [Homepage](https://github.com/ItsRetroPup/BoomDroid)</sub>
@@ -624,7 +676,7 @@ Runs classic PC shooters through bundled engine ports and displays live maps on 
 
 <a name="project-easywolf"></a>
 
-#### EasyWolf
+### EasyWolf
 
 Open\-source engine for running WOLF RPG Editor games on Android<br>
 <sub>By Mysterken · [Homepage](https://mysterken.github.io/EasyWolf/)</sub>
@@ -635,7 +687,7 @@ Open\-source engine for running WOLF RPG Editor games on Android<br>
 
 <a name="project-peanuts-native"></a>
 
-#### Peanuts Native <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
+### Peanuts Native <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
 
 Rewrites Nintendo Switch games to run natively on Android with interactive companions on a second screen<br>
 <sub>By igawa6 · [Homepage](https://github.com/igawa6/peanuts-native)</sub>
@@ -646,7 +698,7 @@ Rewrites Nintendo Switch games to run natively on Android with interactive compa
 
 <a name="project-quiver-launcher"></a>
 
-#### Quiver Launcher
+### Quiver Launcher
 
 Launcher for installing, updating and playing source ports, recompilations and fan games<br>
 <sub>By QuiverLauncher · [Homepage](https://quiverlauncher.com/)</sub>
@@ -657,18 +709,18 @@ Launcher for installing, updating and playing source ports, recompilations and f
 
 <a name="project-recomp-boy"></a>
 
-#### Recomp Boy <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
+### Recomp Boy <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
 
 Recompiles Game Boy and Game Boy Color games on Android and displays maps and guides on a second screen<br>
 <sub>By zmolabs · [Homepage](https://github.com/zmolabs/recomp-boy)</sub>
 
 | Channel | Packs | Obtainium | Version | VirusTotal |
 |---|:---:|:---:|:---:|:---:|
-| main | Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.recompboy%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fzmolabs%2Frecomp-boy%22%2C%22author%22%3A%22zmolabs%22%2C%22name%22%3A%22Recomp%20Boy%22%2C%22categories%22%3A%5B%22Recomps%20%26%20Ports%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22fallbackToOlderReleases%5C%22%3Afalse%2C%5C%22verifyLatestTag%5C%22%3Atrue%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%5Ev%28.%2B%29%24%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%241%5C%22%2C%5C%22about%5C%22%3A%5C%22Recompiles%20Game%20Boy%20and%20Game%20Boy%20Color%20games%20on%20Android%20and%20displays%20maps%20and%20guides%20on%20a%20second%20screen%5C%22%7D%22%7D) | `0.1.1` | - |
+| main | Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.recompboy%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fzmolabs%2Frecomp-boy%22%2C%22author%22%3A%22zmolabs%22%2C%22name%22%3A%22Recomp%20Boy%22%2C%22categories%22%3A%5B%22Recomps%20%26%20Ports%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22fallbackToOlderReleases%5C%22%3Afalse%2C%5C%22verifyLatestTag%5C%22%3Atrue%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%5Ev%28.%2B%29%24%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%241%5C%22%2C%5C%22about%5C%22%3A%5C%22Recompiles%20Game%20Boy%20and%20Game%20Boy%20Color%20games%20on%20Android%20and%20displays%20maps%20and%20guides%20on%20a%20second%20screen%5C%22%7D%22%7D) | `0.1.1` | [![VirusTotal 0/68, analyzed 2026\-12\-30 UTC, recomp\-boy\-0\.1\.1\-arm64\-v8a\.apk](https://img.shields.io/badge/0%2F68-brightgreen?label=30%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/0ca01335787d78fdc46d897e4233da382792bc90ec00451af96a2f6e92464511) |
 
 <a name="project-recompa"></a>
 
-#### Recompa <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
+### Recompa <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
 
 Android launcher for installing, updating and playing native game ports<br>
 <sub>By kalasyan · [Homepage](https://recompa.app/)</sub>
@@ -679,7 +731,7 @@ Android launcher for installing, updating and playing native game ports<br>
 
 <a name="project-scummvm"></a>
 
-#### ScummVM
+### ScummVM
 
 Game engine interpreter for classic graphical adventures and role\-playing games<br>
 <sub>By ScummVM Team · [Homepage](https://www.scummvm.org/)</sub>
@@ -690,7 +742,7 @@ Game engine interpreter for classic graphical adventures and role\-playing games
 
 <a name="project-starboard"></a>
 
-#### Starboard <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
+### Starboard <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
 
 Android launcher for browsing, installing and playing compatible PortMaster games<br>
 <sub>By get\-starboard · [Homepage](https://get-starboard.app/)</sub>
@@ -701,7 +753,7 @@ Android launcher for browsing, installing and playing compatible PortMaster game
 
 <a name="project-switchunative"></a>
 
-#### SwitchUNative <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
+### SwitchUNative <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
 
 Rebuilds supported Nintendo Switch games as native Android ports with save states and second\-screen companions<br>
 <sub>By aidencantcode · [Homepage](https://aidencantcode.github.io/SwitchUNative/)</sub>
@@ -714,22 +766,22 @@ Rebuilds supported Nintendo Switch games as native Android ports with save state
 
 <a name="category-frontend"></a>
 
-### Frontends
+## Frontends
 
 <a name="project-argosy-launcher"></a>
 
-#### Argosy Launcher <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture> <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
+### Argosy Launcher <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture> <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
 
 Game launcher for Android handhelds with RomM library and save sync<br>
 <sub>By rommapp · [Homepage](https://github.com/rommapp/argosy-launcher)</sub>
 
 | Channel | Packs | Obtainium | Version | VirusTotal |
 |---|:---:|:---:|:---:|:---:|
-| main | Standard, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.nendo.argosy%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Frommapp%2Fargosy-launcher%22%2C%22author%22%3A%22rommapp%22%2C%22name%22%3A%22Argosy%20Launcher%22%2C%22categories%22%3A%5B%22Frontends%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22fallbackToOlderReleases%5C%22%3Afalse%2C%5C%22verifyLatestTag%5C%22%3Atrue%2C%5C%22about%5C%22%3A%5C%22Game%20launcher%20for%20Android%20handhelds%20with%20RomM%20library%20and%20save%20sync%5C%22%7D%22%7D) | `v3.15.0` | [![VirusTotal 0/63, analyzed 2026\-12\-29 UTC, argosy\-v3\.15\.0\-arm32\.apk](https://img.shields.io/badge/0%2F63-brightgreen?label=29%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/e019596d7f7c91b075e53f42c1c219b97ca21c295c96e2ddb7ec672feb4286fa) |
+| main | Standard, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.nendo.argosy%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Frommapp%2Fargosy-launcher%22%2C%22author%22%3A%22rommapp%22%2C%22name%22%3A%22Argosy%20Launcher%22%2C%22categories%22%3A%5B%22Frontends%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22fallbackToOlderReleases%5C%22%3Afalse%2C%5C%22verifyLatestTag%5C%22%3Atrue%2C%5C%22about%5C%22%3A%5C%22Game%20launcher%20for%20Android%20handhelds%20with%20RomM%20library%20and%20save%20sync%5C%22%7D%22%7D) | `v3.16.0` | - |
 
 <a name="project-avalon"></a>
 
-#### Avalon <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture> <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
+### Avalon <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture> <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
 
 Organizes and launches Android, PC and emulated games from one library on single\-screen and dual\-screen handhelds<br>
 <sub>By adrigm · [Homepage](https://avalon-launcher.com/)</sub>
@@ -740,7 +792,7 @@ Organizes and launches Android, PC and emulated games from one library on single
 
 <a name="project-cannoli"></a>
 
-#### Cannoli
+### Cannoli
 
 Retro gaming frontend with built\-in Libretro cores and support for RetroArch and standalone emulators<br>
 <sub>By CannoliHQ · [Homepage](https://cannoli.dev/)</sub>
@@ -751,7 +803,7 @@ Retro gaming frontend with built\-in Libretro cores and support for RetroArch an
 
 <a name="project-cocoon-fe"></a>
 
-#### Cocoon FE <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture> <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
+### Cocoon FE <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture> <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
 
 Android frontend for organizing game libraries and launching games through emulators<br>
 <sub>By KansoMirai · [Homepage](https://cocoon-shell.com/)</sub>
@@ -762,7 +814,7 @@ Android frontend for organizing game libraries and launching games through emula
 
 <a name="project-console-launcher"></a>
 
-#### Console Launcher <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
+### Console Launcher <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
 
 Android home screen and emulation frontend with controller and dual\-screen support<br>
 <sub>By likeich · [Homepage](https://www.consolelauncher.app/)</sub>
@@ -773,7 +825,7 @@ Android home screen and emulation frontend with controller and dual\-screen supp
 
 <a name="project-daijisho-legacy"></a>
 
-#### Daijishō \(Legacy\) <picture><img src="assets/icons/archived.svg" width="18" height="18" align="absmiddle" alt="Archived" title="Discontinued. Downloads are still available."></picture>
+### Daijishō \(Legacy\) <picture><img src="assets/icons/archived.svg" width="18" height="18" align="absmiddle" alt="Archived" title="Discontinued. Downloads are still available."></picture>
 
 Retro game launcher for Android\. The GitHub build is discontinued\. Updates are available only on Google Play\.<br>
 <sub>By TapiocaFox · [Homepage](https://github.com/TapiocaFox/Daijishou)</sub>
@@ -784,7 +836,7 @@ Retro game launcher for Android\. The GitHub build is discontinued\. Updates are
 
 <a name="project-game-log-tracker"></a>
 
-#### Game Log Tracker <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture> <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
+### Game Log Tracker <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture> <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
 
 Launches games and tracks RetroAchievements, play time and backlog on one or two screens<br>
 <sub>By Gin649 · [Homepage](https://github.com/Gin649/Game-Log-Tracker-DS-Launcher)</sub>
@@ -795,7 +847,7 @@ Launches games and tracks RetroAchievements, play time and backlog on one or two
 
 <a name="project-iisu"></a>
 
-#### iiSU <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
+### iiSU <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
 
 Android launcher and emulation frontend for handhelds with single or dual screens<br>
 <sub>By iisu\-network · [Homepage](https://iisu.network/)</sub>
@@ -806,7 +858,7 @@ Android launcher and emulation frontend for handhelds with single or dual screen
 
 <a name="project-jarngreipr"></a>
 
-#### Járngreipr <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture> <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
+### Járngreipr <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture> <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
 
 Android game launcher and emulation frontend for single\-screen and dual\-screen devices<br>
 <sub>By BrianJr03 · [Homepage](https://github.com/BrianJr03/Jarngreipr)</sub>
@@ -817,7 +869,7 @@ Android game launcher and emulation frontend for single\-screen and dual\-screen
 
 <a name="project-neostation"></a>
 
-#### NeoStation <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
+### NeoStation <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
 
 Emulation frontend for organizing ROMs and launching games with RetroArch or standalone emulators<br>
 <sub>By NeoGameLab · [Homepage](https://neostation.dev/)</sub>
@@ -828,7 +880,7 @@ Emulation frontend for organizing ROMs and launching games with RetroArch or sta
 
 <a name="project-nori"></a>
 
-#### Nori <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
+### Nori <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
 
 Android emulation frontend with themes, RetroAchievements and support for ES\-DE and Pegasus libraries<br>
 <sub>By nori\-launcher · [Homepage](https://playnori.app/)</sub>
@@ -839,7 +891,7 @@ Android emulation frontend with themes, RetroAchievements and support for ES\-DE
 
 <a name="project-pegasus"></a>
 
-#### Pegasus
+### Pegasus
 
 Customizable frontend for browsing game collections and launching emulators<br>
 <sub>By mmatyas · [Homepage](https://pegasus-frontend.org/)</sub>
@@ -850,7 +902,7 @@ Customizable frontend for browsing game collections and launching emulators<br>
 
 <a name="project-pico-8"></a>
 
-#### PICO-8 Android
+### PICO-8 Android
 
 Android frontend for PICO\-8\. Requires your own copy of the Raspberry Pi version of PICO\-8\.<br>
 <sub>By Macs75 · [Homepage](https://github.com/Macs75/pico8-android)</sub>
@@ -861,7 +913,7 @@ Android frontend for PICO\-8\. Requires your own copy of the Raspberry Pi versio
 
 <a name="project-plumemu"></a>
 
-#### Plumemu <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
+### Plumemu <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
 
 Identifies games offline, launches emulators and shows game details on a second screen<br>
 <sub>By joiha\-steven · [Homepage](https://plumemu.stevensdesk.com/)</sub>
@@ -872,7 +924,7 @@ Identifies games offline, launches emulators and shows game details on a second 
 
 <a name="project-pocket-ui"></a>
 
-#### pocket-ui <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
+### pocket-ui <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
 
 Retro gaming frontend with built\-in emulator cores, support for external emulators and second\-screen controls<br>
 <sub>By robbyczgw\-cla · [Homepage](https://pocketui.xyz/)</sub>
@@ -883,7 +935,7 @@ Retro gaming frontend with built\-in emulator cores, support for external emulat
 
 <a name="project-retrohrai"></a>
 
-#### RetroHrai\! <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
+### RetroHrai\! <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
 
 Android game launcher that organizes games across emulators and supports dual\-screen handhelds<br>
 <sub>By retrohrai · [Homepage](https://retrohrai.app/)</sub>
@@ -894,7 +946,7 @@ Android game launcher that organizes games across emulators and supports dual\-s
 
 <a name="project-wave-launcher"></a>
 
-#### Wave Launcher <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture> <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
+### Wave Launcher <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture> <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
 
 Android launcher for games, apps and media with an XMB\-style interface and gamepad support<br>
 <sub>By WaveLauncher · [Homepage](https://github.com/WaveLauncher/WaveLauncher)</sub>
@@ -905,7 +957,7 @@ Android launcher for games, apps and media with an XMB\-style interface and game
 
 <a name="project-zneko-launcher"></a>
 
-#### ZNeko Launcher <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
+### ZNeko Launcher <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
 
 Android emulation frontend for organizing and launching games on single\-screen and dual\-screen devices<br>
 <sub>By zneko\-org · [Homepage](https://github.com/zneko-org/zneko-launcher)</sub>
@@ -918,11 +970,11 @@ Android emulation frontend for organizing and launching games on single\-screen 
 
 <a name="category-pc-gaming"></a>
 
-### PC Gaming
+## PC Gaming
 
 <a name="project-armada"></a>
 
-#### Armada <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
+### Armada <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
 
 SteamOS\-like Linux distribution for ARM64 gaming handhelds<br>
 <sub>By armada\-os · [Homepage](https://armadaos.dev/)</sub>
@@ -933,7 +985,7 @@ SteamOS\-like Linux distribution for ARM64 gaming handhelds<br>
 
 <a name="project-droiddeck"></a>
 
-#### DroidDeck <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture> <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
+### DroidDeck <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture> <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
 
 Runs PC games on Android with Steam, Proton and a full Linux desktop<br>
 <sub>By Droid\-Deck · [Homepage](https://droid-deck.dev/)</sub>
@@ -944,7 +996,7 @@ Runs PC games on Android with Steam, Proton and a full Linux desktop<br>
 
 <a name="project-gamehub-lite"></a>
 
-#### GameHub Lite
+### GameHub Lite
 
 Lightweight community version of GameHub for running PC games on Android with offline support<br>
 <sub>By Producdevity · [Homepage](https://github.com/Producdevity/gamehub-lite)</sub>
@@ -955,7 +1007,7 @@ Lightweight community version of GameHub for running PC games on Android with of
 
 <a name="project-gamenative"></a>
 
-#### GameNative <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture> <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
+### GameNative <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture> <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
 
 Runs PC games from Steam, Epic Games, GOG and Amazon directly on Android<br>
 <sub>By utkarshdalal · [Homepage](https://gamenative.app/)</sub>
@@ -966,7 +1018,7 @@ Runs PC games from Steam, Epic Games, GOG and Amazon directly on Android<br>
 
 <a name="project-gameplay"></a>
 
-#### Gameplay <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
+### Gameplay <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
 
 Android launcher for browsing PC game libraries and running compatible games locally with Wine or Proton<br>
 <sub>By intercontinentalmassacre · [Homepage](https://github.com/intercontinentalmassacre/Gameplay)</sub>
@@ -977,7 +1029,7 @@ Android launcher for browsing PC game libraries and running compatible games loc
 
 <a name="project-winlator"></a>
 
-#### Winlator
+### Winlator
 
 Runs Windows games and applications on Android using Wine and Box86/Box64<br>
 <sub>By brunodev85 · [Homepage](https://winlator.org/)</sub>
@@ -988,7 +1040,7 @@ Runs Windows games and applications on Android using Wine and Box86/Box64<br>
 
 <a name="project-winlator-cmod"></a>
 
-#### Winlator CMod
+### Winlator CMod
 
 Winlator fork for running Windows games and applications on Android with Wine and Box64<br>
 <sub>By coffincolors · [Homepage](https://github.com/coffincolors/winlator)</sub>
@@ -999,7 +1051,7 @@ Winlator fork for running Windows games and applications on Android with Wine an
 
 <a name="project-winlator-ludashi"></a>
 
-#### Winlator Ludashi
+### Winlator Ludashi
 
 Winlator Bionic fork for running Windows games and applications on Android with Wine, Box64 and FEXCore<br>
 <sub>By StevenMXZ · [Homepage](https://github.com/StevenMXZ/Winlator-Ludashi)</sub>
@@ -1012,11 +1064,11 @@ Winlator Bionic fork for running Windows games and applications on Android with 
 
 <a name="category-streaming"></a>
 
-### Streaming
+## Streaming
 
 <a name="project-artemis"></a>
 
-#### Artemis <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
+### Artemis <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
 
 Moonlight fork for streaming PC games from Apollo or Sunshine to Android<br>
 <sub>By ClassicOldSong · [Homepage](https://github.com/ClassicOldSong/moonlight-android)</sub>
@@ -1027,7 +1079,7 @@ Moonlight fork for streaming PC games from Apollo or Sunshine to Android<br>
 
 <a name="project-droidlink"></a>
 
-#### DroidLink
+### DroidLink
 
 Streams games from one Android device to another with low\-latency video, audio and remote controller input<br>
 <sub>By Aihoward · [Homepage](https://aihoward.github.io/DroidLink/)</sub>
@@ -1038,7 +1090,7 @@ Streams games from one Android device to another with low\-latency video, audio 
 
 <a name="project-moonlight"></a>
 
-#### Moonlight
+### Moonlight
 
 Android client for streaming PC games with Sunshine or NVIDIA GameStream<br>
 <sub>By moonlight\-stream · [Homepage](https://moonlight-stream.org/)</sub>
@@ -1049,7 +1101,7 @@ Android client for streaming PC games with Sunshine or NVIDIA GameStream<br>
 
 <a name="project-moonlight-v"></a>
 
-#### Moonlight V\+
+### Moonlight V\+
 
 Fork of the Moonlight game streaming client with customizable touch controls and per\-game streaming profiles<br>
 <sub>By qiin2333 · [Homepage](https://github.com/qiin2333/moonlight-vplus)</sub>
@@ -1060,7 +1112,7 @@ Fork of the Moonlight game streaming client with customizable touch controls and
 
 <a name="project-pxplay"></a>
 
-#### PXPlay <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
+### PXPlay <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
 
 Remote Play client for PS4 and PS5\. The standalone APK requires an Android license key\.<br>
 <sub>By streamingdv · [Homepage](https://streamingdv.com/)</sub>
@@ -1071,7 +1123,7 @@ Remote Play client for PS4 and PS5\. The standalone APK requires an Android lice
 
 <a name="project-steam-link"></a>
 
-#### Steam Link
+### Steam Link
 
 Streams games from a computer running Steam to an Android device<br>
 <sub>By Valve · [Homepage](https://store.steampowered.com/remoteplay)</sub>
@@ -1084,11 +1136,11 @@ Streams games from a computer running Steam to an Android device<br>
 
 <a name="category-tools"></a>
 
-### Tools
+## Tools - General
 
 <a name="project-amaze-file-manager"></a>
 
-#### Amaze File Manager
+### Amaze File Manager
 
 Manages local and network files and extracts compressed archives<br>
 <sub>By TeamAmaze · [Homepage](https://teamamaze.xyz/)</sub>
@@ -1099,7 +1151,7 @@ Manages local and network files and extracts compressed archives<br>
 
 <a name="project-andro-nsz"></a>
 
-#### Andro-NSZ
+### Andro-NSZ
 
 Unpacks compressed Nintendo Switch NSZ and XCZ files into NSP and XCI files<br>
 <sub>By Fast\-and\-Pythonic · [Homepage](https://github.com/Fast-and-Pythonic/Andro-NSZ-unpacker)</sub>
@@ -1110,7 +1162,7 @@ Unpacks compressed Nintendo Switch NSZ and XCZ files into NSP and XCI files<br>
 
 <a name="project-armbat"></a>
 
-#### Armbat
+### Armbat
 
 Runs 32\-bit ARM Android games on 64\-bit\-only devices without root<br>
 <sub>By dima\-xd · [Homepage](https://armbat.dev/)</sub>
@@ -1119,42 +1171,9 @@ Runs 32\-bit ARM Android games on 64\-bit\-only devices without root<br>
 |---|:---:|:---:|:---:|:---:|
 | main | Toolkit, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22dev.armbat%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fdima-xd%2Farmbat%22%2C%22author%22%3A%22dima-xd%22%2C%22name%22%3A%22Armbat%22%2C%22categories%22%3A%5B%22Tools%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22fallbackToOlderReleases%5C%22%3Afalse%2C%5C%22verifyLatestTag%5C%22%3Atrue%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%5Ev%28.%2B%29%24%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%241%5C%22%2C%5C%22about%5C%22%3A%5C%22Runs%2032-bit%20ARM%20Android%20games%20on%2064-bit-only%20devices%20without%20root%5C%22%7D%22%7D) | `0.3.0` | [![VirusTotal 0/68, analyzed 2026\-12\-27 UTC, armbat\-0\.3\.0\-10\.apk](https://img.shields.io/badge/0%2F68-brightgreen?label=27%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/76aff76d10aad8f5ad1570c9754599a71e25b58a384da9919c9cda22df79eb01) |
 
-<a name="project-aynramscript"></a>
-
-#### AynRamScript <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
-
-Memory management script for AYN and Retroid handhelds that helps prevent games from closing during loading screens<br>
-<sub>By asa07\-salihg · [Homepage](https://github.com/asa07-salihg/AynRamScript)</sub>
-
-| Channel | Packs | Obtainium | Version | VirusTotal |
-|---|:---:|:---:|:---:|:---:|
-| main <picture><img src="assets/icons/track-only.svg" width="18" height="18" align="absmiddle" alt="Track only" title="Release notifications only. No installation."></picture> | Toolkit, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22aynramscript%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fasa07-salihg%2FAynRamScript%22%2C%22author%22%3A%22asa07-salihg%22%2C%22name%22%3A%22AynRamScript%22%2C%22categories%22%3A%5B%22Tools%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22verifyLatestTag%5C%22%3Atrue%2C%5C%22apkFilterRegEx%5C%22%3A%5C%22%5EAynRamScript-auto%5C%5C%5C%5C.zip%24%5C%22%2C%5C%22about%5C%22%3A%5C%22Memory%20management%20script%20for%20AYN%20and%20Retroid%20handhelds%20that%20helps%20prevent%20games%20from%20closing%20during%20loading%20screens%5C%22%2C%5C%22trackOnly%5C%22%3Atrue%7D%22%7D) | `10.0` | [![VirusTotal 0/65, analyzed 2026\-12\-28 UTC, AynRamScript\-auto\.zip](https://img.shields.io/badge/0%2F65-brightgreen?label=28%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/ba5c0f6ecf49625bb9b6f60902b1b4568151601aa2f715230f489d02b72ddbac) |
-
-<a name="project-bettersuspend"></a>
-
-#### BetterSuspend <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
-
-Puts the AYN Thor into deep sleep when the lid closes while keeping the current game suspended<br>
-<sub>By acrylicus · [Homepage](https://github.com/acrylicus/BetterSuspend)</sub>
-
-| Channel | Packs | Obtainium | Version | VirusTotal |
-|---|:---:|:---:|:---:|:---:|
-| main | Toolkit, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22io.github.acrylicus.bettersuspend%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Facrylicus%2FBetterSuspend%22%2C%22author%22%3A%22acrylicus%22%2C%22name%22%3A%22BetterSuspend%22%2C%22categories%22%3A%5B%22Tools%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22fallbackToOlderReleases%5C%22%3Afalse%2C%5C%22verifyLatestTag%5C%22%3Atrue%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%5Ev%28.%2B%29%24%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%241%5C%22%2C%5C%22about%5C%22%3A%5C%22Puts%20the%20AYN%20Thor%20into%20deep%20sleep%20when%20the%20lid%20closes%20while%20keeping%20the%20current%20game%20suspended%5C%22%7D%22%7D) | `1.0.8` | [![VirusTotal 0/66, analyzed 2026\-12\-21 UTC, BetterSuspend\-1\.0\.8\.apk](https://img.shields.io/badge/0%2F66-brightgreen?label=21%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/c149f6b4924bcabec3564f81fdd2ce9fccc832bb9af814c1ee20ec52bd673977) |
-
-<a name="project-bifrost"></a>
-
-#### Bifrost <picture><img src="assets/icons/archived.svg" width="18" height="18" align="absmiddle" alt="Archived" title="Discontinued. Downloads are still available."></picture> <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture> <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
-
-Controls stick LEDs on the AYN Thor, Odin 2 Portal Pro, Retroid Pocket Mini V2 and Pocket 5<br>
-<sub>By Pollux\-MoonBench · [Homepage](https://github.com/Pollux-MoonBench/Bifrost)</sub>
-
-| Channel | Packs | Obtainium | Version | VirusTotal |
-|---|:---:|:---:|:---:|:---:|
-| main | Toolkit, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.moonbench.bifrost%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FPollux-MoonBench%2FBifrost%22%2C%22author%22%3A%22Pollux-MoonBench%22%2C%22name%22%3A%22Bifrost%22%2C%22categories%22%3A%5B%22Tools%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22fallbackToOlderReleases%5C%22%3Afalse%2C%5C%22verifyLatestTag%5C%22%3Atrue%2C%5C%22about%5C%22%3A%5C%22Controls%20stick%20LEDs%20on%20the%20AYN%20Thor%2C%20Odin%202%20Portal%20Pro%2C%20Retroid%20Pocket%20Mini%20V2%20and%20Pocket%205%5C%22%7D%22%7D) | `1.3.1` | [![VirusTotal 0/65, analyzed 2026\-09\-01 UTC, bifrost\-1\.3\.1\.apk](https://img.shields.io/badge/0%2F65-brightgreen?label=01%20Sep%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/01734989eec369a0b7a1c8885f88308c96f1242fd7bd50c8f025f5dba7d906cd) |
-
 <a name="project-chdroid"></a>
 
-#### CHDroid
+### CHDroid
 
 Converts disc images to CHD and extracts, repacks and verifies CHD files<br>
 <sub>By Ottavio97 · [Homepage](https://github.com/Ottavio97/CHDroid)</sub>
@@ -1165,7 +1184,7 @@ Converts disc images to CHD and extracts, repacks and verifies CHD files<br>
 
 <a name="project-cia-nds-decryptor"></a>
 
-#### CIA/NDS Decryptor
+### CIA/NDS Decryptor
 
 Decrypts user\-owned Nintendo 3DS, DS, DSi and Wii U dumps for emulators<br>
 <sub>By SomeComputerGuy · [Homepage](https://github.com/SomeComputerGuy/cia3dsnds-android)</sub>
@@ -1176,7 +1195,7 @@ Decrypts user\-owned Nintendo 3DS, DS, DSi and Wii U dumps for emulators<br>
 
 <a name="project-clustertune"></a>
 
-#### ClusterTune <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
+### ClusterTune <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
 
 Applies per\-game CPU and GPU frequency limits on AYN and Retroid handhelds and rooted Android devices<br>
 <sub>By AurelioB · [Homepage](https://github.com/AurelioB/ClusterTune)</sub>
@@ -1187,18 +1206,18 @@ Applies per\-game CPU and GPU frequency limits on AYN and Retroid handhelds and 
 
 <a name="project-driver-driver"></a>
 
-#### Driver Driver
+### Driver Driver
 
 Driver Driver by Chosen Man Studio downloads Turnip drivers and records which builds work for each game\. Releases \- https\://github\.com/chosen\-man/driver\-driver/releases APK license \- https\://github\.com/chosen\-man/driver\-driver/blob/main/LICENSE<br>
 <sub>By Chosen Man Studio · [Homepage](https://chosenman.studio/driver-driver/)</sub>
 
 | Channel | Packs | Obtainium | Version | VirusTotal |
 |---|:---:|:---:|:---:|:---:|
-| main | Toolkit, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.ubercharged.driverdriver%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fchosen-man%2Fdriver-driver%22%2C%22author%22%3A%22Chosen%20Man%20Studio%22%2C%22name%22%3A%22Driver%20Driver%22%2C%22categories%22%3A%5B%22Tools%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22fallbackToOlderReleases%5C%22%3Afalse%2C%5C%22verifyLatestTag%5C%22%3Atrue%2C%5C%22apkFilterRegEx%5C%22%3A%5C%22%5EDriver-Driver-v%5B0-9.%5D%2B%5C%5C%5C%5C.apk%24%5C%22%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%5Ev%28.%2B%29%24%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%241%5C%22%2C%5C%22about%5C%22%3A%5C%22Driver%20Driver%20by%20Chosen%20Man%20Studio%20downloads%20Turnip%20drivers%20and%20records%20which%20builds%20work%20for%20each%20game.%5C%5CnReleases%20-%20https%3A%2F%2Fgithub.com%2Fchosen-man%2Fdriver-driver%2Freleases%5C%5CnAPK%20license%20-%20https%3A%2F%2Fgithub.com%2Fchosen-man%2Fdriver-driver%2Fblob%2Fmain%2FLICENSE%5C%22%7D%22%7D) | `0.9.4` | - |
+| main | Toolkit, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.ubercharged.driverdriver%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fchosen-man%2Fdriver-driver%22%2C%22author%22%3A%22Chosen%20Man%20Studio%22%2C%22name%22%3A%22Driver%20Driver%22%2C%22categories%22%3A%5B%22Tools%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22fallbackToOlderReleases%5C%22%3Afalse%2C%5C%22verifyLatestTag%5C%22%3Atrue%2C%5C%22apkFilterRegEx%5C%22%3A%5C%22%5EDriver-Driver-v%5B0-9.%5D%2B%5C%5C%5C%5C.apk%24%5C%22%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%5Ev%28.%2B%29%24%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%241%5C%22%2C%5C%22about%5C%22%3A%5C%22Driver%20Driver%20by%20Chosen%20Man%20Studio%20downloads%20Turnip%20drivers%20and%20records%20which%20builds%20work%20for%20each%20game.%5C%5CnReleases%20-%20https%3A%2F%2Fgithub.com%2Fchosen-man%2Fdriver-driver%2Freleases%5C%5CnAPK%20license%20-%20https%3A%2F%2Fgithub.com%2Fchosen-man%2Fdriver-driver%2Fblob%2Fmain%2FLICENSE%5C%22%7D%22%7D) | `0.9.4` | [![VirusTotal 0/68, analyzed 2026\-12\-30 UTC, Driver\-Driver\-v0\.9\.4\.apk](https://img.shields.io/badge/0%2F68-brightgreen?label=30%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/171c5fc957ccdcc9fc05706e6d1715d8f876f7b5f201acd00df4ea164b001f8d) |
 
 <a name="project-emuready-lite"></a>
 
-#### EmuReady Lite
+### EmuReady Lite
 
 Browses game compatibility reports for handhelds and PCs and syncs your EmuReady watchlist<br>
 <sub>By Producdevity · [Homepage](https://www.emuready.com/)</sub>
@@ -1209,7 +1228,7 @@ Browses game compatibility reports for handhelds and PCs and syncs your EmuReady
 
 <a name="project-game-twin"></a>
 
-#### Game Twin <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture> <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
+### Game Twin <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture> <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
 
 Keeps guides, maps, checklists and achievements together for each game, with second\-screen support<br>
 <sub>By alpha\-minus · [Homepage](https://game-twin.app/)</sub>
@@ -1218,20 +1237,9 @@ Keeps guides, maps, checklists and achievements together for each game, with sec
 |---|:---:|:---:|:---:|:---:|
 | main | Standard, Toolkit, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.twinlore.app%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Falpha-minus%2Fgame-twin%22%2C%22author%22%3A%22alpha-minus%22%2C%22name%22%3A%22Game%20Twin%22%2C%22categories%22%3A%5B%22Tools%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22fallbackToOlderReleases%5C%22%3Afalse%2C%5C%22verifyLatestTag%5C%22%3Atrue%2C%5C%22about%5C%22%3A%5C%22Keeps%20guides%2C%20maps%2C%20checklists%20and%20achievements%20together%20for%20each%20game%2C%20with%20second-screen%20support%5C%22%7D%22%7D) | `1.3.0` | [![VirusTotal 0/67, analyzed 2026\-11\-14 UTC, gametwin\_1\-3\-0\.apk](https://img.shields.io/badge/0%2F67-brightgreen?label=14%20Nov%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/ab200ac5608a8a0d0c80de646b797feecd98ee102dc2e58918d85328aa2c4e50) |
 
-<a name="project-heimdall"></a>
-
-#### Heimdall <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture> <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
-
-Shows game guides, touch controls and hardware stats on the AYN Thor's lower screen<br>
-<sub>By mastercook777 · [Homepage](https://github.com/mastercook777/Heimdall-AYN-Thor-Assistant)</sub>
-
-| Channel | Packs | Obtainium | Version | VirusTotal |
-|---|:---:|:---:|:---:|:---:|
-| main | Toolkit, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.mastercook777.heimdall%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fmastercook777%2FHeimdall-AYN-Thor-Assistant%22%2C%22author%22%3A%22mastercook777%22%2C%22name%22%3A%22Heimdall%22%2C%22categories%22%3A%5B%22Tools%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22includePrereleases%5C%22%3Atrue%2C%5C%22fallbackToOlderReleases%5C%22%3Afalse%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%5Ev%28.%2B%29%24%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%241%5C%22%2C%5C%22about%5C%22%3A%5C%22Shows%20game%20guides%2C%20touch%20controls%20and%20hardware%20stats%20on%20the%20AYN%20Thor%27s%20lower%20screen%5C%22%7D%22%7D) | <span title="0.6.0-alpha.1">`0.6.0-a…ha.1`</span> | [![VirusTotal 0/68, analyzed 2026\-12\-23 UTC, heimdall\-v0\.6\.0\-alpha\.1\.apk](https://img.shields.io/badge/0%2F68-brightgreen?label=23%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/df21d98c702cf985f8892fcfd4d57dc066443b56aa6d4a1c9d2cfd5c33a056e5) |
-
 <a name="project-homie"></a>
 
-#### Homie <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture> <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
+### Homie <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture> <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
 
 Provides a shared pause menu for Android games and emulators with screenshots, playtime and achievements<br>
 <sub>By VictorRedondo · [Homepage](https://vredondo.com/homie/)</sub>
@@ -1242,7 +1250,7 @@ Provides a shared pause menu for Android games and emulators with screenshots, p
 
 <a name="project-key-mapper"></a>
 
-#### Key Mapper
+### Key Mapper
 
 Remaps buttons and creates shortcuts and macros for gamepads, keyboards and Android devices<br>
 <sub>By keymapperorg · [Homepage](https://keymapper.app/)</sub>
@@ -1253,7 +1261,7 @@ Remaps buttons and creates shortcuts and macros for gamepads, keyboards and Andr
 
 <a name="project-localsend"></a>
 
-#### LocalSend
+### LocalSend
 
 Transfers files and text between devices on the same local network<br>
 <sub>By localsend · [Homepage](https://localsend.org/)</sub>
@@ -1264,7 +1272,7 @@ Transfers files and text between devices on the same local network<br>
 
 <a name="project-lsfg-4-android"></a>
 
-#### LSFG 4 Android
+### LSFG 4 Android
 
 Generates extra frames for Android games using your own copy of Lossless Scaling<br>
 <sub>By snoozeGG · [Homepage](https://github.com/snoozeGG/LSFG4-Android)</sub>
@@ -1275,7 +1283,7 @@ Generates extra frames for Android games using your own copy of Lossless Scaling
 
 <a name="project-mimir"></a>
 
-#### Mimir
+### Mimir
 
 Organizes, converts and compresses ROM collections<br>
 <sub>By ItsRetroPup · [Homepage](https://github.com/ItsRetroPup/Mimir)</sub>
@@ -1284,20 +1292,9 @@ Organizes, converts and compresses ROM collections<br>
 |---|:---:|:---:|:---:|:---:|
 | main | Standard, Toolkit, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22pup.app.mimir%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FItsRetroPup%2FMimir%22%2C%22author%22%3A%22ItsRetroPup%22%2C%22name%22%3A%22Mimir%22%2C%22categories%22%3A%5B%22Tools%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22fallbackToOlderReleases%5C%22%3Afalse%2C%5C%22verifyLatestTag%5C%22%3Atrue%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%5Ev%28.%2B%29%24%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%241%5C%22%2C%5C%22about%5C%22%3A%5C%22Organizes%2C%20converts%20and%20compresses%20ROM%20collections%5C%22%7D%22%7D) | `1.4.1` | [![VirusTotal 0/66, analyzed 2026\-12\-09 UTC, Mimir\.v1\.4\.1\.apk](https://img.shields.io/badge/0%2F66-brightgreen?label=09%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/d3b26549ef11440bfb432944e1fe065e7ede2428bb27a434d59e20758be942cf) |
 
-<a name="project-mjolnir"></a>
-
-#### Mjolnir <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
-
-Routes Home button presses to launch apps on one or both screens of the AYN Thor<br>
-<sub>By blacksheepmvp · [Homepage](https://github.com/blacksheepmvp/mjolnir)</sub>
-
-| Channel | Packs | Obtainium | Version | VirusTotal |
-|---|:---:|:---:|:---:|:---:|
-| main | Toolkit, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22xyz.blacksheep.mjolnir%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fblacksheepmvp%2Fmjolnir%22%2C%22author%22%3A%22blacksheepmvp%22%2C%22name%22%3A%22Mjolnir%22%2C%22categories%22%3A%5B%22Tools%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22fallbackToOlderReleases%5C%22%3Afalse%2C%5C%22verifyLatestTag%5C%22%3Atrue%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%5Ev%28.%2B%3F%29%28%3F%3A-hotfix%29%3F%24%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%241%5C%22%2C%5C%22about%5C%22%3A%5C%22Routes%20Home%20button%20presses%20to%20launch%20apps%20on%20one%20or%20both%20screens%20of%20the%20AYN%20Thor%5C%22%7D%22%7D) | `0.2.7a` | [![VirusTotal 0/66, analyzed 2026\-09\-16 UTC, Mjolnir\-v0\.2\.7a\-hotfix\.apk](https://img.shields.io/badge/0%2F66-brightgreen?label=16%20Sep%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/0e30ac7c93a911ea334c7c574764f80709ae0fdc347541231c59e251a645e24e) |
-
 <a name="project-muos-observer"></a>
 
-#### muos-observer
+### muos-observer
 
 Self\-hosted server that tracks playtime and battery drain on muOS handhelds<br>
 <sub>By websanya · [Homepage](https://websanya.github.io/muos-observer/)</sub>
@@ -1306,31 +1303,9 @@ Self\-hosted server that tracks playtime and battery drain on muOS handhelds<br>
 |---|:---:|:---:|:---:|:---:|
 | main <picture><img src="assets/icons/track-only.svg" width="18" height="18" align="absmiddle" alt="Track only" title="Release notifications only. No installation."></picture> | Toolkit, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22muos-observer%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fwebsanya%2Fmuos-observer%22%2C%22author%22%3A%22websanya%22%2C%22name%22%3A%22muos-observer%22%2C%22categories%22%3A%5B%22Tools%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22%5Emuos-observer-linux-amd64%5C%5C%5C%5C.tar%5C%5C%5C%5C.gz%24%5C%22%2C%5C%22about%5C%22%3A%5C%22Self-hosted%20server%20that%20tracks%20playtime%20and%20battery%20drain%20on%20muOS%20handhelds%5C%22%2C%5C%22trackOnly%5C%22%3Atrue%7D%22%7D) | `v1.5.1` | [![VirusTotal 0/63, analyzed 2026\-12\-29 UTC, muos\-observer\-linux\-amd64\.tar\.gz](https://img.shields.io/badge/0%2F63-brightgreen?label=29%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/6fdee60da2642ecb7c1fb25618bbfcc1e82175252f9b429f3cadfb90eba53333) |
 
-<a name="project-nova-display-calibration"></a>
-
-#### Nova Display Calibration <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
-
-Applies measured SDR color profiles on compatible Retroid Pocket Nova displays<br>
-<sub>By pippopapera · [Homepage](https://github.com/pippopapera/nova-display-calibration)</sub>
-
-| Channel | Packs | Obtainium | Version | VirusTotal |
-|---|:---:|:---:|:---:|:---:|
-| main | Toolkit, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22local.nova.diagnostic%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fpippopapera%2Fnova-display-calibration%22%2C%22author%22%3A%22pippopapera%22%2C%22name%22%3A%22Nova%20Display%20Calibration%22%2C%22categories%22%3A%5B%22Tools%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22fallbackToOlderReleases%5C%22%3Afalse%2C%5C%22verifyLatestTag%5C%22%3Atrue%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%5Ev%28.%2B%29%24%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%241%5C%22%2C%5C%22about%5C%22%3A%5C%22Applies%20measured%20SDR%20color%20profiles%20on%20compatible%20Retroid%20Pocket%20Nova%20displays%5C%22%7D%22%7D) | `1.0.2` | [![VirusTotal 0/63, analyzed 2026\-10\-14 UTC, Nova\-Display\-Calibration\-1\.0\.2\.apk](https://img.shields.io/badge/0%2F63-brightgreen?label=14%20Oct%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/09d586715ca923654bd27b4115c885281656fc546a15716a4a2b811bb29c4755) |
-
-<a name="project-o2p-tweaks"></a>
-
-#### O2P Tweaks <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
-
-Adjusts speaker equalization, volume and display density on the AYN Odin 2 Portal<br>
-<sub>By FeralAI · [Homepage](https://github.com/FeralAI/o2ptweaks.app)</sub>
-
-| Channel | Packs | Obtainium | Version | VirusTotal |
-|---|:---:|:---:|:---:|:---:|
-| main | Toolkit, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.feralai.o2ptweaks%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FFeralAI%2Fo2ptweaks.app%22%2C%22author%22%3A%22FeralAI%22%2C%22name%22%3A%22O2P%20Tweaks%22%2C%22categories%22%3A%5B%22Tools%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22fallbackToOlderReleases%5C%22%3Afalse%2C%5C%22verifyLatestTag%5C%22%3Atrue%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%5Ev%28.%2B%29%24%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%241%5C%22%2C%5C%22about%5C%22%3A%5C%22Adjusts%20speaker%20equalization%2C%20volume%20and%20display%20density%20on%20the%20AYN%20Odin%202%20Portal%5C%22%7D%22%7D) | `0.3` | [![VirusTotal 0/65, analyzed 2026\-10\-25 UTC, O2P\_Tweaks\_0\.3\.apk](https://img.shields.io/badge/0%2F65-brightgreen?label=25%20Oct%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/de21dd58e945a33468cccf80511f229a02f2e49740901ac122b29fedc12befa0) |
-
 <a name="project-obtainium"></a>
 
-#### Obtainium
+### Obtainium
 
 Installs and updates Android apps directly from their release sources<br>
 <sub>By ImranR98 · [Homepage](https://obtainium.imranr.dev/)</sub>
@@ -1339,20 +1314,9 @@ Installs and updates Android apps directly from their release sources<br>
 |---|:---:|:---:|:---:|:---:|
 | main | Standard, Toolkit, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22dev.imranr.obtainium%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FImranR98%2FObtainium%22%2C%22author%22%3A%22ImranR98%22%2C%22name%22%3A%22Obtainium%22%2C%22categories%22%3A%5B%22Tools%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22fallbackToOlderReleases%5C%22%3Afalse%2C%5C%22verifyLatestTag%5C%22%3Atrue%2C%5C%22apkFilterRegEx%5C%22%3A%5C%22%5Eapp-%28%3F%21.%2Afdroid%29.%2Arelease%5C%5C%5C%5C.apk%24%5C%22%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%5Ev%28.%2B%29%24%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%241%5C%22%2C%5C%22about%5C%22%3A%5C%22Installs%20and%20updates%20Android%20apps%20directly%20from%20their%20release%20sources%5C%22%7D%22%7D) | `1.7.6` | [![VirusTotal 0/68, analyzed 2026\-12\-25 UTC, app\-arm64\-v8a\-release\.apk](https://img.shields.io/badge/0%2F68-brightgreen?label=25%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/0e15ab30650e7b6ef9166e2b81cc09251009fb2430b8544c9d78fdd4819c9010) |
 
-<a name="project-odintools"></a>
-
-#### OdinTools <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
-
-Customizes controls, performance profiles, fan modes and display saturation on the AYN Odin 2<br>
-<sub>By langerhans · [Homepage](https://github.com/langerhans/OdinTools)</sub>
-
-| Channel | Packs | Obtainium | Version | VirusTotal |
-|---|:---:|:---:|:---:|:---:|
-| main | Toolkit, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22de.langerhans.odintools%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Flangerhans%2FOdinTools%22%2C%22author%22%3A%22langerhans%22%2C%22name%22%3A%22OdinTools%22%2C%22categories%22%3A%5B%22Tools%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22fallbackToOlderReleases%5C%22%3Afalse%2C%5C%22verifyLatestTag%5C%22%3Atrue%2C%5C%22about%5C%22%3A%5C%22Customizes%20controls%2C%20performance%20profiles%2C%20fan%20modes%20and%20display%20saturation%20on%20the%20AYN%20Odin%202%5C%22%7D%22%7D) | `1.3.1` | [![VirusTotal 0/65, analyzed 2026\-11\-16 UTC, OdinTools\-1\.3\.1\.apk](https://img.shields.io/badge/0%2F65-brightgreen?label=16%20Nov%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/e1052dbab39bb941a8e08ec1cb56aae9b27b0d3c1a6485ef9f953f9f61844621) |
-
 <a name="project-pixel-guide"></a>
 
-#### Pixel Guide
+### Pixel Guide
 
 Saves game walkthroughs, maps and manuals for offline reading and annotation<br>
 <sub>By rexmont · [Homepage](https://pixelguide.app/)</sub>
@@ -1361,53 +1325,9 @@ Saves game walkthroughs, maps and manuals for offline reading and annotation<br>
 |---|:---:|:---:|:---:|:---:|
 | main | Toolkit, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22app.nanostack.pixelguide%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Frexmont%2FPixel-Guide-Android%22%2C%22author%22%3A%22rexmont%22%2C%22name%22%3A%22Pixel%20Guide%22%2C%22categories%22%3A%5B%22Tools%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22fallbackToOlderReleases%5C%22%3Afalse%2C%5C%22verifyLatestTag%5C%22%3Atrue%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%5Ev%28.%2B%29%24%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%241%5C%22%2C%5C%22about%5C%22%3A%5C%22Saves%20game%20walkthroughs%2C%20maps%20and%20manuals%20for%20offline%20reading%20and%20annotation%5C%22%7D%22%7D) | `2.0.3` | [![VirusTotal 0/67, analyzed 2026\-12\-24 UTC, app\-universal\-release\.apk](https://img.shields.io/badge/0%2F67-brightgreen?label=24%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/74707e1971b06eafdaf6daaee87edd7a4a68d8ecbc01b541bf1dc561ebde65b6) |
 
-<a name="project-pixel-navigator"></a>
-
-#### Pixel Navigator <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
-
-Shows live maps and tracks the player's position in supported emulated games on a second screen<br>
-<sub>By ChimeraGaming · [Homepage](https://github.com/ChimeraGaming/PixelNavigator)</sub>
-
-| Channel | Packs | Obtainium | Version | VirusTotal |
-|---|:---:|:---:|:---:|:---:|
-| main | Toolkit, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.chimeragaming.pixelnavigator%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FChimeraGaming%2FPixelNavigator%22%2C%22author%22%3A%22ChimeraGaming%22%2C%22name%22%3A%22Pixel%20Navigator%22%2C%22categories%22%3A%5B%22Tools%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22fallbackToOlderReleases%5C%22%3Afalse%2C%5C%22verifyLatestTag%5C%22%3Atrue%2C%5C%22apkFilterRegEx%5C%22%3A%5C%22%5C%5C%5C%5C.apk%24%5C%22%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%5B0-9%5D%2B%28%3F%3A%5C%5C%5C%5C.%5B0-9%5D%2B%29%2B%5C%22%2C%5C%22releaseTitleAsVersion%5C%22%3Atrue%2C%5C%22about%5C%22%3A%5C%22Shows%20live%20maps%20and%20tracks%20the%20player%27s%20position%20in%20supported%20emulated%20games%20on%20a%20second%20screen%5C%22%7D%22%7D) | `6.0` | [![VirusTotal 0/66, analyzed 2026\-12\-24 UTC, PixelNavigator\_6\.0\_OpenSource\.apk](https://img.shields.io/badge/0%2F66-brightgreen?label=24%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/067811c9b9c41ac8939dd72c6af9fdf6b04264a5c90d611e5d0ee3815e274c8f) |
-
-<a name="project-pocket-bolts"></a>
-
-#### Pocket Bolts <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture> <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
-
-Sets up RetroArch and standalone emulators on AYANEO and KONKR handhelds<br>
-<sub>By BruhMeh · [Homepage](https://github.com/BruhMeh/pocket-bolts)</sub>
-
-| Channel | Packs | Obtainium | Version | VirusTotal |
-|---|:---:|:---:|:---:|:---:|
-| main | Toolkit, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.brumeh.pocketbolts%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FBruhMeh%2Fpocket-bolts%22%2C%22author%22%3A%22BruhMeh%22%2C%22name%22%3A%22Pocket%20Bolts%22%2C%22categories%22%3A%5B%22Tools%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22fallbackToOlderReleases%5C%22%3Afalse%2C%5C%22verifyLatestTag%5C%22%3Atrue%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%5Ev%28.%2B%29%24%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%241%5C%22%2C%5C%22about%5C%22%3A%5C%22Sets%20up%20RetroArch%20and%20standalone%20emulators%20on%20AYANEO%20and%20KONKR%20handhelds%5C%22%7D%22%7D) | `0.9.11` | [![VirusTotal 0/54, analyzed 2026\-12\-26 UTC, PocketBolts\-0\.9\.11\.apk](https://img.shields.io/badge/0%2F54-brightgreen?label=26%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/3303e62bc812ccd9ae5f00d4ee4af49f34e9125580080c69ee4933cfdc216d74) |
-
-<a name="project-pocket-nuts"></a>
-
-#### Pocket Nuts <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture> <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
-
-Manages performance, fan speed and charging limits on AYANEO and KONKR handhelds<br>
-<sub>By BruhMeh · [Homepage](https://github.com/BruhMeh/pocket-nuts)</sub>
-
-| Channel | Packs | Obtainium | Version | VirusTotal |
-|---|:---:|:---:|:---:|:---:|
-| main | Toolkit, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.brumeh.pocketnuts%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FBruhMeh%2Fpocket-nuts%22%2C%22author%22%3A%22BruhMeh%22%2C%22name%22%3A%22Pocket%20Nuts%22%2C%22categories%22%3A%5B%22Tools%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22fallbackToOlderReleases%5C%22%3Afalse%2C%5C%22verifyLatestTag%5C%22%3Atrue%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%5Ev%28.%2B%29%24%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%241%5C%22%2C%5C%22about%5C%22%3A%5C%22Manages%20performance%2C%20fan%20speed%20and%20charging%20limits%20on%20AYANEO%20and%20KONKR%20handhelds%5C%22%7D%22%7D) | `0.9.14` | [![VirusTotal 0/68, analyzed 2026\-12\-25 UTC, PocketNuts\-0\.9\.14\-release\.apk](https://img.shields.io/badge/0%2F68-brightgreen?label=25%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/eb6594cb03d97d785c96dc8fc9745f5e2cbe54516e45b6eaa346a63ca2838cba) |
-
-<a name="project-pocket-tweak"></a>
-
-#### Pocket\_Tweak <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture> <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
-
-Controls display brightness, stick lighting, charging and audio settings on Retroid handhelds<br>
-<sub>By annoanon2 · [Homepage](https://annoanon2.github.io/Pocket_Tweak/)</sub>
-
-| Channel | Packs | Obtainium | Version | VirusTotal |
-|---|:---:|:---:|:---:|:---:|
-| main | Toolkit, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22dev.nova.deck%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fannoanon2%2FPocket_Tweak%22%2C%22author%22%3A%22annoanon2%22%2C%22name%22%3A%22Pocket_Tweak%22%2C%22categories%22%3A%5B%22Tools%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22fallbackToOlderReleases%5C%22%3Afalse%2C%5C%22verifyLatestTag%5C%22%3Atrue%2C%5C%22apkFilterRegEx%5C%22%3A%5C%22%5EPocket_Tweak-.%2A%5C%5C%5C%5C.apk%24%5C%22%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%5Ev%28.%2B%29%24%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%241%5C%22%2C%5C%22about%5C%22%3A%5C%22Controls%20display%20brightness%2C%20stick%20lighting%2C%20charging%20and%20audio%20settings%20on%20Retroid%20handhelds%5C%22%7D%22%7D) | `1.2.1` | - |
-
 <a name="project-pulse"></a>
 
-#### PULSE <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture> <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
+### PULSE <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture> <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
 
 Tunes CPU and GPU limits and monitors performance on AYN and Retroid handhelds, with experimental support for the AYANEO Pocket FIT Elite<br>
 <sub>By keiretrogaming · [Homepage](https://github.com/keiretrogaming/pulse)</sub>
@@ -1418,18 +1338,18 @@ Tunes CPU and GPU limits and monitors performance on AYN and Retroid handhelds, 
 
 <a name="project-retro-tracks"></a>
 
-#### Retro Tracks
+### Retro Tracks
 
 Finds and plays music from your own retro games and organizes it by console, game and playlist<br>
 <sub>By retrotracks · [Homepage](https://github.com/retrotracks/retro-tracks)</sub>
 
 | Channel | Packs | Obtainium | Version | VirusTotal |
 |---|:---:|:---:|:---:|:---:|
-| main | Toolkit, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22app.retrotracks%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fretrotracks%2Fretro-tracks%22%2C%22author%22%3A%22retrotracks%22%2C%22name%22%3A%22Retro%20Tracks%22%2C%22categories%22%3A%5B%22Tools%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22fallbackToOlderReleases%5C%22%3Afalse%2C%5C%22verifyLatestTag%5C%22%3Atrue%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%5Ev%28.%2B%29%24%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%241%5C%22%2C%5C%22about%5C%22%3A%5C%22Finds%20and%20plays%20music%20from%20your%20own%20retro%20games%20and%20organizes%20it%20by%20console%2C%20game%20and%20playlist%5C%22%7D%22%7D) | `0.8.3` | - |
+| main | Toolkit, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22app.retrotracks%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fretrotracks%2Fretro-tracks%22%2C%22author%22%3A%22retrotracks%22%2C%22name%22%3A%22Retro%20Tracks%22%2C%22categories%22%3A%5B%22Tools%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22fallbackToOlderReleases%5C%22%3Afalse%2C%5C%22verifyLatestTag%5C%22%3Atrue%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%5Ev%28.%2B%29%24%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%241%5C%22%2C%5C%22about%5C%22%3A%5C%22Finds%20and%20plays%20music%20from%20your%20own%20retro%20games%20and%20organizes%20it%20by%20console%2C%20game%20and%20playlist%5C%22%7D%22%7D) | `0.8.3` | [![VirusTotal 0/68, analyzed 2026\-12\-30 UTC, RetroTracks\-0\.8\.3\.apk](https://img.shields.io/badge/0%2F68-brightgreen?label=30%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/0c1b41a1a92c03714c4427995e05327eb11af95a3c24c86c2558d37fd1a14874) |
 
 <a name="project-retroshelf"></a>
 
-#### retroshelf
+### retroshelf
 
 Tracks play time in Android games and emulators and syncs sessions to your retroshelf collection<br>
 <sub>By retroshelf\-org · [Homepage](https://www.retroshelf.org/help/plugins/android)</sub>
@@ -1440,7 +1360,7 @@ Tracks play time in Android games and emulators and syncs sessions to your retro
 
 <a name="project-sleepmanager"></a>
 
-#### SleepManager <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
+### SleepManager <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
 
 Manages wireless connections, background apps and save synchronization when Android devices sleep and wake<br>
 <sub>By Baggio94 · [Homepage](https://baggio94.github.io/SleepManager/)</sub>
@@ -1451,7 +1371,7 @@ Manages wireless connections, background apps and save synchronization when Andr
 
 <a name="project-sorted"></a>
 
-#### Sorted
+### Sorted
 
 File manager for Android handhelds with controller support, save syncing, CHD conversion and emulator update tracking<br>
 <sub>By Shigarui · [Homepage](https://sorted.shigarui.com/)</sub>
@@ -1462,7 +1382,7 @@ File manager for Android handhelds with controller support, save syncing, CHD co
 
 <a name="project-syncthing-fork"></a>
 
-#### Syncthing-Fork
+### Syncthing-Fork
 
 Syncs files and folders directly between Android and other devices using Syncthing<br>
 <sub>By researchxxl · [Homepage](https://github.com/researchxxl/syncthing-android)</sub>
@@ -1471,9 +1391,149 @@ Syncs files and folders directly between Android and other devices using Syncthi
 |---|:---:|:---:|:---:|:---:|
 | main | Standard, Toolkit, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.github.catfriend1.syncthingfork%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fresearchxxl%2Fsyncthing-android%22%2C%22author%22%3A%22researchxxl%22%2C%22name%22%3A%22Syncthing-Fork%22%2C%22categories%22%3A%5B%22Tools%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22fallbackToOlderReleases%5C%22%3Afalse%2C%5C%22verifyLatestTag%5C%22%3Atrue%2C%5C%22apkFilterRegEx%5C%22%3A%5C%22%5Ecom%5C%5C%5C%5C.github%5C%5C%5C%5C.catfriend1%5C%5C%5C%5C.syncthingfork_release_.%2A%5C%5C%5C%5C.apk%24%5C%22%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%5Ev%28.%2B%29%24%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%241%5C%22%2C%5C%22about%5C%22%3A%5C%22Syncs%20files%20and%20folders%20directly%20between%20Android%20and%20other%20devices%20using%20Syncthing%5C%22%7D%22%7D) | `2.2.0.2` | [![VirusTotal 0/67, analyzed 2026\-12\-24 UTC, com\.github\.catfriend1\.syncthingfork\_release\_v2\.2\.0\.2\.apk](https://img.shields.io/badge/0%2F67-brightgreen?label=24%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/259881bc8fde7f378e97f5b5c37e3d89ad4b3cc2c0a0d06d79644c300b0898be) |
 
+<a name="project-tshop"></a>
+
+### tShop <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
+
+Curated store for homebrew games, emulators and utilities on Android handhelds<br>
+<sub>By tshop\-app · [Homepage](https://tshop.dev/)</sub>
+
+| Channel | Packs | Obtainium | Version | VirusTotal |
+|---|:---:|:---:|:---:|:---:|
+| main | Toolkit, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22dev.anais.tshop%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Ftshop-app%2Ftshop%22%2C%22author%22%3A%22tshop-app%22%2C%22name%22%3A%22tShop%22%2C%22categories%22%3A%5B%22Tools%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22fallbackToOlderReleases%5C%22%3Atrue%2C%5C%22verifyLatestTag%5C%22%3Atrue%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%5Ev%28.%2B%29%24%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%241%5C%22%2C%5C%22about%5C%22%3A%5C%22Curated%20store%20for%20homebrew%20games%2C%20emulators%20and%20utilities%20on%20Android%20handhelds%5C%22%7D%22%7D) | `0.6.1` | [![VirusTotal 0/68, analyzed 2026\-12\-25 UTC, tshop\-v0\.6\.1\.apk](https://img.shields.io/badge/0%2F68-brightgreen?label=25%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/8cf1b13d117eb62528442660e3d0a6f64f4ecba34eba38e35161a317b401df8a) |
+
+<a name="project-xefm-pocket"></a>
+
+### XeFM Pocket <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
+
+Dual\-pane file manager with gamepad controls, archive browsing and SFTP support<br>
+<sub>By crftwr · [Homepage](https://crftwr.github.io/xefm/)</sub>
+
+| Channel | Packs | Obtainium | Version | VirusTotal |
+|---|:---:|:---:|:---:|:---:|
+| main | Toolkit, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22dev.xefm.pocket%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fcrftwr%2Fxefm%22%2C%22author%22%3A%22crftwr%22%2C%22name%22%3A%22XeFM%20Pocket%22%2C%22categories%22%3A%5B%22Tools%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22fallbackToOlderReleases%5C%22%3Afalse%2C%5C%22verifyLatestTag%5C%22%3Atrue%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%5Ev%28.%2B%29%24%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%241%5C%22%2C%5C%22about%5C%22%3A%5C%22Dual-pane%20file%20manager%20with%20gamepad%20controls%2C%20archive%20browsing%20and%20SFTP%20support%5C%22%7D%22%7D) | `1.21.0` | [![VirusTotal 0/68, analyzed 2026\-12\-29 UTC, XeFM\-1\.21\.0\-android\.apk](https://img.shields.io/badge/0%2F68-brightgreen?label=29%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/e1d6ea040aed39c080d9e3e1a030f1b05670719ee61a49a12c1587ad24352536) |
+
+## Tools - AYANEO
+
+<a name="project-pocket-bolts"></a>
+
+### Pocket Bolts <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture> <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
+
+Sets up RetroArch and standalone emulators on AYANEO and KONKR handhelds<br>
+<sub>By BruhMeh · [Homepage](https://github.com/BruhMeh/pocket-bolts)</sub>
+
+| Channel | Packs | Obtainium | Version | VirusTotal |
+|---|:---:|:---:|:---:|:---:|
+| main | Toolkit, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.brumeh.pocketbolts%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FBruhMeh%2Fpocket-bolts%22%2C%22author%22%3A%22BruhMeh%22%2C%22name%22%3A%22Pocket%20Bolts%22%2C%22categories%22%3A%5B%22Tools%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22fallbackToOlderReleases%5C%22%3Afalse%2C%5C%22verifyLatestTag%5C%22%3Atrue%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%5Ev%28.%2B%29%24%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%241%5C%22%2C%5C%22about%5C%22%3A%5C%22Sets%20up%20RetroArch%20and%20standalone%20emulators%20on%20AYANEO%20and%20KONKR%20handhelds%5C%22%7D%22%7D) | `0.9.12` | - |
+
+<a name="project-pocket-nuts"></a>
+
+### Pocket Nuts <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture> <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
+
+Manages performance, fan speed and charging limits on AYANEO and KONKR handhelds<br>
+<sub>By BruhMeh · [Homepage](https://github.com/BruhMeh/pocket-nuts)</sub>
+
+| Channel | Packs | Obtainium | Version | VirusTotal |
+|---|:---:|:---:|:---:|:---:|
+| main | Toolkit, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.brumeh.pocketnuts%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FBruhMeh%2Fpocket-nuts%22%2C%22author%22%3A%22BruhMeh%22%2C%22name%22%3A%22Pocket%20Nuts%22%2C%22categories%22%3A%5B%22Tools%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22fallbackToOlderReleases%5C%22%3Afalse%2C%5C%22verifyLatestTag%5C%22%3Atrue%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%5Ev%28.%2B%29%24%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%241%5C%22%2C%5C%22about%5C%22%3A%5C%22Manages%20performance%2C%20fan%20speed%20and%20charging%20limits%20on%20AYANEO%20and%20KONKR%20handhelds%5C%22%7D%22%7D) | `0.9.15` | - |
+
+## Tools - AYN
+
+<a name="project-aynramscript"></a>
+
+### AynRamScript <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
+
+Memory management script for AYN and Retroid handhelds that helps prevent games from closing during loading screens<br>
+<sub>By asa07\-salihg · [Homepage](https://github.com/asa07-salihg/AynRamScript)</sub>
+
+| Channel | Packs | Obtainium | Version | VirusTotal |
+|---|:---:|:---:|:---:|:---:|
+| main <picture><img src="assets/icons/track-only.svg" width="18" height="18" align="absmiddle" alt="Track only" title="Release notifications only. No installation."></picture> | Toolkit, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22aynramscript%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fasa07-salihg%2FAynRamScript%22%2C%22author%22%3A%22asa07-salihg%22%2C%22name%22%3A%22AynRamScript%22%2C%22categories%22%3A%5B%22Tools%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22verifyLatestTag%5C%22%3Atrue%2C%5C%22apkFilterRegEx%5C%22%3A%5C%22%5EAynRamScript-auto%5C%5C%5C%5C.zip%24%5C%22%2C%5C%22about%5C%22%3A%5C%22Memory%20management%20script%20for%20AYN%20and%20Retroid%20handhelds%20that%20helps%20prevent%20games%20from%20closing%20during%20loading%20screens%5C%22%2C%5C%22trackOnly%5C%22%3Atrue%7D%22%7D) | `10.0` | [![VirusTotal 0/65, analyzed 2026\-12\-28 UTC, AynRamScript\-auto\.zip](https://img.shields.io/badge/0%2F65-brightgreen?label=28%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/ba5c0f6ecf49625bb9b6f60902b1b4568151601aa2f715230f489d02b72ddbac) |
+
+## Tools - AYN Odin
+
+<a name="project-o2p-tweaks"></a>
+
+### O2P Tweaks <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
+
+Adjusts speaker equalization, volume and display density on the AYN Odin 2 Portal<br>
+<sub>By FeralAI · [Homepage](https://github.com/FeralAI/o2ptweaks.app)</sub>
+
+| Channel | Packs | Obtainium | Version | VirusTotal |
+|---|:---:|:---:|:---:|:---:|
+| main | Toolkit, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.feralai.o2ptweaks%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FFeralAI%2Fo2ptweaks.app%22%2C%22author%22%3A%22FeralAI%22%2C%22name%22%3A%22O2P%20Tweaks%22%2C%22categories%22%3A%5B%22Tools%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22fallbackToOlderReleases%5C%22%3Afalse%2C%5C%22verifyLatestTag%5C%22%3Atrue%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%5Ev%28.%2B%29%24%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%241%5C%22%2C%5C%22about%5C%22%3A%5C%22Adjusts%20speaker%20equalization%2C%20volume%20and%20display%20density%20on%20the%20AYN%20Odin%202%20Portal%5C%22%7D%22%7D) | `0.3` | [![VirusTotal 0/65, analyzed 2026\-10\-25 UTC, O2P\_Tweaks\_0\.3\.apk](https://img.shields.io/badge/0%2F65-brightgreen?label=25%20Oct%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/de21dd58e945a33468cccf80511f229a02f2e49740901ac122b29fedc12befa0) |
+
+<a name="project-odintools"></a>
+
+### OdinTools <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
+
+Customizes controls, performance profiles, fan modes and display saturation on the AYN Odin 2<br>
+<sub>By langerhans · [Homepage](https://github.com/langerhans/OdinTools)</sub>
+
+| Channel | Packs | Obtainium | Version | VirusTotal |
+|---|:---:|:---:|:---:|:---:|
+| main | Toolkit, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22de.langerhans.odintools%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Flangerhans%2FOdinTools%22%2C%22author%22%3A%22langerhans%22%2C%22name%22%3A%22OdinTools%22%2C%22categories%22%3A%5B%22Tools%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22fallbackToOlderReleases%5C%22%3Afalse%2C%5C%22verifyLatestTag%5C%22%3Atrue%2C%5C%22about%5C%22%3A%5C%22Customizes%20controls%2C%20performance%20profiles%2C%20fan%20modes%20and%20display%20saturation%20on%20the%20AYN%20Odin%202%5C%22%7D%22%7D) | `1.3.1` | [![VirusTotal 0/65, analyzed 2026\-11\-16 UTC, OdinTools\-1\.3\.1\.apk](https://img.shields.io/badge/0%2F65-brightgreen?label=16%20Nov%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/e1052dbab39bb941a8e08ec1cb56aae9b27b0d3c1a6485ef9f953f9f61844621) |
+
+## Tools - AYN Thor
+
+<a name="project-bettersuspend"></a>
+
+### BetterSuspend <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
+
+Puts the AYN Thor into deep sleep when the lid closes while keeping the current game suspended<br>
+<sub>By acrylicus · [Homepage](https://github.com/acrylicus/BetterSuspend)</sub>
+
+| Channel | Packs | Obtainium | Version | VirusTotal |
+|---|:---:|:---:|:---:|:---:|
+| main | Toolkit, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22io.github.acrylicus.bettersuspend%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Facrylicus%2FBetterSuspend%22%2C%22author%22%3A%22acrylicus%22%2C%22name%22%3A%22BetterSuspend%22%2C%22categories%22%3A%5B%22Tools%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22fallbackToOlderReleases%5C%22%3Afalse%2C%5C%22verifyLatestTag%5C%22%3Atrue%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%5Ev%28.%2B%29%24%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%241%5C%22%2C%5C%22about%5C%22%3A%5C%22Puts%20the%20AYN%20Thor%20into%20deep%20sleep%20when%20the%20lid%20closes%20while%20keeping%20the%20current%20game%20suspended%5C%22%7D%22%7D) | `1.0.8` | [![VirusTotal 0/66, analyzed 2026\-12\-21 UTC, BetterSuspend\-1\.0\.8\.apk](https://img.shields.io/badge/0%2F66-brightgreen?label=21%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/c149f6b4924bcabec3564f81fdd2ce9fccc832bb9af814c1ee20ec52bd673977) |
+
+<a name="project-bifrost"></a>
+
+### Bifrost <picture><img src="assets/icons/archived.svg" width="18" height="18" align="absmiddle" alt="Archived" title="Discontinued. Downloads are still available."></picture> <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture> <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
+
+Controls stick LEDs on the AYN Thor, Odin 2 Portal Pro, Retroid Pocket Mini V2 and Pocket 5<br>
+<sub>By Pollux\-MoonBench · [Homepage](https://github.com/Pollux-MoonBench/Bifrost)</sub>
+
+| Channel | Packs | Obtainium | Version | VirusTotal |
+|---|:---:|:---:|:---:|:---:|
+| main | Toolkit, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.moonbench.bifrost%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FPollux-MoonBench%2FBifrost%22%2C%22author%22%3A%22Pollux-MoonBench%22%2C%22name%22%3A%22Bifrost%22%2C%22categories%22%3A%5B%22Tools%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22fallbackToOlderReleases%5C%22%3Afalse%2C%5C%22verifyLatestTag%5C%22%3Atrue%2C%5C%22about%5C%22%3A%5C%22Controls%20stick%20LEDs%20on%20the%20AYN%20Thor%2C%20Odin%202%20Portal%20Pro%2C%20Retroid%20Pocket%20Mini%20V2%20and%20Pocket%205%5C%22%7D%22%7D) | `1.3.1` | [![VirusTotal 0/65, analyzed 2026\-09\-01 UTC, bifrost\-1\.3\.1\.apk](https://img.shields.io/badge/0%2F65-brightgreen?label=01%20Sep%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/01734989eec369a0b7a1c8885f88308c96f1242fd7bd50c8f025f5dba7d906cd) |
+
+<a name="project-heimdall"></a>
+
+### Heimdall <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture> <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
+
+Shows game guides, touch controls and hardware stats on the AYN Thor's lower screen<br>
+<sub>By mastercook777 · [Homepage](https://github.com/mastercook777/Heimdall-AYN-Thor-Assistant)</sub>
+
+| Channel | Packs | Obtainium | Version | VirusTotal |
+|---|:---:|:---:|:---:|:---:|
+| main | Toolkit, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.mastercook777.heimdall%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fmastercook777%2FHeimdall-AYN-Thor-Assistant%22%2C%22author%22%3A%22mastercook777%22%2C%22name%22%3A%22Heimdall%22%2C%22categories%22%3A%5B%22Tools%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22includePrereleases%5C%22%3Atrue%2C%5C%22fallbackToOlderReleases%5C%22%3Afalse%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%5Ev%28.%2B%29%24%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%241%5C%22%2C%5C%22about%5C%22%3A%5C%22Shows%20game%20guides%2C%20touch%20controls%20and%20hardware%20stats%20on%20the%20AYN%20Thor%27s%20lower%20screen%5C%22%7D%22%7D) | <span title="0.6.0-alpha.1">`0.6.0-a…ha.1`</span> | [![VirusTotal 0/68, analyzed 2026\-12\-23 UTC, heimdall\-v0\.6\.0\-alpha\.1\.apk](https://img.shields.io/badge/0%2F68-brightgreen?label=23%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/df21d98c702cf985f8892fcfd4d57dc066443b56aa6d4a1c9d2cfd5c33a056e5) |
+
+<a name="project-mjolnir"></a>
+
+### Mjolnir <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
+
+Routes Home button presses to launch apps on one or both screens of the AYN Thor<br>
+<sub>By blacksheepmvp · [Homepage](https://github.com/blacksheepmvp/mjolnir)</sub>
+
+| Channel | Packs | Obtainium | Version | VirusTotal |
+|---|:---:|:---:|:---:|:---:|
+| main | Toolkit, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22xyz.blacksheep.mjolnir%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fblacksheepmvp%2Fmjolnir%22%2C%22author%22%3A%22blacksheepmvp%22%2C%22name%22%3A%22Mjolnir%22%2C%22categories%22%3A%5B%22Tools%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22fallbackToOlderReleases%5C%22%3Afalse%2C%5C%22verifyLatestTag%5C%22%3Atrue%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%5Ev%28.%2B%3F%29%28%3F%3A-hotfix%29%3F%24%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%241%5C%22%2C%5C%22about%5C%22%3A%5C%22Routes%20Home%20button%20presses%20to%20launch%20apps%20on%20one%20or%20both%20screens%20of%20the%20AYN%20Thor%5C%22%7D%22%7D) | `0.2.7a` | [![VirusTotal 0/66, analyzed 2026\-09\-16 UTC, Mjolnir\-v0\.2\.7a\-hotfix\.apk](https://img.shields.io/badge/0%2F66-brightgreen?label=16%20Sep%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/0e30ac7c93a911ea334c7c574764f80709ae0fdc347541231c59e251a645e24e) |
+
+<a name="project-pixel-navigator"></a>
+
+### Pixel Navigator <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
+
+Shows live maps and tracks the player's position in supported emulated games on a second screen<br>
+<sub>By ChimeraGaming · [Homepage](https://github.com/ChimeraGaming/PixelNavigator)</sub>
+
+| Channel | Packs | Obtainium | Version | VirusTotal |
+|---|:---:|:---:|:---:|:---:|
+| main | Toolkit, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.chimeragaming.pixelnavigator%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FChimeraGaming%2FPixelNavigator%22%2C%22author%22%3A%22ChimeraGaming%22%2C%22name%22%3A%22Pixel%20Navigator%22%2C%22categories%22%3A%5B%22Tools%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22fallbackToOlderReleases%5C%22%3Afalse%2C%5C%22verifyLatestTag%5C%22%3Atrue%2C%5C%22apkFilterRegEx%5C%22%3A%5C%22%5C%5C%5C%5C.apk%24%5C%22%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%5B0-9%5D%2B%28%3F%3A%5C%5C%5C%5C.%5B0-9%5D%2B%29%2B%5C%22%2C%5C%22releaseTitleAsVersion%5C%22%3Atrue%2C%5C%22about%5C%22%3A%5C%22Shows%20live%20maps%20and%20tracks%20the%20player%27s%20position%20in%20supported%20emulated%20games%20on%20a%20second%20screen%5C%22%7D%22%7D) | `6.0` | [![VirusTotal 0/66, analyzed 2026\-12\-24 UTC, PixelNavigator\_6\.0\_OpenSource\.apk](https://img.shields.io/badge/0%2F66-brightgreen?label=24%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/067811c9b9c41ac8939dd72c6af9fdf6b04264a5c90d611e5d0ee3815e274c8f) |
+
 <a name="project-thor-back-button-hero"></a>
 
-#### Thor Back Button Hero <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture> <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
+### Thor Back Button Hero <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture> <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
 
 Maps the AYN Thor's Back button and button combinations to shortcuts for switching apps and swapping screens<br>
 <sub>By denissteinhorst · [Homepage](https://github.com/denissteinhorst/thor-back-button-hero)</sub>
@@ -1484,7 +1544,7 @@ Maps the AYN Thor's Back button and button combinations to shortcuts for switchi
 
 <a name="project-thor-command-panel"></a>
 
-#### Thor Command Panel <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture> <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
+### Thor Command Panel <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture> <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
 
 Replaces the AYN Thor's dual\-screen assistant with a customizable panel for display controls, volume and game capture<br>
 <sub>By BrianJr03 · [Homepage](https://github.com/BrianJr03/command-panel)</sub>
@@ -1495,7 +1555,7 @@ Replaces the AYN Thor's dual\-screen assistant with a customizable panel for dis
 
 <a name="project-thor-guard"></a>
 
-#### Thor Guard <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture> <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
+### Thor Guard <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture> <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
 
 Manages memory across both AYN Thor screens, limits CPU frequency and adjusts speaker audio<br>
 <sub>By iReported504 · [Homepage](https://github.com/iReported504/ayn-thor-guard)</sub>
@@ -1506,7 +1566,7 @@ Manages memory across both AYN Thor screens, limits CPU frequency and adjusts sp
 
 <a name="project-thor-rescreen"></a>
 
-#### Thor Rescreen <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture> <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
+### Thor Rescreen <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture> <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
 
 Adjusts color and gamma on both AYN Thor screens and enables 120 Hz on the bottom screen<br>
 <sub>By DarkLucario · [Homepage](https://github.com/DarkLucario/Thor-Rescreen)</sub>
@@ -1517,7 +1577,7 @@ Adjusts color and gamma on both AYN Thor screens and enables 120 Hz on the botto
 
 <a name="project-thor-speedrun-splits"></a>
 
-#### Thor Speedrun Splits <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
+### Thor Speedrun Splits <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
 
 Times speedruns and tracks splits on the second screen of the AYN Thor and Retroid Pocket Duo<br>
 <sub>By JonJon2005 · [Homepage](https://github.com/JonJon2005/Thor-SpeedrunSplits)</sub>
@@ -1528,7 +1588,7 @@ Times speedruns and tracks splits on the second screen of the AYN Thor and Retro
 
 <a name="project-thor-tuner"></a>
 
-#### Thor Tuner <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture> <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
+### Thor Tuner <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture> <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
 
 Tunes CPU and GPU clocks, refresh rate and fan speed per game and shows live stats on the AYN Thor's bottom screen<br>
 <sub>By CamdenDk · [Homepage](https://github.com/CamdenDk/thor-tuner)</sub>
@@ -1539,7 +1599,7 @@ Tunes CPU and GPU clocks, refresh rate and fan speed per game and shows live sta
 
 <a name="project-thor-volume-link"></a>
 
-#### Thor Volume Link <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
+### Thor Volume Link <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
 
 Controls the volume of either or both AYN Thor screens with the hardware volume buttons<br>
 <sub>By pth2000 · [Homepage](https://github.com/pth2000/ThorVolumeLink)</sub>
@@ -1550,7 +1610,7 @@ Controls the volume of either or both AYN Thor screens with the hardware volume 
 
 <a name="project-thortune"></a>
 
-#### ThorTune <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture> <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
+### ThorTune <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture> <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
 
 Controls JamesDSP audio processing and screen saturation on the AYN Thor from either display<br>
 <sub>By androosio · [Homepage](https://github.com/androosio/thortune)</sub>
@@ -1559,20 +1619,9 @@ Controls JamesDSP audio processing and screen saturation on the AYN Thor from ei
 |---|:---:|:---:|:---:|:---:|
 | main | Toolkit, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.androosio.thortune%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fandroosio%2Fthortune%22%2C%22author%22%3A%22androosio%22%2C%22name%22%3A%22ThorTune%22%2C%22categories%22%3A%5B%22Tools%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22fallbackToOlderReleases%5C%22%3Afalse%2C%5C%22verifyLatestTag%5C%22%3Atrue%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%5Ev%28.%2B%29%24%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%241%5C%22%2C%5C%22about%5C%22%3A%5C%22Controls%20JamesDSP%20audio%20processing%20and%20screen%20saturation%20on%20the%20AYN%20Thor%20from%20either%20display%5C%22%7D%22%7D) | `1.1.2` | [![VirusTotal 0/66, analyzed 2026\-12\-06 UTC, ThorTune\_1\.1\.2\_release\.apk](https://img.shields.io/badge/0%2F66-brightgreen?label=06%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/45203125739c350f7a34e37c75de93652564d74883dd93bdb29dd8869e056a3a) |
 
-<a name="project-tshop"></a>
-
-#### tShop <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
-
-Curated store for homebrew games, emulators and utilities on Android handhelds<br>
-<sub>By tshop\-app · [Homepage](https://tshop.dev/)</sub>
-
-| Channel | Packs | Obtainium | Version | VirusTotal |
-|---|:---:|:---:|:---:|:---:|
-| main | Toolkit, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22dev.anais.tshop%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Ftshop-app%2Ftshop%22%2C%22author%22%3A%22tshop-app%22%2C%22name%22%3A%22tShop%22%2C%22categories%22%3A%5B%22Tools%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22fallbackToOlderReleases%5C%22%3Atrue%2C%5C%22verifyLatestTag%5C%22%3Atrue%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%5Ev%28.%2B%29%24%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%241%5C%22%2C%5C%22about%5C%22%3A%5C%22Curated%20store%20for%20homebrew%20games%2C%20emulators%20and%20utilities%20on%20Android%20handhelds%5C%22%7D%22%7D) | `0.6.1` | [![VirusTotal 0/68, analyzed 2026\-12\-25 UTC, tshop\-v0\.6\.1\.apk](https://img.shields.io/badge/0%2F68-brightgreen?label=25%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/8cf1b13d117eb62528442660e3d0a6f64f4ecba34eba38e35161a317b401df8a) |
-
 <a name="project-voimathor"></a>
 
-#### Voimathor <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture> <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
+### Voimathor <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture> <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
 
 Controls power, cooling and sleep from the bottom screen of the AYN Thor<br>
 <sub>By azijnwater · [Homepage](https://github.com/azijnwater/Voimathor)</sub>
@@ -1583,7 +1632,7 @@ Controls power, cooling and sleep from the bottom screen of the AYN Thor<br>
 
 <a name="project-wayfinder"></a>
 
-#### Wayfinder <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture> <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
+### Wayfinder <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture> <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
 
 Moves apps between the AYN Thor's screens and customizes controller buttons for each game<br>
 <sub>By Thor\-Wayfinder · [Homepage](https://github.com/Thor-Wayfinder/thor-wayfinder)</sub>
@@ -1592,26 +1641,41 @@ Moves apps between the AYN Thor's screens and customizes controller buttons for 
 |---|:---:|:---:|:---:|:---:|
 | main | Toolkit, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22app.wayfinder%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FThor-Wayfinder%2Fthor-wayfinder%22%2C%22author%22%3A%22Thor-Wayfinder%22%2C%22name%22%3A%22Wayfinder%22%2C%22categories%22%3A%5B%22Tools%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22fallbackToOlderReleases%5C%22%3Afalse%2C%5C%22verifyLatestTag%5C%22%3Atrue%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%5Ev%28.%2B%29%24%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%241%5C%22%2C%5C%22about%5C%22%3A%5C%22Moves%20apps%20between%20the%20AYN%20Thor%27s%20screens%20and%20customizes%20controller%20buttons%20for%20each%20game%5C%22%7D%22%7D) | `1.5.1` | [![VirusTotal 0/67, analyzed 2026\-12\-20 UTC, wayfinder\-1\.5\.1\.apk](https://img.shields.io/badge/0%2F67-brightgreen?label=20%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/bcd3b8d4825b1192d521547b77c8b29d1d02d8f1ca93349d5b215a6b99441910) |
 
-<a name="project-xefm-pocket"></a>
+## Tools - Retroid
 
-#### XeFM Pocket <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
+<a name="project-pocket-tweak"></a>
 
-Dual\-pane file manager with gamepad controls, archive browsing and SFTP support<br>
-<sub>By crftwr · [Homepage](https://crftwr.github.io/xefm/)</sub>
+### Pocket\_Tweak <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture> <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
+
+Controls display brightness, stick lighting, charging and audio settings on Retroid handhelds<br>
+<sub>By annoanon2 · [Homepage](https://annoanon2.github.io/Pocket_Tweak/)</sub>
 
 | Channel | Packs | Obtainium | Version | VirusTotal |
 |---|:---:|:---:|:---:|:---:|
-| main | Toolkit, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22dev.xefm.pocket%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fcrftwr%2Fxefm%22%2C%22author%22%3A%22crftwr%22%2C%22name%22%3A%22XeFM%20Pocket%22%2C%22categories%22%3A%5B%22Tools%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22fallbackToOlderReleases%5C%22%3Afalse%2C%5C%22verifyLatestTag%5C%22%3Atrue%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%5Ev%28.%2B%29%24%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%241%5C%22%2C%5C%22about%5C%22%3A%5C%22Dual-pane%20file%20manager%20with%20gamepad%20controls%2C%20archive%20browsing%20and%20SFTP%20support%5C%22%7D%22%7D) | `1.21.0` | [![VirusTotal 0/68, analyzed 2026\-12\-29 UTC, XeFM\-1\.21\.0\-android\.apk](https://img.shields.io/badge/0%2F68-brightgreen?label=29%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/e1d6ea040aed39c080d9e3e1a030f1b05670719ee61a49a12c1587ad24352536) |
+| main | Toolkit, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22dev.nova.deck%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fannoanon2%2FPocket_Tweak%22%2C%22author%22%3A%22annoanon2%22%2C%22name%22%3A%22Pocket_Tweak%22%2C%22categories%22%3A%5B%22Tools%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22fallbackToOlderReleases%5C%22%3Afalse%2C%5C%22verifyLatestTag%5C%22%3Atrue%2C%5C%22apkFilterRegEx%5C%22%3A%5C%22%5EPocket_Tweak-.%2A%5C%5C%5C%5C.apk%24%5C%22%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%5Ev%28.%2B%29%24%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%241%5C%22%2C%5C%22about%5C%22%3A%5C%22Controls%20display%20brightness%2C%20stick%20lighting%2C%20charging%20and%20audio%20settings%20on%20Retroid%20handhelds%5C%22%7D%22%7D) | `1.2.1` | [![VirusTotal 1/65, analyzed 2026\-12\-30 UTC, Pocket\_Tweak\-1\.2\.1\.apk](https://img.shields.io/badge/1%2F65-orange?label=30%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/b65d706b2be48de9702dd5fbc87570c6cef9b6b737cb216ef7f5a9c9e8b55280) |
+
+## Tools - Retroid Pocket Nova
+
+<a name="project-nova-display-calibration"></a>
+
+### Nova Display Calibration <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
+
+Applies measured SDR color profiles on compatible Retroid Pocket Nova displays<br>
+<sub>By pippopapera · [Homepage](https://github.com/pippopapera/nova-display-calibration)</sub>
+
+| Channel | Packs | Obtainium | Version | VirusTotal |
+|---|:---:|:---:|:---:|:---:|
+| main | Toolkit, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22local.nova.diagnostic%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fpippopapera%2Fnova-display-calibration%22%2C%22author%22%3A%22pippopapera%22%2C%22name%22%3A%22Nova%20Display%20Calibration%22%2C%22categories%22%3A%5B%22Tools%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22fallbackToOlderReleases%5C%22%3Afalse%2C%5C%22verifyLatestTag%5C%22%3Atrue%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%5Ev%28.%2B%29%24%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%241%5C%22%2C%5C%22about%5C%22%3A%5C%22Applies%20measured%20SDR%20color%20profiles%20on%20compatible%20Retroid%20Pocket%20Nova%20displays%5C%22%7D%22%7D) | `1.0.2` | [![VirusTotal 0/63, analyzed 2026\-10\-14 UTC, Nova\-Display\-Calibration\-1\.0\.2\.apk](https://img.shields.io/badge/0%2F63-brightgreen?label=14%20Oct%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/09d586715ca923654bd27b4115c885281656fc546a15716a4a2b811bb29c4755) |
 
 [↑ Back to catalog](#catalog-top)
 
 <a name="category-drivers"></a>
 
-### Drivers
+## Drivers - Qualcomm Adreno
 
 <a name="project-adreno-tools-drivers"></a>
 
-#### Adreno-Tools-Drivers
+### Adreno-Tools-Drivers
 
 Mesa Turnip Vulkan drivers for Qualcomm Adreno GPUs in Android emulators<br>
 <sub>By StevenMXZ · [Homepage](https://github.com/StevenMXZ/Adreno-Tools-Drivers)</sub>
@@ -1626,51 +1690,18 @@ Mesa Turnip Vulkan drivers for Qualcomm Adreno GPUs in Android emulators<br>
 
 <a name="project-banners-turnip"></a>
 
-#### Banners-Turnip
+### Banners-Turnip
 
 Automated Mesa Turnip Vulkan driver builds for Qualcomm Adreno GPUs<br>
 <sub>By The412Banner · [Homepage](https://github.com/The412Banner/Banners-Turnip)</sub>
 
 | Channel | Packs | Obtainium | Version | VirusTotal |
 |---|:---:|:---:|:---:|:---:|
-| main <picture><img src="assets/icons/track-only.svg" width="18" height="18" align="absmiddle" alt="Track only" title="Release notifications only. No installation."></picture> | Toolkit, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22banners-turnip%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FThe412Banner%2FBanners-Turnip%22%2C%22author%22%3A%22The412Banner%22%2C%22name%22%3A%22Banners-Turnip%22%2C%22categories%22%3A%5B%22Drivers%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22filterReleaseTitlesByRegEx%5C%22%3A%5C%22%5ETurnip%20v%5B0-9%5D%5C%22%2C%5C%22apkFilterRegEx%5C%22%3A%5C%22%5ETurnip-v%5B0-9.%5D%2B-%5B0-9%5D%2B%28%3F%3A-r%5B0-9%5D%2B%29%3F%5C%5C%5C%5C.zip%24%5C%22%2C%5C%22about%5C%22%3A%5C%22Automated%20Mesa%20Turnip%20Vulkan%20driver%20builds%20for%20Qualcomm%20Adreno%20GPUs%5C%22%2C%5C%22trackOnly%5C%22%3Atrue%7D%22%7D) | <span title="v27.0.0-20261229-r4">`v27.0.0…9-r4`</span> | - |
-
-<a name="project-fristonerr-panvk"></a>
-
-#### FristOneRR PanVK
-
-Vulkan driver for Arm Mali GPUs in Winlator and Android emulators<br>
-<sub>By FristOneRR · [Homepage](https://github.com/FristOneRR/FristOneRR-Panvk-Driver)</sub>
-
-| Channel | Packs | Obtainium | Version | VirusTotal |
-|---|:---:|:---:|:---:|:---:|
-| main <picture><img src="assets/icons/track-only.svg" width="18" height="18" align="absmiddle" alt="Track only" title="Release notifications only. No installation."></picture> | Toolkit, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22fristonerr-panvk%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FFristOneRR%2FFristOneRR-Panvk-Driver%22%2C%22author%22%3A%22FristOneRR%22%2C%22name%22%3A%22FristOneRR%20PanVK%22%2C%22categories%22%3A%5B%22Drivers%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22%5EPanVK-FristOneRR-.%2A%5C%5C%5C%5C.zip%24%5C%22%2C%5C%22about%5C%22%3A%5C%22Vulkan%20driver%20for%20Arm%20Mali%20GPUs%20in%20Winlator%20and%20Android%20emulators%5C%22%2C%5C%22trackOnly%5C%22%3Atrue%7D%22%7D) | `v4.0.1` | [![VirusTotal 0/66, analyzed 2026\-12\-24 UTC, PanVK\-FristOneRR\-v4\.0\.1\.zip](https://img.shields.io/badge/0%2F66-brightgreen?label=24%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/d047e424f2a12662e35e74d8c6c680756b6dafe163107ab9485e303be743f4a5) |
-
-<a name="project-mali-panvk"></a>
-
-#### Mali PanVK
-
-Mesa PanVK Vulkan driver for Arm Mali GPUs on stock Android<br>
-<sub>By JimVulkan · [Homepage](https://github.com/JimVulkan/mali-panvk)</sub>
-
-| Channel | Packs | Obtainium | Version | VirusTotal |
-|---|:---:|:---:|:---:|:---:|
-| main <picture><img src="assets/icons/track-only.svg" width="18" height="18" align="absmiddle" alt="Track only" title="Release notifications only. No installation."></picture> | Toolkit, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22mali-panvk%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FJimVulkan%2Fmali-panvk%22%2C%22author%22%3A%22JimVulkan%22%2C%22name%22%3A%22Mali%20PanVK%22%2C%22categories%22%3A%5B%22Drivers%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22%5Emali-panvk-%5B0-9%5D.%2A%5C%5C%5C%5C.zip%24%5C%22%2C%5C%22about%5C%22%3A%5C%22Mesa%20PanVK%20Vulkan%20driver%20for%20Arm%20Mali%20GPUs%20on%20stock%20Android%5C%22%2C%5C%22trackOnly%5C%22%3Atrue%7D%22%7D) | `v1.7.0` | [![VirusTotal 0/67, analyzed 2026\-12\-24 UTC, mali\-panvk\-27\.0\.0\-devel\-r11\.zip](https://img.shields.io/badge/0%2F67-brightgreen?label=24%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/fb2ddaa2456988e458fc39ece5ede507729c22f138477f481e185d38596b8dc3) |
-
-<a name="project-malisx2"></a>
-
-#### malisx2
-
-Vulkan driver for Arm Mali GPUs in ARMSX2 and other Android emulators<br>
-<sub>By bmdhacks · [Homepage](https://github.com/bmdhacks/malisx2)</sub>
-
-| Channel | Packs | Obtainium | Version | VirusTotal |
-|---|:---:|:---:|:---:|:---:|
-| main <picture><img src="assets/icons/track-only.svg" width="18" height="18" align="absmiddle" alt="Track only" title="Release notifications only. No installation."></picture> | Toolkit, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22malisx2%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fbmdhacks%2Fmalisx2%22%2C%22author%22%3A%22bmdhacks%22%2C%22name%22%3A%22malisx2%22%2C%22categories%22%3A%5B%22Drivers%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22%5Emalisx2-.%2A%5C%5C%5C%5C.zip%24%5C%22%2C%5C%22about%5C%22%3A%5C%22Vulkan%20driver%20for%20Arm%20Mali%20GPUs%20in%20ARMSX2%20and%20other%20Android%20emulators%5C%22%2C%5C%22trackOnly%5C%22%3Atrue%7D%22%7D) | `v0.8.1` | [![VirusTotal 0/67, analyzed 2026\-12\-25 UTC, malisx2\-0\.8\.1\-62af14b8d4\.zip](https://img.shields.io/badge/0%2F67-brightgreen?label=25%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/b06476a8e5802908bf6844b11e2687bf39176c235499b8ead5e065541f092124) |
+| main <picture><img src="assets/icons/track-only.svg" width="18" height="18" align="absmiddle" alt="Track only" title="Release notifications only. No installation."></picture> | Toolkit, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22banners-turnip%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FThe412Banner%2FBanners-Turnip%22%2C%22author%22%3A%22The412Banner%22%2C%22name%22%3A%22Banners-Turnip%22%2C%22categories%22%3A%5B%22Drivers%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22filterReleaseTitlesByRegEx%5C%22%3A%5C%22%5ETurnip%20v%5B0-9%5D%5C%22%2C%5C%22apkFilterRegEx%5C%22%3A%5C%22%5ETurnip-v%5B0-9.%5D%2B-%5B0-9%5D%2B%28%3F%3A-r%5B0-9%5D%2B%29%3F%5C%5C%5C%5C.zip%24%5C%22%2C%5C%22about%5C%22%3A%5C%22Automated%20Mesa%20Turnip%20Vulkan%20driver%20builds%20for%20Qualcomm%20Adreno%20GPUs%5C%22%2C%5C%22trackOnly%5C%22%3Atrue%7D%22%7D) | <span title="v27.0.0-20261230">`v27.0.0…1230`</span> | - |
 
 <a name="project-mesa-turnip-driver"></a>
 
-#### Mesa Turnip Driver
+### Mesa Turnip Driver
 
 Mesa Turnip Vulkan driver for Qualcomm Adreno 6xx, 7xx and 8xx GPUs\. The ZIP contains only libvulkan\_freedreno\.so for Android apps that load it directly\.<br>
 <sub>By nihui · [Homepage](https://github.com/nihui/mesa-turnip-android-driver)</sub>
@@ -1681,7 +1712,7 @@ Mesa Turnip Vulkan driver for Qualcomm Adreno 6xx, 7xx and 8xx GPUs\. The ZIP co
 
 <a name="project-mr-purple-turnip-drivers"></a>
 
-#### Mr\. Purple Turnip Drivers
+### Mr\. Purple Turnip Drivers
 
 Custom Mesa Turnip Vulkan drivers for Qualcomm Adreno GPUs<br>
 <sub>By MrPurple666 · [Homepage](https://github.com/MrPurple666/purple-turnip)</sub>
@@ -1690,9 +1721,44 @@ Custom Mesa Turnip Vulkan drivers for Qualcomm Adreno GPUs<br>
 |---|:---:|:---:|:---:|:---:|
 | main <picture><img src="assets/icons/track-only.svg" width="18" height="18" align="absmiddle" alt="Track only" title="Release notifications only. No installation."></picture> | Toolkit, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22mr-purple-turnip-drivers%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FMrPurple666%2Fpurple-turnip%22%2C%22author%22%3A%22MrPurple666%22%2C%22name%22%3A%22Mr.%20Purple%20Turnip%20Drivers%22%2C%22categories%22%3A%5B%22Drivers%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22filterReleaseTitlesByRegEx%5C%22%3A%5C%22%5Eturnip_mrpurple%5B-_%5DT%5B0-9%5D.%2A-toasted%28%3F%3A%5C%5C%5C%5C.adpkg%29%3F%24%5C%22%2C%5C%22apkFilterRegEx%5C%22%3A%5C%22%5Eturnip_mrpurple%5B-_%5DT.%2A-toasted%5C%5C%5C%5C.adpkg%5C%5C%5C%5C.zip%24%5C%22%2C%5C%22about%5C%22%3A%5C%22Custom%20Mesa%20Turnip%20Vulkan%20drivers%20for%20Qualcomm%20Adreno%20GPUs%5C%22%2C%5C%22trackOnly%5C%22%3Atrue%7D%22%7D) | <span title="vturnip_mrpurple_T31v2-toasted.adpkg">`vturnip…dpkg`</span> | [![VirusTotal 0/64, analyzed 2026\-12\-12 UTC, turnip\_mrpurple\_T31v2\-toasted\.adpkg\.zip](https://img.shields.io/badge/0%2F64-brightgreen?label=12%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/f49f0b19e69220e7bd799094cc44c60cdea7451330c9c0ed43fb802095bfd610) |
 
+## Drivers - ARM Mali
+
+<a name="project-fristonerr-panvk"></a>
+
+### FristOneRR PanVK
+
+Vulkan driver for Arm Mali GPUs in Winlator and Android emulators<br>
+<sub>By FristOneRR · [Homepage](https://github.com/FristOneRR/FristOneRR-Panvk-Driver)</sub>
+
+| Channel | Packs | Obtainium | Version | VirusTotal |
+|---|:---:|:---:|:---:|:---:|
+| main <picture><img src="assets/icons/track-only.svg" width="18" height="18" align="absmiddle" alt="Track only" title="Release notifications only. No installation."></picture> | Toolkit, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22fristonerr-panvk%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FFristOneRR%2FFristOneRR-Panvk-Driver%22%2C%22author%22%3A%22FristOneRR%22%2C%22name%22%3A%22FristOneRR%20PanVK%22%2C%22categories%22%3A%5B%22Drivers%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22%5EPanVK-FristOneRR-.%2A%5C%5C%5C%5C.zip%24%5C%22%2C%5C%22about%5C%22%3A%5C%22Vulkan%20driver%20for%20Arm%20Mali%20GPUs%20in%20Winlator%20and%20Android%20emulators%5C%22%2C%5C%22trackOnly%5C%22%3Atrue%7D%22%7D) | `v4.0.1` | [![VirusTotal 0/66, analyzed 2026\-12\-24 UTC, PanVK\-FristOneRR\-v4\.0\.1\.zip](https://img.shields.io/badge/0%2F66-brightgreen?label=24%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/d047e424f2a12662e35e74d8c6c680756b6dafe163107ab9485e303be743f4a5) |
+
+<a name="project-mali-panvk"></a>
+
+### Mali PanVK
+
+Mesa PanVK Vulkan driver for Arm Mali GPUs on stock Android<br>
+<sub>By JimVulkan · [Homepage](https://github.com/JimVulkan/mali-panvk)</sub>
+
+| Channel | Packs | Obtainium | Version | VirusTotal |
+|---|:---:|:---:|:---:|:---:|
+| main <picture><img src="assets/icons/track-only.svg" width="18" height="18" align="absmiddle" alt="Track only" title="Release notifications only. No installation."></picture> | Toolkit, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22mali-panvk%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FJimVulkan%2Fmali-panvk%22%2C%22author%22%3A%22JimVulkan%22%2C%22name%22%3A%22Mali%20PanVK%22%2C%22categories%22%3A%5B%22Drivers%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22%5Emali-panvk-%5B0-9%5D.%2A%5C%5C%5C%5C.zip%24%5C%22%2C%5C%22about%5C%22%3A%5C%22Mesa%20PanVK%20Vulkan%20driver%20for%20Arm%20Mali%20GPUs%20on%20stock%20Android%5C%22%2C%5C%22trackOnly%5C%22%3Atrue%7D%22%7D) | `v1.7.0` | [![VirusTotal 0/67, analyzed 2026\-12\-24 UTC, mali\-panvk\-27\.0\.0\-devel\-r11\.zip](https://img.shields.io/badge/0%2F67-brightgreen?label=24%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/fb2ddaa2456988e458fc39ece5ede507729c22f138477f481e185d38596b8dc3) |
+
+<a name="project-malisx2"></a>
+
+### malisx2
+
+Vulkan driver for Arm Mali GPUs in ARMSX2 and other Android emulators<br>
+<sub>By bmdhacks · [Homepage](https://github.com/bmdhacks/malisx2)</sub>
+
+| Channel | Packs | Obtainium | Version | VirusTotal |
+|---|:---:|:---:|:---:|:---:|
+| main <picture><img src="assets/icons/track-only.svg" width="18" height="18" align="absmiddle" alt="Track only" title="Release notifications only. No installation."></picture> | Toolkit, Full | [Add](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22malisx2%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fbmdhacks%2Fmalisx2%22%2C%22author%22%3A%22bmdhacks%22%2C%22name%22%3A%22malisx2%22%2C%22categories%22%3A%5B%22Drivers%22%5D%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22%5Emalisx2-.%2A%5C%5C%5C%5C.zip%24%5C%22%2C%5C%22about%5C%22%3A%5C%22Vulkan%20driver%20for%20Arm%20Mali%20GPUs%20in%20ARMSX2%20and%20other%20Android%20emulators%5C%22%2C%5C%22trackOnly%5C%22%3Atrue%7D%22%7D) | `v0.8.1` | [![VirusTotal 0/67, analyzed 2026\-12\-25 UTC, malisx2\-0\.8\.1\-62af14b8d4\.zip](https://img.shields.io/badge/0%2F67-brightgreen?label=25%20Dec%2026&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/b06476a8e5802908bf6844b11e2687bf39176c235499b8ead5e065541f092124) |
+
 <a name="project-panvk-bifrost"></a>
 
-#### PanVK Bifrost
+### PanVK Bifrost
 
 Vulkan driver for Arm Mali Bifrost GPUs on Android<br>
 <sub>By soulexit · [Homepage](https://github.com/soulexit/panvk-bifrost-soulexit)</sub>
@@ -1703,7 +1769,7 @@ Vulkan driver for Arm Mali Bifrost GPUs on Android<br>
 
 <a name="project-panvk-kbase"></a>
 
-#### PanVK Kbase
+### PanVK Kbase
 
 Mesa PanVK Vulkan driver for Arm Mali GPUs using the Android kbase kernel driver<br>
 <sub>By zenithblue\-oss · [Homepage](https://github.com/zenithblue-oss/panvk-kbase-android)</sub>
@@ -1716,11 +1782,11 @@ Mesa PanVK Vulkan driver for Arm Mali GPUs using the Android kbase kernel driver
 
 <a name="category-addons"></a>
 
-### Add-ons
+## Add-ons
 
 <a name="project-emulnk"></a>
 
-#### EmuLnk <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
+### EmuLnk <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture>
 
 Displays live emulator data on a second screen or in overlays while you play<br>
 <sub>By EmuLnk · [Homepage](https://github.com/EmuLnk/emulnk)</sub>
@@ -1731,7 +1797,7 @@ Displays live emulator data on a second screen or in overlays while you play<br>
 
 <a name="project-es-de-android-apps"></a>
 
-#### ES-DE Android Apps
+### ES-DE Android Apps
 
 Imports installed Android apps and their icons into ES\-DE<br>
 <sub>By BinaryQuantumSoul · [Homepage](https://github.com/BinaryQuantumSoul/esde_android_apps)</sub>
@@ -1742,7 +1808,7 @@ Imports installed Android apps and their icons into ES\-DE<br>
 
 <a name="project-es-de-companion"></a>
 
-#### ES-DE Companion <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture> <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
+### ES-DE Companion <picture><img src="assets/icons/dual-screen.svg" width="18" height="18" align="absmiddle" alt="Dual screen" title="Supports dual-screen devices"></picture> <picture><img src="assets/icons/firmware-root.svg" width="18" height="18" align="absmiddle" alt="Firmware root" title="Uses root access built into the firmware on supported devices"></picture>
 
 Displays artwork, videos and widgets on a second screen while browsing games in ES\-DE<br>
 <sub>By RobZombie9043 · [Homepage](https://github.com/RobZombie9043/es-de-companion)</sub>
@@ -1753,7 +1819,7 @@ Displays artwork, videos and widgets on a second screen while browsing games in 
 
 <a name="project-es-de-custom-systems"></a>
 
-#### ES-DE Custom Systems
+### ES-DE Custom Systems
 
 Custom system definitions and emulator detection rules for ES\-DE on Android\. Copy both es\_systems\.xml and es\_find\_rules\.xml to ES\-DE/custom\_systems\.<br>
 <sub>By GlazedBelmont · [Homepage](https://github.com/GlazedBelmont/es-de-android-custom-systems)</sub>
@@ -1764,7 +1830,7 @@ Custom system definitions and emulator detection rules for ES\-DE on Android\. C
 
 <a name="project-raofflineproxy"></a>
 
-#### RAOfflineProxy
+### RAOfflineProxy
 
 Queues casual RetroAchievements earned offline and submits them when the device reconnects<br>
 <sub>By misantronic · [Homepage](https://raofflineproxy.com/)</sub>
@@ -1775,7 +1841,7 @@ Queues casual RetroAchievements earned offline and submits them when the device 
 
 <a name="project-thorflow"></a>
 
-#### ThorFlow
+### ThorFlow
 
 Frame generation add\-on for Asterwake and other apps that load Lossless\.dll, tested on the AYN Thor<br>
 <sub>By demented\.framework · [Homepage](https://gitlab.com/demented.framework/thorflow)</sub>
@@ -1788,11 +1854,11 @@ Frame generation add\-on for Asterwake and other apps that load Lossless\.dll, t
 
 <a name="category-resources"></a>
 
-### Resources
+## Resources
 
 <a name="project-yet-another-obtainium-gaming-pack"></a>
 
-#### Yet Another Obtainium Gaming Pack
+### Yet Another Obtainium Gaming Pack
 
 Android gaming catalog for Obtainium with Standard, Full, and Toolkit packs\.<br>
 <sub>By UnskippableSideQuest · [Homepage](https://github.com/UnskippableSideQuest/yet-another-obtainium-gaming-pack)</sub>

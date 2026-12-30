@@ -62,13 +62,13 @@
   "alpine/main": [
     {
       "configHash": "f1ccee1ef7d53487",
-      "filename": "Alpine-test-2.0.939-Thor-Max.apk",
-      "version": "2.0.939",
-      "sha256": "f09f825b54bf4033bf51d3b560a1e5458603c9006fe68442141a9b1cd94f7860",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
-      "size": 54910258
+      "filename": "Alpine-test-2.0.949-Thor-Max.apk",
+      "version": "2.0.949",
+      "sha256": "7898d66d61de16655b8d9cf96f446e6abd1f3201edb9768ad07680ee62dd7c67",
+      "vt": "0/68",
+      "vtAnalysisDate": 1798618992,
+      "vtSavedDate": 1798627375,
+      "size": 55012658
     }
   ],
   "amaze-file-manager/main": [
@@ -110,13 +110,13 @@
   "argosy-launcher/main": [
     {
       "configHash": "d24d3fb40d21d8da",
-      "filename": "argosy-v3.15.0-arm32.apk",
-      "version": "v3.15.0",
-      "sha256": "e019596d7f7c91b075e53f42c1c219b97ca21c295c96e2ddb7ec672feb4286fa",
-      "vt": "0/63",
-      "vtAnalysisDate": 1798547768,
-      "vtSavedDate": 1798557116,
-      "size": 30450275
+      "filename": "argosy-v3.16.0-arm32.apk",
+      "version": "v3.16.0",
+      "sha256": "a046f32253028ab036ef2434e1134dde52eacb8bf311c900525b2dd71332c5b4",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 30557667
     }
   ],
   "armada/main": [
@@ -278,13 +278,13 @@
   "banners-turnip/main": [
     {
       "configHash": "378c5acdd182ab22",
-      "filename": "Turnip-v27.0.0-20261229-r4.zip",
-      "version": "v27.0.0-20261229-r4",
-      "sha256": "49954cd2bf62c2117dae1dde07dc4ec626abb9d6a81394eab18a02e085d06659",
+      "filename": "Turnip-v27.0.0-20261230.zip",
+      "version": "v27.0.0-20261230",
+      "sha256": "37396e8444c929e1337425c8149a398284be2ffeb1f63780d285be85cce12c6f",
       "vt": null,
       "vtAnalysisDate": null,
       "vtSavedDate": null,
-      "size": 2643541
+      "size": 2643301
     }
   ],
   "bettersuspend/main": [
@@ -485,9 +485,9 @@
       "filename": "Driver-Driver-v0.9.4.apk",
       "version": "0.9.4",
       "sha256": "171c5fc957ccdcc9fc05706e6d1715d8f876f7b5f201acd00df4ea164b001f8d",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/68",
+      "vtAnalysisDate": 1798601773,
+      "vtSavedDate": 1798627567,
       "size": 4122675
     }
   ],
@@ -569,9 +569,9 @@
       "filename": "Eden-Android-276b9eff70-standard.apk",
       "version": "1798585052.276b9eff70",
       "sha256": "a1256f173e75099545eb7d54d28ab4b7191d25304b09e60aa7261ba3921cc3b4",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/59",
+      "vtAnalysisDate": 1798601585,
+      "vtSavedDate": 1798627519,
       "size": 28957678
     }
   ],
@@ -1274,25 +1274,25 @@
   "pocket-bolts/main": [
     {
       "configHash": "fadeac14698bc270",
-      "filename": "PocketBolts-0.9.11.apk",
-      "version": "0.9.11",
-      "sha256": "3303e62bc812ccd9ae5f00d4ee4af49f34e9125580080c69ee4933cfdc216d74",
-      "vt": "0/54",
-      "vtAnalysisDate": 1798280508,
-      "vtSavedDate": 1798302990,
-      "size": 6130586
+      "filename": "PocketBolts-0.9.12.apk",
+      "version": "0.9.12",
+      "sha256": "92cea380b9cfcf32bed1fd83355a832b8d6198cfa46e4682206220c58afdaac8",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 6406814
     }
   ],
   "pocket-nuts/main": [
     {
       "configHash": "5ed1e81715721bf6",
-      "filename": "PocketNuts-0.9.14-release.apk",
-      "version": "0.9.14",
-      "sha256": "eb6594cb03d97d785c96dc8fc9745f5e2cbe54516e45b6eaa346a63ca2838cba",
-      "vt": "0/68",
-      "vtAnalysisDate": 1798193701,
-      "vtSavedDate": 1798280514,
-      "size": 4048130
+      "filename": "PocketNuts-0.9.15-release.apk",
+      "version": "0.9.15",
+      "sha256": "a6685f979b50f92b19de9515e3a63e1a9139cef3ea1afaf4965da341c53692cd",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 4123714
     }
   ],
   "pocket-tweak/main": [
@@ -1301,9 +1301,9 @@
       "filename": "Pocket_Tweak-1.2.1.apk",
       "version": "1.2.1",
       "sha256": "b65d706b2be48de9702dd5fbc87570c6cef9b6b737cb216ef7f5a9c9e8b55280",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "1/65",
+      "vtAnalysisDate": 1798601822,
+      "vtSavedDate": 1798627583,
       "size": 37615294
     }
   ],
@@ -1409,9 +1409,9 @@
       "filename": "recomp-boy-0.1.1-arm64-v8a.apk",
       "version": "0.1.1",
       "sha256": "0ca01335787d78fdc46d897e4233da382792bc90ec00451af96a2f6e92464511",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/68",
+      "vtAnalysisDate": 1798601727,
+      "vtSavedDate": 1798627551,
       "size": 10420526
     }
   ],
@@ -1433,9 +1433,9 @@
       "filename": "RetroTracks-0.8.3.apk",
       "version": "0.8.3",
       "sha256": "0c1b41a1a92c03714c4427995e05327eb11af95a3c24c86c2558d37fd1a14874",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/68",
+      "vtAnalysisDate": 1798601870,
+      "vtSavedDate": 1798627599,
       "size": 46783566
     }
   ],
@@ -1454,13 +1454,13 @@
   "retroarch/nightly": [
     {
       "configHash": "0ad7842381b1b29e",
-      "filename": "2026-12-29-RetroArch.apk",
-      "version": "2026-12-29",
-      "sha256": "cb896c665b853920d0b2e0c8884fa6ab85eb9a72872d78f6123f1e30dd9dc620",
-      "vt": "0/45",
-      "vtAnalysisDate": 1798535970,
-      "vtSavedDate": 1798547698,
-      "size": 230858232
+      "filename": "2026-12-30-RetroArch.apk",
+      "version": "2026-12-30",
+      "sha256": "48991f32899d328649e3c0b6092b59787d592c3f9c9f84e7ccae33917f078b01",
+      "vt": "0/47",
+      "vtAnalysisDate": 1798618494,
+      "vtSavedDate": 1798627359,
+      "size": 231427377
     }
   ],
   "retrohrai/main": [
@@ -1589,9 +1589,9 @@
       "filename": "swiff-release-1-5-1-arm64-v8a.apk",
       "version": "1.5.1F",
       "sha256": "531ede41e92d7df3a59063db62fa9d388a02868a5a52b93b4b23d68cb5b74412",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/47",
+      "vtAnalysisDate": 1798601647,
+      "vtSavedDate": 1798627535,
       "size": 157879111
     }
   ],
