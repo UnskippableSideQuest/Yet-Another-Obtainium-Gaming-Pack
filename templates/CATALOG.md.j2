@@ -54,9 +54,11 @@
 ## 📥 Import the pack
 
 1. Install [Obtainium](https://github.com/ImranR98/Obtainium/releases/latest).
-2. On your device download the **{{ packs.standard.name|download(packs.standard.url) }}** pack.
+2. Choose your flavour from the **{{ 'releases page'|link(project.url ~ '/releases/latest') }}** and download it to your device. **{{ packs.standard.name|download(packs.standard.url) }}** is recommended for most users.
 3. In Obtainium, go to **Settings** > **Import/export**, tap **Obtainium import** and select the file.
-4. Open **Resources**, select the pack and tap **Mark Installed** to get notified when a new version of the pack is available.
+4. Go to **Settings** > **Appearance** and set **Group by** to **Category**.
+5. In **Apps**, select the pack under **Resources** and tap **Mark installed** to get notified when a new version of the pack is available.
+6. **Optional** - Go to **Settings** > **Updates** and enable **Only check installed and track-only apps for updates**.
 
 <a name="catalog-top"></a>
 
@@ -70,8 +72,7 @@
   </a>{% if not loop.last %}&nbsp;·{% endif %}
 {% endfor %}</p>
 
-{% endif %}Use **Add** in the Obtainium column for individual apps or download the **{{ packs.full.name|download(packs.full.url) }}** pack for extra versions like nightly builds.
-
+{% endif -%}
 - **Packs** - Lists the packs that include each channel. **Individual only** means the channel is available only through **Add**.
 - {{ icon('alternative-version') }} **Alternative version** - Install this version instead of the regular one. You can't have both installed at the same time.
 - {{ icon('track-only') }} **Track only** - Not installable through Obtainium. Update notifications only.
@@ -80,10 +81,9 @@
 - {{ icon('firmware-root') }} **Firmware root** - Uses root access built into the firmware on supported devices.
 
 <details>
-<summary>About the packs</summary>
+<summary>About the catalog</summary>
 
-- A fresh install of Obtainium is recommended.
-- Obtainium will notify you of pack updates only if you tap **Mark Installed** in **Resources**.
+- Obtainium will notify you of pack updates only if you tap **Mark installed** in **Resources**.
 - Obtainium updates apps independently of pack releases.
 - Hover over shortened versions to see their full names. All dates are in UTC.
 
@@ -99,10 +99,10 @@ Click any badge to view the full report.
 <details>
 <summary>How VirusTotal reports work</summary>
 
-- **Detections** - We count vendors that flag the file as malicious or suspicious. Counts can change or differ from VirusTotal. Outages can delay updates.
-- **File** - We check the first file that meets the configured filters. We select APKs before filtering by architecture, so your device may use a different APK.
+- **Detections** - The badge shows how many vendors flagged the file as malicious or suspicious. Counts can change or differ from those shown on VirusTotal. Outages can delay updates.
+- **File** - The report covers the first file that matches the configured filters. APK selection happens before filtering by architecture, so your device may use a different APK.
 - **Analysis date** - The badge shows the date of the VirusTotal analysis in UTC.
-- **SHA-256** - A published hash lets us reuse a report without downloading the file. Compare the full hash in the report with the SHA-256 of your download.
+- **SHA-256** - A published hash allows an existing report to be reused without downloading the file. Compare the full hash in the report with the SHA-256 of your download.
 
 VirusTotal data is subject to its own terms of service.
 
@@ -110,18 +110,23 @@ VirusTotal data is subject to its own terms of service.
 {% for cat in categories %}
 <a name="category-{{ cat.id|heading }}"></a>
 
-### {{ cat.name|heading }}
-{% for id, rows in cat.rows|groupby('project_id') %}
+{% for group in cat.groups -%}
+## {{ cat.name|heading }}{% if group.name %} - {{ group.name|heading }}{% endif %}
+
+{% set previous_rows = cat.groups[:loop.index0]|sum(attribute='rows', start=[]) -%}
+{% for id, rows in group.rows|groupby('project_id') -%}
 {% set first = rows[0] -%}
 {% set p = first.project -%}
-<a name="project-{{ id|heading }}"></a>
+{% if first not in previous_rows %}<a name="project-{{ id|heading }}"></a>
 
-#### {{ p.name|heading }}{{ project_icons(first) }}
+{% endif %}### {{ p.name|heading }}{{ project_icons(first) }}
 
 {% if p.description %}{{ p.description|markdown }}<br>
 {% endif %}<sub>By {{ p.author|markdown }}{% if p.homepage %} · {{ 'Homepage'|link(p.homepage) }}{% endif %}</sub>
 
 {{ channels(rows) }}
-{% endfor %}
+
+{% endfor -%}
+{% endfor -%}
 [↑ Back to catalog](#catalog-top)
 {% endfor -%}
