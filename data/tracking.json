@@ -62,13 +62,13 @@
   "alpine/main": [
     {
       "configHash": "f1ccee1ef7d53487",
-      "filename": "Alpine-test-2.0.949-Thor-Max.apk",
-      "version": "2.0.949",
-      "sha256": "7898d66d61de16655b8d9cf96f446e6abd1f3201edb9768ad07680ee62dd7c67",
-      "vt": "0/68",
-      "vtAnalysisDate": 1798618992,
-      "vtSavedDate": 1798627375,
-      "size": 55012658
+      "filename": "Alpine-test-2.0.959-Thor-Max.apk",
+      "version": "2.0.959",
+      "sha256": "c0e8a6fa3363b82a96c89ccc544e426ecb3c2cb15092aed37599c74753db51ac",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 55053909
     }
   ],
   "amaze-file-manager/main": [
@@ -170,13 +170,13 @@
   "armsx2/nightly": [
     {
       "configHash": "92bd29f2fa33388d",
-      "filename": "ARMSX2-nightly-20261229-8eb38b7168-Android-arm64.apk",
-      "version": "1798564869000000",
-      "sha256": "d1fc538467654c8295564360a42b1163349b1eb649a5de45d6125d7ceec59bc5",
-      "vt": "0/68",
-      "vtAnalysisDate": 1798577389,
-      "vtSavedDate": 1798582990,
-      "size": 66906445
+      "filename": "ARMSX2-nightly-20261230-dd307bf4df-Android-arm64.apk",
+      "version": "1798651034000000",
+      "sha256": "c2f3aad9ffdfa8ba4ed6a3b8953acef5f983b6bff736a799097753afc9994fc0",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 66947405
     }
   ],
   "armsx3/main": [
@@ -206,25 +206,25 @@
   "asterwake/main": [
     {
       "configHash": "96c94e59cca9c398",
-      "filename": "asterwake-2.0.4.apk",
-      "version": "2.0.4",
-      "sha256": "881c51a33ab299f7b0c54c8b4f601c0cf1ec6ec624e6d8f4b32f3607c49bc36c",
-      "vt": "0/61",
-      "vtAnalysisDate": 1798576431,
-      "vtSavedDate": 1798577419,
-      "size": 262876363
+      "filename": "asterwake-2.0.5.apk",
+      "version": "2.0.5",
+      "sha256": "fa5122e92986ad28d1e217f4d958fa71f4152e67cf9db3bddc933496f5a1f96b",
+      "vt": "0/63",
+      "vtAnalysisDate": 1798650460,
+      "vtSavedDate": 1798659119,
+      "size": 263465371
     }
   ],
   "avalon/main": [
     {
       "configHash": "9726711caa238185",
-      "filename": "avalon-0.9.0-beta.37.apk",
-      "version": "0.9.0-beta.37",
-      "sha256": "ae7358a9f0d03adb5151c7acf5cc52d0385fa219bc1b6cd16f932d3b32f9f8e3",
-      "vt": "0/64",
-      "vtAnalysisDate": 1798582978,
-      "vtSavedDate": 1798601949,
-      "size": 166373712
+      "filename": "avalon-0.9.0-beta.38.apk",
+      "version": "0.9.0-beta.38",
+      "sha256": "6671d3d542e21d34e56a13cfd4ae88acfc3776f70fcd5f19373842830053aada",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 185560803
     }
   ],
   "aynramscript/main": [
@@ -278,13 +278,13 @@
   "banners-turnip/main": [
     {
       "configHash": "378c5acdd182ab22",
-      "filename": "Turnip-v27.0.0-20261230-r2.zip",
-      "version": "v27.0.0-20261230-r2",
-      "sha256": "9ada6c0c2246a22607ac0b2d3ab08e57e6d1be3ee568d5f7ab4f9534e283f77a",
+      "filename": "Turnip-v27.0.0-20261230-r3.zip",
+      "version": "v27.0.0-20261230-r3",
+      "sha256": "c8ab97c6912ec6be169ad4eaa03bd31be7f558fe4abb3a2f082d5152099f8f16",
       "vt": null,
       "vtAnalysisDate": null,
       "vtSavedDate": null,
-      "size": 2643597
+      "size": 2634410
     }
   ],
   "bettersuspend/main": [
@@ -1766,13 +1766,13 @@
   "vita3k/main": [
     {
       "configHash": "b0788960ff626720",
-      "filename": "vita3k-4823-ae587dcd5-android.apk",
-      "version": "4823",
-      "sha256": "92bb0f12c8d352561e6195275d39c019df796395809a201a8a3d15471eab7400",
-      "vt": "0/67",
-      "vtAnalysisDate": 1798561336,
-      "vtSavedDate": 1798562809,
-      "size": 30432719
+      "filename": "vita3k-4830-482b41a79-android.apk",
+      "version": "4830",
+      "sha256": "5c85a4d971732811b2a83f082ef707c20c07274df97c1863af96855fa637c223",
+      "vt": "0/68",
+      "vtAnalysisDate": 1798636917,
+      "vtSavedDate": 1798659055,
+      "size": 30437939
     }
   ],
   "voimathor/main": [
@@ -1983,12 +1983,12 @@
     {
       "configHash": "48eba393f03cfbbc",
       "filename": "ZNeko-Launcher.apk",
-      "version": "v0.7.9",
-      "sha256": "ccc105973869a31674d8e042830fd23b8bdc6cfe9cc6d148bdde50b65219b0b3",
-      "vt": "0/66",
-      "vtAnalysisDate": 1798356194,
-      "vtSavedDate": 1798385425,
-      "size": 4658807
+      "version": "v0.7.10",
+      "sha256": "c75afab2debaf1286a12cb7adc9085748feec928aa1a674abf7e2e7d8262a0c4",
+      "vt": "0/67",
+      "vtAnalysisDate": 1798655759,
+      "vtSavedDate": 1798659183,
+      "size": 4761906
     }
   ]
 }
