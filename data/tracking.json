@@ -62,13 +62,13 @@
   "alpine/main": [
     {
       "configHash": "f1ccee1ef7d53487",
-      "filename": "Alpine-test-2.0.932-Thor-Max.apk",
-      "version": "2.0.932",
-      "sha256": "0c474ecde92becc1df2bf62bbb7c9c4259ce39cec4fd09334b64de1185415359",
+      "filename": "Alpine-test-2.0.939-Thor-Max.apk",
+      "version": "2.0.939",
+      "sha256": "f09f825b54bf4033bf51d3b560a1e5458603c9006fe68442141a9b1cd94f7860",
       "vt": null,
       "vtAnalysisDate": null,
       "vtSavedDate": null,
-      "size": 54865202
+      "size": 54910258
     }
   ],
   "amaze-file-manager/main": [
@@ -182,13 +182,13 @@
   "armsx3/main": [
     {
       "configHash": "49762d10c7fd5bdf",
-      "filename": "ARMSX3-1.10.3-a11-armv8.2-sdk29.apk",
-      "version": "1.10.3",
-      "sha256": "ff74be61ca236dacac47645aaf72d4817a8824c3adbe059859e56a9e0fdfba10",
-      "vt": "0/65",
-      "vtAnalysisDate": 1798557022,
-      "vtSavedDate": 1798563289,
-      "size": 86431463
+      "filename": "ARMSX3-1.10.4-a11-armv8.2-sdk29.apk",
+      "version": "1.10.4",
+      "sha256": "aa8abf25521dca95a9395bfc88f821094b70e1dde469148100e03fc00db13a33",
+      "vt": "0/67",
+      "vtAnalysisDate": 1798592850,
+      "vtSavedDate": 1798601549,
+      "size": 86432379
     }
   ],
   "artemis/main": [
@@ -221,9 +221,9 @@
       "filename": "avalon-0.9.0-beta.37.apk",
       "version": "0.9.0-beta.37",
       "sha256": "ae7358a9f0d03adb5151c7acf5cc52d0385fa219bc1b6cd16f932d3b32f9f8e3",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/64",
+      "vtAnalysisDate": 1798582978,
+      "vtSavedDate": 1798601949,
       "size": 166373712
     }
   ],
@@ -278,13 +278,13 @@
   "banners-turnip/main": [
     {
       "configHash": "378c5acdd182ab22",
-      "filename": "Turnip-v27.0.0-20261229-r3.zip",
-      "version": "v27.0.0-20261229-r3",
-      "sha256": "efa2637d33850797642b01d58bea6c19253e6f4c8b19f4c2e0403728f3bfbe4e",
-      "vt": "0/66",
-      "vtAnalysisDate": 1798577452,
-      "vtSavedDate": 1798583006,
-      "size": 2643592
+      "filename": "Turnip-v27.0.0-20261229-r4.zip",
+      "version": "v27.0.0-20261229-r4",
+      "sha256": "49954cd2bf62c2117dae1dde07dc4ec626abb9d6a81394eab18a02e085d06659",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 2643541
     }
   ],
   "bettersuspend/main": [
@@ -449,9 +449,9 @@
       "filename": "dolphin-master-2612-108.apk",
       "version": "2612-108",
       "sha256": "824b6b6e66853f3df011d1fcacb5e1dc1baa8332a9b3e8bab91ea4bd4df27391",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/61",
+      "vtAnalysisDate": 1798582819,
+      "vtSavedDate": 1798601917,
       "size": 22545495
     }
   ],
@@ -482,13 +482,13 @@
   "driver-driver/main": [
     {
       "configHash": "98b0b66c1e61df78",
-      "filename": "Driver-Driver-v0.9.3.apk",
-      "version": "0.9.3",
-      "sha256": "e9f52d948c53e97b2955ad27af79f63b20ff38f29cabd82dfc2b9b934676b082",
-      "vt": "0/68",
-      "vtAnalysisDate": 1798410026,
-      "vtSavedDate": 1798424270,
-      "size": 2722377
+      "filename": "Driver-Driver-v0.9.4.apk",
+      "version": "0.9.4",
+      "sha256": "171c5fc957ccdcc9fc05706e6d1715d8f876f7b5f201acd00df4ea164b001f8d",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 4122675
     }
   ],
   "droiddeck/main": [
@@ -566,13 +566,13 @@
   "eden/nightly": [
     {
       "configHash": "9fb5f16c5e2618d6",
-      "filename": "Eden-Android-db6678994b-standard.apk",
-      "version": "1798237221.db6678994b",
-      "sha256": "bd16c99ecd85383328f4e52f4f1ee1bfd3ebcbca512912d78ca9a4953f58fe07",
-      "vt": "0/68",
-      "vtAnalysisDate": 1798254392,
-      "vtSavedDate": 1798279727,
-      "size": 28957514
+      "filename": "Eden-Android-276b9eff70-standard.apk",
+      "version": "1798585052.276b9eff70",
+      "sha256": "a1256f173e75099545eb7d54d28ab4b7191d25304b09e60aa7261ba3921cc3b4",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 28957678
     }
   ],
   "emulnk/main": [
@@ -818,13 +818,13 @@
   "joey64/main": [
     {
       "configHash": "677d6c8eddd3fce0",
-      "filename": "Joey64-0.3.0.apk",
-      "version": "v0.3.0",
-      "sha256": "fc6dadbe242832b83d8b1e82364156948d34739452483058f21ffbae5ced225c",
-      "vt": "0/67",
-      "vtAnalysisDate": 1798515873,
-      "vtSavedDate": 1798547874,
-      "size": 66948600
+      "filename": "Joey64-0.3.1.apk",
+      "version": "v0.3.1",
+      "sha256": "07988f24950edcdbb059164302f407190484402888c5794fdb71f8963ce7c5b6",
+      "vt": "0/66",
+      "vtAnalysisDate": 1798595268,
+      "vtSavedDate": 1798601597,
+      "size": 67839316
     }
   ],
   "key-mapper/main": [
@@ -869,9 +869,9 @@
       "filename": "Lemon-Spoofed-v2.2.0-spoofed.apk",
       "version": "v2.2.0",
       "sha256": "b0d67d220ba520041af5eb376c4aa3d73386d04b727bd9dc70a37e004a06ab72",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/65",
+      "vtAnalysisDate": 1798582880,
+      "vtSavedDate": 1798601933,
       "size": 35924683
     }
   ],
@@ -1106,13 +1106,13 @@
   "nori/main": [
     {
       "configHash": "f479f90d47227f0e",
-      "filename": "Nori-0.9.0.apk",
-      "version": "0.9.0",
-      "sha256": "59bdca16585f295a38173c14d58f0f04e2bf58beabbaac311cb7826151bfbf46",
-      "vt": "0/66",
-      "vtAnalysisDate": 1798547800,
-      "vtSavedDate": 1798557132,
-      "size": 30076121
+      "filename": "Nori-0.9.0.1.apk",
+      "version": "0.9.0.1",
+      "sha256": "6ffd17ed47f3b895416c51a4c34a037b380a2bd1802d22cf9fe643ffa3eb7e5b",
+      "vt": "0/54",
+      "vtAnalysisDate": 1798600897,
+      "vtSavedDate": 1798601741,
+      "size": 30163087
     }
   ],
   "nova-display-calibration/main": [
@@ -1298,13 +1298,13 @@
   "pocket-tweak/main": [
     {
       "configHash": "e21dfb665bc231ea",
-      "filename": "Pocket_Tweak-1.2.apk",
-      "version": "1.2",
-      "sha256": "58a6ee57d48f7390778b9f60f0cea47aa7fb2b02ae30098740a91d4465aa1674",
-      "vt": "1/66",
-      "vtAnalysisDate": 1798563099,
-      "vtSavedDate": 1798577532,
-      "size": 37615290
+      "filename": "Pocket_Tweak-1.2.1.apk",
+      "version": "1.2.1",
+      "sha256": "b65d706b2be48de9702dd5fbc87570c6cef9b6b737cb216ef7f5a9c9e8b55280",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 37615294
     }
   ],
   "pocket-ui/main": [
@@ -1406,13 +1406,13 @@
   "recomp-boy/main": [
     {
       "configHash": "3ea06de0ddca772c",
-      "filename": "recomp-boy-0.1.0-arm64-v8a.apk",
-      "version": "0.1.0",
-      "sha256": "8397c1a0ec7b7de96862303549f02775ea202803c060e1f97aa6867a526737c9",
-      "vt": "0/56",
-      "vtAnalysisDate": 1798502283,
-      "vtSavedDate": 1798562937,
-      "size": 10330358
+      "filename": "recomp-boy-0.1.1-arm64-v8a.apk",
+      "version": "0.1.1",
+      "sha256": "0ca01335787d78fdc46d897e4233da382792bc90ec00451af96a2f6e92464511",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 10420526
     }
   ],
   "recompa/main": [
@@ -1430,13 +1430,13 @@
   "retro-tracks/main": [
     {
       "configHash": "f253361ab2d8b9cb",
-      "filename": "RetroTracks-0.8.2.apk",
-      "version": "0.8.2",
-      "sha256": "7f00fccea41929c024ec009d80eefc97061ae21e809e4d7149234a103f571fd1",
-      "vt": "0/68",
-      "vtAnalysisDate": 1798516096,
-      "vtSavedDate": 1798547906,
-      "size": 45698126
+      "filename": "RetroTracks-0.8.3.apk",
+      "version": "0.8.3",
+      "sha256": "0c1b41a1a92c03714c4427995e05327eb11af95a3c24c86c2558d37fd1a14874",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 46783566
     }
   ],
   "retroarch/main": [
@@ -1586,13 +1586,13 @@
   "swiff/main": [
     {
       "configHash": "0928fa37473654b3",
-      "filename": "swiff-release-1-5-0-arm32.apk",
-      "version": "1.5.0F",
-      "sha256": "92acb00f0cde7657a3c1fbc78c31284b7555813730d73e40f711bc5609f1aeb8",
-      "vt": "0/56",
-      "vtAnalysisDate": 1796854604,
-      "vtSavedDate": 1798138174,
-      "size": 163528360
+      "filename": "swiff-release-1-5-1-arm64-v8a.apk",
+      "version": "1.5.1F",
+      "sha256": "531ede41e92d7df3a59063db62fa9d388a02868a5a52b93b4b23d68cb5b74412",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 157879111
     }
   ],
   "switchunative/main": [
