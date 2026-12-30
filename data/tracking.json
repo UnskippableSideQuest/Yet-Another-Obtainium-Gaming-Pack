@@ -113,9 +113,9 @@
       "filename": "argosy-v3.16.0-arm32.apk",
       "version": "v3.16.0",
       "sha256": "a046f32253028ab036ef2434e1134dde52eacb8bf311c900525b2dd71332c5b4",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/68",
+      "vtAnalysisDate": 1798627412,
+      "vtSavedDate": 1798631588,
       "size": 30557667
     }
   ],
@@ -278,13 +278,13 @@
   "banners-turnip/main": [
     {
       "configHash": "378c5acdd182ab22",
-      "filename": "Turnip-v27.0.0-20261230.zip",
-      "version": "v27.0.0-20261230",
-      "sha256": "37396e8444c929e1337425c8149a398284be2ffeb1f63780d285be85cce12c6f",
+      "filename": "Turnip-v27.0.0-20261230-r2.zip",
+      "version": "v27.0.0-20261230-r2",
+      "sha256": "9ada6c0c2246a22607ac0b2d3ab08e57e6d1be3ee568d5f7ab4f9534e283f77a",
       "vt": null,
       "vtAnalysisDate": null,
       "vtSavedDate": null,
-      "size": 2643301
+      "size": 2643597
     }
   ],
   "bettersuspend/main": [
@@ -1277,9 +1277,9 @@
       "filename": "PocketBolts-0.9.12.apk",
       "version": "0.9.12",
       "sha256": "92cea380b9cfcf32bed1fd83355a832b8d6198cfa46e4682206220c58afdaac8",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/65",
+      "vtAnalysisDate": 1798627440,
+      "vtSavedDate": 1798631604,
       "size": 6406814
     }
   ],
@@ -1289,9 +1289,9 @@
       "filename": "PocketNuts-0.9.15-release.apk",
       "version": "0.9.15",
       "sha256": "a6685f979b50f92b19de9515e3a63e1a9139cef3ea1afaf4965da341c53692cd",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/68",
+      "vtAnalysisDate": 1798627471,
+      "vtSavedDate": 1798631620,
       "size": 4123714
     }
   ],
