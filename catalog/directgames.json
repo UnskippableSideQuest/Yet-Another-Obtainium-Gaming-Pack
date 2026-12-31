@@ -1,0 +1,30 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "directgames",
+  "name": "DirectGames",
+  "author": "The412Banner",
+  "description": "Runs Windows, Mac and console games on Android and can use a second screen for controls, menus or game statistics",
+  "category": "pc-gaming",
+  "tags": ["windows", "dual-screen"],
+  "homepage": "https://github.com/The412Banner/DirectGames",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.directgames",
+      "url": "https://github.com/The412Banner/DirectGames",
+      "packs": ["standard", "full"],
+      "notes": {
+        "resolution": "Select only the standard APK because the other builds reuse the package IDs of games and benchmarks."
+      },
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "apkFilterRegEx": "^DirectGames-[0-9]+(?:\\.[0-9]+)+\\.apk$",
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
