@@ -1,0 +1,26 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "360-bones",
+  "name": "360 Bones",
+  "author": "aedurappa",
+  "description": "Xbox 360 emulator based on Xenia Canary with a second screen for performance statistics, settings and save states",
+  "category": "emulator",
+  "tags": ["xbox360", "dual-screen"],
+  "homepage": "https://github.com/aedurappa/360Bones",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "app.bones360.emu",
+      "url": "https://github.com/aedurappa/360Bones",
+      "packs": ["standard", "full"],
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
