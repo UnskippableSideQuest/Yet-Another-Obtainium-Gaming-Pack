@@ -1,10 +1,8 @@
 # Contributing to the catalog
 
-You can add a project directly on GitHub by creating one file in [catalog/](catalog/).
-
 ## Add a new project
 
-1. [Open the JSON template in GitHub](https://github.com/UnskippableSideQuest/Yet-Another-Obtainium-Gaming-Pack/new/main?filename=catalog/example-app.json&value=%7B%0A%20%20%22%24schema%22%3A%20%22..%2Fcatalog.schema.json%22%2C%0A%20%20%22id%22%3A%20%22example-app%22%2C%0A%20%20%22name%22%3A%20%22Example%20App%22%2C%0A%20%20%22author%22%3A%20%22example-dev%22%2C%0A%20%20%22description%22%3A%20%22Nintendo%20DS%20emulator%22%2C%0A%20%20%22category%22%3A%20%22emulator%22%2C%0A%20%20%22tags%22%3A%20%5B%22nds%22%5D%2C%0A%20%20%22homepage%22%3A%20%22https%3A%2F%2Fgithub.com%2Fexample-dev%2Fexample-app%22%2C%0A%20%20%22channels%22%3A%20%7B%0A%20%20%20%20%22main%22%3A%20%7B%0A%20%20%20%20%20%20%22resolver%22%3A%20%22obtainium%22%2C%0A%20%20%20%20%20%20%22artifact%22%3A%20%22apk%22%2C%0A%20%20%20%20%20%20%22packageId%22%3A%20%22com.example.app%22%2C%0A%20%20%20%20%20%20%22url%22%3A%20%22https%3A%2F%2Fgithub.com%2Fexample-dev%2Fexample-app%22%2C%0A%20%20%20%20%20%20%22packs%22%3A%20%5B%22standard%22%2C%20%22full%22%5D%0A%20%20%20%20%7D%0A%20%20%7D%0A%7D%0A). GitHub fills in `catalog/example-app.json` and the example below.
+1. [Open the JSON template in GitHub](https://github.com/UnskippableSideQuest/Yet-Another-Obtainium-Gaming-Pack/new/main?filename=catalog/example-app.json&value=%7B%0A%20%20%22%24schema%22%3A%20%22..%2Fcatalog.schema.json%22%2C%0A%20%20%22id%22%3A%20%22example-app%22%2C%0A%20%20%22name%22%3A%20%22Example%20App%22%2C%0A%20%20%22author%22%3A%20%22example-dev%22%2C%0A%20%20%22description%22%3A%20%22Nintendo%20DS%20emulator%22%2C%0A%20%20%22category%22%3A%20%22emulator%22%2C%0A%20%20%22tags%22%3A%20%5B%22nds%22%5D%2C%0A%20%20%22homepage%22%3A%20%22https%3A%2F%2Fgithub.com%2Fexample-dev%2Fexample-app%22%2C%0A%20%20%22channels%22%3A%20%7B%0A%20%20%20%20%22main%22%3A%20%7B%0A%20%20%20%20%20%20%22resolver%22%3A%20%22obtainium%22%2C%0A%20%20%20%20%20%20%22artifact%22%3A%20%22apk%22%2C%0A%20%20%20%20%20%20%22packageId%22%3A%20%22com.example.app%22%2C%0A%20%20%20%20%20%20%22url%22%3A%20%22https%3A%2F%2Fgithub.com%2Fexample-dev%2Fexample-app%22%2C%0A%20%20%20%20%20%20%22packs%22%3A%20%5B%22full%22%5D%0A%20%20%20%20%7D%0A%20%20%7D%0A%7D%0A). GitHub fills in `catalog/example-app.json` and the example below.
 
    To start manually, go to [catalog/](catalog/), select **Add file** > **Create new file** and paste the example.
 
@@ -26,7 +24,7 @@ You can add a project directly on GitHub by creating one file in [catalog/](cata
       "artifact": "apk",
       "packageId": "com.example.app",
       "url": "https://github.com/example-dev/example-app",
-      "packs": ["standard", "full"]
+      "packs": ["full"]
     }
   }
 }
@@ -58,7 +56,7 @@ You can add a project directly on GitHub by creating one file in [catalog/](cata
    | Add-ons | `addons` | Themes, extensions and custom definitions | - |
    | Resources | `resources` | Other gaming resources | - |
 
-3. Check the project's documentation, release notes or source code. Add the required `tags` from the table above, even for hidden projects.
+3. Check the project's documentation, release notes or source code. Replace the sample tags with those required for your category. Remove `tags` if none apply.
 
    You can combine multiple tags allowed for your category. For example, an emulator that supports Nintendo DS and Nintendo Switch can use `"tags": ["nds", "switch"]`.
 
@@ -70,11 +68,11 @@ A channel tells Obtainium where to find a version of the app. Every project need
 2. Set `url` to the project's download source. For GitHub, use the repository address shown in the example, with the correct owner and project name.
 3. Set `artifact` to the file format.
    - **Android app** - Use `"apk"` and copy the APK's Android package ID into `packageId`. Each project, including a fork or hidden project, needs its own package ID.
-   - **Notifications only** - Use the actual format, such as `"zip"`. Set `obtainium.trackOnly` to `true` and leave out `packageId` and `preferred`. Choose the [VirusTotal mode](#virustotal) independently.
+   - **Notifications only** - Use the actual format, such as `"zip"`. Set `obtainium.trackOnly` to `true` and leave out `packageId` and `preferred`.
 
 ### Add a nightly or another channel
 
-1. Skip to [pack selection](#choose-packs-and-android-ids) if you only need `main`.
+1. Skip to [pack selection](#choose-packs) if you only need `main`.
 2. Check the project's release history. Include only these kinds of builds.
    - **Ongoing development** builds follow regular development and usually include changes ahead of stable releases.
    - **Functional variants** offer maintained alternatives for the same version, such as the same patches applied to different codebases.
@@ -82,34 +80,24 @@ A channel tells Obtainium where to find a version of the app. Every project need
 4. Add the channel next to `main` inside `channels`. Use the project's own name, such as `nightly` or `canary`.
 5. Repeat the [channel setup](#configure-the-main-channel) for that version. Each channel needs its own settings and inherits nothing from `main`.
 
-### Choose packs and Android IDs
+### Choose packs
 
-1. Set `packs` on each channel. Every visible channel also has an individual import link.
+Set `"packs": ["full"]` on each new channel. The maintainer will review pack selection before merging your pull request.
 
-   | Include in | Value |
-   | --- | --- |
-   | Both packs | `["standard", "full"]` |
-   | Standard only | `["standard"]` |
-   | Full only | `["full"]` |
-   | Individual link only | `[]` |
+### Alternative versions
 
-2. Include each extra channel in Full.
-3. Compare the `packageId` of each extra APK with `main`.
+Skip this section if you only have one channel or each channel has a different `packageId`.
 
-   | `packageId` | Include in | Example |
-   | --- | --- | --- |
-   | Different | Both packs if both versions can be installed together. Otherwise, Full only. | [Eden](catalog/eden.json) |
-   | Same | Full only. | [RPCSX](catalog/rpcsx.json) |
+- For each shared `packageId`, set `"preferred": true` on exactly one channel, usually `main`.
+- Set `obtainium.appName` on the other channels that share that `packageId`. Use the project name followed by the exact channel ID in parentheses, such as `RPCSX (development)`. Keep lowercase letters and hyphens. If `main` is an alternative, use the project name alone.
 
-4. If two or more channels share the same `packageId`, add `"preferred": true` to exactly one of them. Otherwise, omit `preferred`.
-
-   Obtainium uses the real Android package ID for the preferred channel and temporary IDs for the others. The README marks the other channels as alternative versions.
+See [RPCSX](catalog/rpcsx.json) for an example.
 
 ### Optional fields
 
 Add these only when needed. See [catalog.schema.json](catalog.schema.json) for the full list of fields.
 
-- `status` defaults to `active`. Use `archived` if development has stopped but downloads still work. Both `closed` and `banned` hide the project from the README and both packs. For `banned`, explain why in `notes.general`.
+- `status` defaults to `active`. Use `archived` if development has stopped but downloads still work. The maintainer can set `closed` or `banned` to hide the project from the README, the detailed catalog and all packs. For `banned`, explain why in `notes.general`.
 - `notes` - Explain decisions that may not be obvious to other contributors. Write one or two sentences in English, either at the project level or inside a specific channel. You can use either or both fields.
   - `general` - Explain why a particular configuration was chosen, such as why a nightly build was excluded.
   - `resolution` - Explain how Obtainium finds the correct release, version or download file.
@@ -122,36 +110,16 @@ Add these only when needed. See [catalog.schema.json](catalog.schema.json) for t
   | `intermediateLink` | Follow additional links to reach the download page. |
   | `versionDetection` | Enable or disable installed version detection. |
   | `preferredApkIndex` | Choose a specific APK when multiple candidates remain. |
-  | `trackOnly` | Enable update notifications without installing the app or resource. This setting is independent of the VirusTotal `mode`. |
+  | `trackOnly` | Enable update notifications without installing the app or resource. |
 
   Keep compatible APK variants available so Obtainium can select the right one for each device.
-
-#### VirusTotal
-
-Choose a `mode` for each channel to control how the catalog uses VirusTotal.
-
-| Mode | Behavior |
-| --- | --- |
-| `analyze` (default) | Check for an existing report and submit the file for analysis if none is available. |
-| `lookup` | Check for an existing report without submitting the file. |
-| `track` | Track version updates only, without using VirusTotal. |
-
-> [!NOTE]
-> Only use `analyze` for public files whose terms allow submission to VirusTotal for security analysis. This applies to both open source and proprietary releases.
-
-If you're unsure, ask the maintainer when submitting your changes.
 
 ## Submit your changes
 
 1. Select **Commit changes** and enter a short summary, such as `Add Example App`.
-2. Choose to create a new branch. If GitHub asks you to create a fork, follow the prompts to create your own copy of the repository.
-3. Select **Commit changes** or **Propose changes**, depending on what GitHub shows.
-4. Follow GitHub's prompts to open a pull request (PR). This lets the maintainer review your contribution.
-5. Give your PR a short title, such as `Add Example App`, and include the following in the description:
-   - A brief description of the project.
-   - A link to its releases or download page.
-   - The version and filename selected by Obtainium, if you tested it.
-6. Select **Create pull request**.
+2. Create a new branch and select **Commit changes** or **Propose changes**. If GitHub asks you to create a fork, follow the prompts.
+3. In the pull request (PR) form, use your summary as the title. Briefly describe the project and link to its releases or download page. If you tested it, include the version and filename Obtainium selected.
+4. Select **Create pull request**.
 
 ## Check your pull request
 
