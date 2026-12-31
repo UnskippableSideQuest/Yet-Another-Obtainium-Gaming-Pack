@@ -5,7 +5,7 @@
   "author": "ARMSX2",
   "description": "PlayStation 2 emulator based on PCSX2 for ARM64 devices",
   "category": "emulator",
-  "tags": ["ps2", "arcade", "dual-screen", "firmware-root"],
+  "tags": ["ps2", "arcade", "dual-screen", "privileged-access"],
   "homepage": "https://armsx2.net/",
   "notes": {
     "general": "ARMSX2 uses the firmware's root service to limit CPU and GPU clock speeds on supported AYN and Retroid handhelds.",

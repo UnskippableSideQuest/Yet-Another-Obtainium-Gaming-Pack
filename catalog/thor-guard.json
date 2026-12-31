@@ -5,7 +5,7 @@
   "author": "iReported504",
   "description": "Manages memory across both AYN Thor screens, limits CPU frequency and adjusts speaker audio",
   "category": "tools",
-  "tags": ["ayn-thor", "dual-screen", "firmware-root"],
+  "tags": ["ayn-thor", "dual-screen", "privileged-access"],
   "homepage": "https://github.com/iReported504/ayn-thor-guard",
   "notes": {
     "general": "Thor Guard uses the AYN Thor's built-in root service to adjust memory settings and CPU limits.",

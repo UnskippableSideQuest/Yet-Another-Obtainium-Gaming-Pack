@@ -5,7 +5,7 @@
   "author": "annoanon2",
   "description": "Controls display brightness, stick lighting, charging and audio settings on Retroid handhelds",
   "category": "tools",
-  "tags": ["retroid", "dual-screen", "firmware-root"],
+  "tags": ["retroid", "dual-screen", "privileged-access"],
   "homepage": "https://annoanon2.github.io/Pocket_Tweak/",
   "notes": {
     "general": "Pocket_Tweak uses the built-in root service on supported Retroid devices to control charging separation and screen color."

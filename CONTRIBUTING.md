@@ -62,8 +62,6 @@ You can add a project directly on GitHub by creating one file in [catalog/](cata
 
    You can combine multiple tags allowed for your category. For example, an emulator that supports Nintendo DS and Nintendo Switch can use `"tags": ["nds", "switch"]`.
 
-   Add `firmware-root` only when project documentation or source code confirms that the app uses root access built into the firmware. If the evidence differs between channels, ask the maintainer before adding the tag.
-
 ### Configure the main channel
 
 A channel tells Obtainium where to find a version of the app. Every project needs a `main` channel.

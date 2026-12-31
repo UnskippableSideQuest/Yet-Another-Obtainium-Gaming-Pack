@@ -11,7 +11,7 @@
 {%- if row.track_only %} {{ icon('track-only', 'Track only', 'Release notifications only. No installation.') }}{% endif %}
 {%- if row.archived %} {{ icon('archived', 'Archived', 'Discontinued. Downloads are still available.') }}{% endif %}
 {%- if 'dual-screen' in row.tags %} {{ icon('dual-screen', 'Dual screen', 'Supports dual-screen devices') }}{% endif %}
-{%- if 'firmware-root' in row.tags %} {{ icon('firmware-root', 'Firmware root', 'Uses root access built into the firmware on supported devices') }}{% endif %}
+{%- if 'privileged-access' in row.tags %} {{ icon('privileged-access', 'Privileged access', 'Can use elevated Android permissions through firmware root, conventional root, Shizuku or built-in wireless ADB') }}{% endif %}
 {%- endmacro -%}
 
 {% macro report(row) -%}
@@ -70,7 +70,7 @@
 - {{ icon('track-only') }} **Track only** - Not installable through Obtainium. Update notifications only.
 - {{ icon('archived') }} **Archived** - No longer maintained but still available for download.
 - {{ icon('dual-screen') }} **Dual screen** - Supports dual-screen devices.
-- {{ icon('firmware-root') }} **Firmware root** - Uses root access built into the firmware on supported devices.
+- {{ icon('privileged-access') }} **Privileged access** - Some features can use root, Shizuku or built-in wireless ADB.
 
 <details>
 <summary>About the catalog</summary>

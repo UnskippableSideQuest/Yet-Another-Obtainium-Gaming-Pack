@@ -5,7 +5,7 @@
   "author": "alpha-minus",
   "description": "Keeps guides, maps, checklists and achievements together for each game, with second-screen support",
   "category": "tools",
-  "tags": ["dual-screen", "firmware-root"],
+  "tags": ["dual-screen", "privileged-access"],
   "homepage": "https://game-twin.app/",
   "notes": {
     "general": "Game Twin uses the AYN Thor's built-in root service to control the LED rings around the sticks.",

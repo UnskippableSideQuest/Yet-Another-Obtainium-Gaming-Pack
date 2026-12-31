@@ -5,6 +5,7 @@
   "author": "Shigarui",
   "description": "File manager for Android handhelds with controller support, save syncing, CHD conversion and emulator update tracking",
   "category": "tools",
+  "tags": ["privileged-access"],
   "homepage": "https://sorted.shigarui.com/",
   "channels": {
     "main": {

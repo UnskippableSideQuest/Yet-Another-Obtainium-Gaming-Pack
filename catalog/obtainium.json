@@ -5,6 +5,7 @@
   "author": "ImranR98",
   "description": "Installs and updates Android apps directly from their release sources",
   "category": "tools",
+  "tags": ["privileged-access"],
   "homepage": "https://obtainium.imranr.dev/",
   "notes": {
     "resolution": "Exclude F-Droid builds because they use a different package ID. Strip the leading v to match the Android version name."

@@ -617,7 +617,7 @@
           "adreno",
           "mali",
           "dual-screen",
-          "firmware-root"
+          "privileged-access"
         ]
       },
       "title": "tags",
@@ -939,7 +939,7 @@
                 "zx81",
                 "zxspectrum",
                 "dual-screen",
-                "firmware-root"
+                "privileged-access"
               ]
             },
             "contains": {
@@ -1363,7 +1363,7 @@
                 "zx81",
                 "zxspectrum",
                 "dual-screen",
-                "firmware-root"
+                "privileged-access"
               ]
             },
             "contains": {
@@ -1589,7 +1589,7 @@
             "items": {
               "enum": [
                 "dual-screen",
-                "firmware-root"
+                "privileged-access"
               ]
             }
           }
@@ -1612,7 +1612,7 @@
                 "windows",
                 "linux",
                 "dual-screen",
-                "firmware-root"
+                "privileged-access"
               ]
             },
             "contains": {
@@ -1642,7 +1642,7 @@
             "items": {
               "enum": [
                 "dual-screen",
-                "firmware-root"
+                "privileged-access"
               ]
             }
           }
@@ -1671,7 +1671,7 @@
                 "retroid-pocket-duo",
                 "retroid-pocket-nova",
                 "dual-screen",
-                "firmware-root"
+                "privileged-access"
               ]
             }
           }
@@ -1694,7 +1694,7 @@
                 "adreno",
                 "mali",
                 "dual-screen",
-                "firmware-root"
+                "privileged-access"
               ]
             },
             "contains": {
@@ -1724,7 +1724,7 @@
             "items": {
               "enum": [
                 "dual-screen",
-                "firmware-root"
+                "privileged-access"
               ]
             }
           }
@@ -1745,7 +1745,7 @@
             "items": {
               "enum": [
                 "dual-screen",
-                "firmware-root"
+                "privileged-access"
               ]
             }
           }

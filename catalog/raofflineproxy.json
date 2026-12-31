@@ -5,6 +5,7 @@
   "author": "misantronic",
   "description": "Queues casual RetroAchievements earned offline and submits them when the device reconnects",
   "category": "addons",
+  "tags": ["privileged-access"],
   "homepage": "https://raofflineproxy.com/",
   "notes": {
     "resolution": "Keep only the Android APK from the cross-platform release. Strip the leading v to match the Android version name."

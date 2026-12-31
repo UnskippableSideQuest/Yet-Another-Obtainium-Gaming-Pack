@@ -5,7 +5,7 @@
   "author": "Baggio94",
   "description": "Manages wireless connections, background apps and save synchronization when Android devices sleep and wake",
   "category": "tools",
-  "tags": ["firmware-root"],
+  "tags": ["privileged-access"],
   "homepage": "https://baggio94.github.io/SleepManager/",
   "notes": {
     "general": "SleepManager can use the firmware's root service to restore Wi-Fi and Bluetooth on supported AYN and Retroid handhelds.",

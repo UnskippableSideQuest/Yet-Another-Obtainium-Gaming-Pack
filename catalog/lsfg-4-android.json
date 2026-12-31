@@ -5,6 +5,7 @@
   "author": "snoozeGG",
   "description": "Generates extra frames for Android games using your own copy of Lossless Scaling",
   "category": "tools",
+  "tags": ["privileged-access"],
   "homepage": "https://github.com/snoozeGG/LSFG4-Android",
   "channels": {
     "main": {

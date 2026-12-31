@@ -5,7 +5,7 @@
   "author": "mastercook777",
   "description": "Shows game guides, touch controls and hardware stats on the AYN Thor's lower screen",
   "category": "tools",
-  "tags": ["ayn-thor", "dual-screen", "firmware-root"],
+  "tags": ["ayn-thor", "dual-screen", "privileged-access"],
   "homepage": "https://github.com/mastercook777/Heimdall-AYN-Thor-Assistant",
   "notes": {
     "general": "Heimdall uses the AYN Thor's built-in root service for optional Thor Direct controls."

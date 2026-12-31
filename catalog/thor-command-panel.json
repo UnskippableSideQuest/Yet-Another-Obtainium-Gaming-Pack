@@ -5,7 +5,7 @@
   "author": "BrianJr03",
   "description": "Replaces the AYN Thor's dual-screen assistant with a customizable panel for display controls, volume and game capture",
   "category": "tools",
-  "tags": ["ayn-thor", "dual-screen", "firmware-root"],
+  "tags": ["ayn-thor", "dual-screen", "privileged-access"],
   "homepage": "https://github.com/BrianJr03/command-panel",
   "notes": {
     "general": "Thor Command Panel uses the AYN Thor's built-in root service to swap apps between screens."

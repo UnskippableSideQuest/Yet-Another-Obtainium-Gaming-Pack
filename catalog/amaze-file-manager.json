@@ -5,6 +5,7 @@
   "author": "TeamAmaze",
   "description": "Manages local and network files and extracts compressed archives",
   "category": "tools",
+  "tags": ["privileged-access"],
   "homepage": "https://teamamaze.xyz/",
   "channels": {
     "main": {

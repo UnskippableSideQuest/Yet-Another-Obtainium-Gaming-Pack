@@ -5,6 +5,7 @@
   "author": "keymapperorg",
   "description": "Remaps buttons and creates shortcuts and macros for gamepads, keyboards and Android devices",
   "category": "tools",
+  "tags": ["privileged-access"],
   "homepage": "https://keymapper.app/",
   "channels": {
     "main": {

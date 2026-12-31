@@ -5,7 +5,7 @@
   "author": "adrigm",
   "description": "Organizes and launches Android, PC and emulated games from one library on single-screen and dual-screen handhelds",
   "category": "frontend",
-  "tags": ["dual-screen", "firmware-root"],
+  "tags": ["dual-screen", "privileged-access"],
   "homepage": "https://avalon-launcher.com/",
   "notes": {
     "general": "Avalon can run commands as root through the firmware's PServerBinder service when advanced access is available.",

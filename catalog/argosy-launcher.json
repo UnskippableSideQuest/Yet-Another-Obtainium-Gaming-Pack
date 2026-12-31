@@ -5,7 +5,7 @@
   "author": "rommapp",
   "description": "Game launcher for Android handhelds with RomM library and save sync",
   "category": "frontend",
-  "tags": ["dual-screen", "firmware-root"],
+  "tags": ["dual-screen", "privileged-access"],
   "homepage": "https://github.com/rommapp/argosy-launcher",
   "notes": {
     "general": "Argosy Launcher can use built-in root on supported AYN and AYANEO handhelds to access emulator settings."

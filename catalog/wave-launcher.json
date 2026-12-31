@@ -5,7 +5,7 @@
   "author": "WaveLauncher",
   "description": "Android launcher for games, apps and media with an XMB-style interface and gamepad support",
   "category": "frontend",
-  "tags": ["dual-screen", "firmware-root"],
+  "tags": ["dual-screen", "privileged-access"],
   "homepage": "https://github.com/WaveLauncher/WaveLauncher",
   "notes": {
     "general": "Wave Launcher identifies 0.9.0 as the final nightly test build before the public 1.0 release. On supported handhelds, Wave Launcher can use the firmware's root service to change the stick LED color."

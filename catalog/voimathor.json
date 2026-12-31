@@ -5,7 +5,7 @@
   "author": "azijnwater",
   "description": "Controls power, cooling and sleep from the bottom screen of the AYN Thor",
   "category": "tools",
-  "tags": ["ayn-thor", "dual-screen", "firmware-root"],
+  "tags": ["ayn-thor", "dual-screen", "privileged-access"],
   "homepage": "https://github.com/azijnwater/Voimathor",
   "notes": {
     "general": "Voimathor uses the AYN Thor's built-in root service to control power and cooling."

@@ -5,7 +5,7 @@
   "author": "CamdenDk",
   "description": "Tunes CPU and GPU clocks, refresh rate and fan speed per game and shows live stats on the AYN Thor's bottom screen",
   "category": "tools",
-  "tags": ["ayn-thor", "dual-screen", "firmware-root"],
+  "tags": ["ayn-thor", "dual-screen", "privileged-access"],
   "homepage": "https://github.com/CamdenDk/thor-tuner",
   "notes": {
     "general": "Thor Tuner uses the AYN Thor's built-in root service to tune CPU and GPU clocks per game.",

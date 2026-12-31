@@ -5,7 +5,7 @@
   "author": "pippopapera",
   "description": "Applies measured SDR color profiles on compatible Retroid Pocket Nova displays",
   "category": "tools",
-  "tags": ["retroid-pocket-nova", "firmware-root"],
+  "tags": ["retroid-pocket-nova", "privileged-access"],
   "homepage": "https://github.com/pippopapera/nova-display-calibration",
   "notes": {
     "general": "Nova Display Calibration uses the Retroid Pocket Nova's built-in root service to apply the display color profile.",

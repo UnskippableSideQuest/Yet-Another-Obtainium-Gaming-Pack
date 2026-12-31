@@ -5,7 +5,7 @@
   "author": "robbyczgw-cla",
   "description": "Retro gaming frontend with built-in emulator cores, support for external emulators and second-screen controls",
   "category": "frontend",
-  "tags": ["dual-screen"],
+  "tags": ["dual-screen", "privileged-access"],
   "homepage": "https://pocketui.xyz/",
   "notes": {
     "resolution": "GitHub marks stable Android releases as prereleases. The official Obtainium title filter excludes beta builds and releases for other platforms."

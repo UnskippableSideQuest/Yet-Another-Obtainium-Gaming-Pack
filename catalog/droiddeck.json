@@ -5,7 +5,7 @@
   "author": "Droid-Deck",
   "description": "Runs PC games on Android with Steam, Proton and a full Linux desktop",
   "category": "pc-gaming",
-  "tags": ["windows", "linux", "dual-screen", "firmware-root"],
+  "tags": ["windows", "linux", "dual-screen", "privileged-access"],
   "homepage": "https://droid-deck.dev/",
   "notes": {
     "general": "DroidDeck can use the firmware's root service to apply power profiles on supported AYN and Retroid handhelds."

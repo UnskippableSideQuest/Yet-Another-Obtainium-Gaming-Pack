@@ -5,7 +5,7 @@
   "author": "DarkLucario",
   "description": "Adjusts color and gamma on both AYN Thor screens and enables 120 Hz on the bottom screen",
   "category": "tools",
-  "tags": ["ayn-thor", "dual-screen", "firmware-root"],
+  "tags": ["ayn-thor", "dual-screen", "privileged-access"],
   "homepage": "https://github.com/DarkLucario/Thor-Rescreen",
   "notes": {
     "general": "On a stock AYN Thor, the user starts the display bridge with the firmware's Run script as Root option."

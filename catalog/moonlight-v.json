@@ -5,6 +5,7 @@
   "author": "qiin2333",
   "description": "Fork of the Moonlight game streaming client with customizable touch controls and per-game streaming profiles",
   "category": "streaming",
+  "tags": ["privileged-access"],
   "homepage": "https://github.com/qiin2333/moonlight-vplus",
   "notes": {
     "resolution": "Follow the stable release marked Latest on GitHub and strip the leading v from its tag to match the Android version name."

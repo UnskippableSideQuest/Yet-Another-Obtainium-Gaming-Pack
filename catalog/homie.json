@@ -5,7 +5,7 @@
   "author": "VictorRedondo",
   "description": "Provides a shared pause menu for Android games and emulators with screenshots, playtime and achievements",
   "category": "tools",
-  "tags": ["dual-screen", "firmware-root"],
+  "tags": ["dual-screen", "privileged-access"],
   "homepage": "https://vredondo.com/homie/",
   "notes": {
     "general": "In AYN mode, Homie uses the firmware's built-in root service to pause and close games on supported devices."
