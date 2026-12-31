@@ -16,15 +16,17 @@
       "artifact": "apk",
       "mode": "analyze",
       "packageId": "com.droiddeck.launcher",
-      "url": "https://github.com/Droid-Deck/DroidDeck",
+      "url": "https://gitlab.com/api/v4/projects/90847798/releases/permalink/latest",
       "packs": ["essentials", "standard", "full"],
       "notes": {
-        "resolution": "Select the standard APK because the AnTuTu, Ludashi and PUBG variants use different Android package IDs."
+        "resolution": "Use the standard APK from GitLab's latest release because the AnTuTu, Ludashi and PUBG variants have different package IDs."
       },
       "obtainium": {
-        "fallbackToOlderReleases": false,
-        "verifyLatestTag": true,
-        "apkFilterRegEx": "^DroidDeck-[0-9]+(?:\\.[0-9]+)+\\.apk$"
+        "overrideSource": "HTML",
+        "customLinkFilterRegex": "^https://gitlab\\.com/api/v4/projects/90847798/packages/generic/release-files/[^/]+/DroidDeck-[0-9]+(?:\\.[0-9]+)+\\.apk$",
+        "matchLinksOutsideATags": true,
+        "versionExtractionRegEx": "/DroidDeck-([0-9.]+)\\.apk$",
+        "matchGroupToUse": "$1"
       }
     }
   }
