@@ -5,7 +5,7 @@
   "author": "Link-248",
   "description": "Runs Nintendo Switch and Switch 2 games natively on Android with live stats and companion apps on a second screen",
   "category": "recomps",
-  "tags": ["switch", "switch-2", "dual-screen"],
+  "tags": ["switch", "switch2", "dual-screen"],
   "homepage": "https://github.com/Link-248/asterwake",
   "channels": {
     "main": {

@@ -5,7 +5,7 @@
   "author": "TheXeffect",
   "description": "Sega Dreamcast emulator based on Flycast with a playable VMU on the second screen and Wi-Fi VMU linking",
   "category": "emulator",
-  "tags": ["dc", "dual-screen"],
+  "tags": ["dreamcast", "dual-screen"],
   "homepage": "https://github.com/TheXeffect/xd",
   "channels": {
     "main": {

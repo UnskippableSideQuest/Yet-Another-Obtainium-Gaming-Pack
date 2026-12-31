@@ -5,7 +5,7 @@
   "author": "SapphireRhodonite",
   "description": "Nintendo DS and DSi emulator based on melonDS Android",
   "category": "emulator",
-  "tags": ["nds", "nintendo-dsi", "dual-screen"],
+  "tags": ["nds", "dsi", "dual-screen"],
   "homepage": "https://github.com/SapphireRhodonite/WatermelonDS",
   "channels": {
     "main": {

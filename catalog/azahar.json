@@ -5,7 +5,7 @@
   "author": "azahar-emu",
   "description": "Nintendo 3DS emulator",
   "category": "emulator",
-  "tags": ["3ds", "new-3ds", "dual-screen"],
+  "tags": ["3ds", "new3ds", "dual-screen"],
   "homepage": "https://azahar-emu.org/",
   "notes": {
     "resolution": "Azahar distributes the Vanilla APK for direct installation. Its Android version name appends -vanilla to the release tag."

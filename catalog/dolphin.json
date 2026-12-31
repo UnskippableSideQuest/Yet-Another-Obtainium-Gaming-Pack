@@ -5,7 +5,7 @@
   "author": "dolphin-emu",
   "description": "Nintendo GameCube and Wii emulator",
   "category": "emulator",
-  "tags": ["ngc", "wii", "triforce"],
+  "tags": ["gamecube", "wii", "triforce"],
   "homepage": "https://dolphin-emu.org/",
   "notes": {
     "resolution": "Dolphin recommends its updater API for automated downloads. The beta endpoint serves stable releases and the dev endpoint serves builds from master."

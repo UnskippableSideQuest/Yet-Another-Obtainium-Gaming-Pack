@@ -5,7 +5,7 @@
   "author": "Stenzek",
   "description": "Sony PlayStation emulator (official Android beta)",
   "category": "emulator",
-  "tags": ["ps"],
+  "tags": ["ps1"],
   "homepage": "https://duckstation.org/",
   "channels": {
     "main": {

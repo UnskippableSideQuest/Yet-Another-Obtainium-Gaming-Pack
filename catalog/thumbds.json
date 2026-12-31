@@ -5,7 +5,7 @@
   "author": "gpressutto5",
   "description": "Nintendo DS and DSi emulator based on melonDS with one-handed controls and automatic save and resume",
   "category": "emulator",
-  "tags": ["nds", "nintendo-dsi", "dual-screen"],
+  "tags": ["nds", "dsi", "dual-screen"],
   "homepage": "https://github.com/gpressutto5/thumbDS-android",
   "channels": {
     "main": {

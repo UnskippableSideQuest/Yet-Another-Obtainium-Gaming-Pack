@@ -5,7 +5,7 @@
   "author": "rafaelvcaetano",
   "description": "Nintendo DS and DSi emulator",
   "category": "emulator",
-  "tags": ["nds", "nintendo-dsi", "dual-screen"],
+  "tags": ["nds", "dsi", "dual-screen"],
   "homepage": "https://github.com/rafaelvcaetano/melonDS-android",
   "channels": {
     "main": {

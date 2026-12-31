@@ -5,7 +5,7 @@
   "author": "rfandango",
   "description": "Experimental Nintendo 3DS emulator based on Azahar, exclusively for devices with Qualcomm Adreno GPUs",
   "category": "emulator",
-  "tags": ["3ds", "new-3ds", "dual-screen"],
+  "tags": ["3ds", "new3ds", "dual-screen"],
   "homepage": "https://github.com/rfandango/azahar-rf",
   "notes": {
     "resolution": "The Android version name uses the commit hash followed by -vanilla, even when a promoted release keeps the -rc suffix in its tag."

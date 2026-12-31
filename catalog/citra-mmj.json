@@ -5,7 +5,7 @@
   "author": "weihuoya",
   "description": "Nintendo 3DS emulator based on Citra",
   "category": "emulator",
-  "tags": ["3ds", "new-3ds"],
+  "tags": ["3ds", "new3ds"],
   "homepage": "https://github.com/weihuoya/citra",
   "notes": {
     "general": "Storage Access builds keep games and saves in app-specific storage that Android removes on uninstall. AnTuTu builds use the benchmark's package ID to trigger performance optimizations on some devices.",

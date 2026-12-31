@@ -5,7 +5,7 @@
   "author": "MDCompanion",
   "description": "Sega Mega Drive and Genesis emulator with interactive maps and game-specific panels on a second screen or over the game",
   "category": "emulator",
-  "tags": ["genesis-slash-megadrive", "dual-screen"],
+  "tags": ["megadrive", "dual-screen"],
   "homepage": "https://github.com/MDCompanion/md-companion",
   "channels": {
     "main": {

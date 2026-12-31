@@ -5,7 +5,7 @@
   "author": "Wick3dPhant0m",
   "description": "Runs supported Nintendo Switch 2 games natively on Android and translates their graphics to Vulkan",
   "category": "recomps",
-  "tags": ["switch-2"],
+  "tags": ["switch2"],
   "homepage": "https://git.eden-emu.dev/Wick3dPhant0m/BananaNative",
   "channels": {
     "main": {
