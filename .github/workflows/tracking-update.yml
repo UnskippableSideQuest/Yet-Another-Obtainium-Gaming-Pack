@@ -30,7 +30,6 @@ jobs:
     permissions:
       contents: read
     outputs:
-      tag: ${{ steps.pin.outputs.tag }}
       state: ${{ steps.pin.outputs.state }}
       artifact: ${{ steps.artifact.outputs.artifact-id }}
     steps:
@@ -39,16 +38,14 @@ jobs:
           ref: refs/heads/main
           persist-credentials: false
       - id: pin
-        uses: ./.github/actions/published
-      - if: steps.pin.outputs.tag != ''
-        uses: ./.github/actions/setup-yard
+        uses: ./.github/actions/main-inputs
+      - uses: ./.github/actions/setup-yard
         with:
           repository: ${{ secrets.YARD_REPOSITORY }}
           token: ${{ secrets.YARD_TOKEN }}
           tag: ${{ vars.YARD_TAG }}
-      - name: Track published channels
+      - name: Track main channels
         id: track
-        if: steps.pin.outputs.tag != ''
         shell: bash
         env:
           GITHUB_TOKEN: ${{ github.token }}
@@ -59,7 +56,7 @@ jobs:
           work="$YARD_TEMP/tracking"
           out="$RUNNER_TEMP/tracking"
           mkdir "$work" "$out"
-          cp "$RUNNER_TEMP/published/tracking.json" "$out/tracking.json"
+          cp "$RUNNER_TEMP/main-inputs/tracking.json" "$out/tracking.json"
 
           # Treat source metadata as text on the same live stream as both markers.
           marker=$(cat /proc/sys/kernel/random/uuid)
@@ -67,7 +64,7 @@ jobs:
           status=0
           printf '::stop-commands::%s\n' "$marker" >&2
           TMPDIR="$work" yard --diagnostics-fd 3 tracking-update \
-            --catalog "$RUNNER_TEMP/published/catalog" --state "$out/tracking.json" \
+            --state "$out/tracking.json" \
             --message "$out/message" --summary "$work/summary" 3>&2 >/dev/null 2>&1 || status=$?
           printf '::%s::\n' "$marker" >&2
           (( status == 0 )) || exit "$status"
@@ -109,7 +106,6 @@ jobs:
   generated-files:
     name: Update generated files
     needs: process
-    if: needs.process.outputs.tag != ''
     concurrency:
       group: writes
       queue: max

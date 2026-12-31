@@ -1,0 +1,32 @@
+# SPDX-FileCopyrightText: UnskippableSideQuest
+# SPDX-License-Identifier: GPL-3.0-or-later
+
+name: Pin main inputs
+description: Pin the trusted main revision and its tracking snapshot.
+outputs:
+  main:
+    description: Tooling and catalog revision
+    value: ${{ steps.pin.outputs.main }}
+  state:
+    description: Original data/tracking.json blob on the pinned main revision
+    value: ${{ steps.pin.outputs.state }}
+runs:
+  using: composite
+  steps:
+    - id: pin
+      shell: bash
+      run: |
+        main=$(git rev-parse HEAD)
+        data="$RUNNER_TEMP/main-inputs"
+        mkdir "$data"
+        tree=$(git ls-tree "$main" -- data/tracking.json)
+        if [[ ! $tree =~ ^100(644|755)[[:space:]]blob[[:space:]]([0-9a-f]{64})[[:space:]]data/tracking\.json$ ]]; then
+          echo "::error::Expected a regular data/tracking.json on main."
+          exit 1
+        fi
+        state=${BASH_REMATCH[2]}
+        git cat-file blob "$state" > "$data/tracking.json"
+        {
+          echo "main=$main"
+          echo "state=$state"
+        } >> "$GITHUB_OUTPUT"
