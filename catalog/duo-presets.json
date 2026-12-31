@@ -1,0 +1,29 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "duo-presets",
+  "name": "Duo Presets",
+  "author": "herobrinePR",
+  "description": "Automatically applies per-app presets for both screens, performance, fan speed and refresh rate on the Retroid Pocket Duo",
+  "category": "tools",
+  "tags": ["retroid-pocket-duo", "dual-screen", "privileged-access"],
+  "homepage": "https://github.com/herobrinePR/duo_presets",
+  "notes": {
+    "general": "Duo Presets uses Retroid's built-in PServer root service to apply and restore device settings."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "dev.duopresets.app",
+      "url": "https://github.com/herobrinePR/duo_presets",
+      "packs": ["toolkit", "full"],
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
