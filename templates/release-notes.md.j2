@@ -18,9 +18,9 @@
 {%- endmacro -%}
 
 {% macro credits(users) -%}
-{% if users %} by {% for user in users %}@{{ user.login|login }}
+{% if users %} (contributed by {% for user in users %}@{{ user.login|login }}
 {%- if user.prs %} in {% for pr in user.prs %}#{{ pr }}{% if not loop.last %}, {% endif %}{% endfor %}{% endif %}
-{%- if not loop.last %}, {% endif %}{% endfor %}{% endif %}
+{%- if not loop.last %}, {% endif %}{% endfor %}){% endif %}
 {%- endmacro -%}
 
 {% macro selection(ids) -%}
