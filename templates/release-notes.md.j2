@@ -1,6 +1,18 @@
 {# SPDX-FileCopyrightText: UnskippableSideQuest -#}
 {# SPDX-License-Identifier: GPL-3.0-or-later -#}
 
+{% set labels = {
+    'emulator': 'Emulator',
+    'recomps': 'Recomp / Port',
+    'pc-gaming': 'PC Gaming',
+    'frontend': 'Frontend',
+    'streaming': 'Streaming',
+    'tools': 'Tool',
+    'drivers': 'Driver',
+    'addons': 'Add-on',
+    'resources': 'Resource',
+} -%}
+
 {% macro channels(names) -%}
 {% for name in names %}{{ name|code }}{% if not loop.last %}, {% endif %}{% endfor %}
 {%- endmacro -%}
@@ -29,7 +41,7 @@ New to Obtainium? See the {{ 'installation instructions'|link(project.url ~ '#im
 Catalog changes that do not affect the packs.
 {% endif %}
 {%- for entry in entries %}
-- {% if entry.name %}{{ entry.name|markdown }}{% if title == 'Added' and entry.project.homepage %} - {{ entry.project.homepage|link(entry.project.homepage) }}{% endif %} ({{ entry.id|code }}){{ credits(entry.credits) }}{% else %}{{ entry.id|code }}{% endif %}
+- {% if entry.name %}{% if entry.category in labels %}[{{ labels[entry.category]|markdown }}] {% endif %}{{ entry.name|markdown }}{% if title == 'Added' and entry.project.homepage %} - {{ entry.project.homepage|link(entry.project.homepage) }}{% endif %}{{ credits(entry.credits) }}{% else %}{{ entry.id|code }}{% endif %}
 {%- if entry.settings %}
   - Project settings changed{% endif %}
 {%- for name, ids in entry.added.items() %}
