@@ -53,12 +53,17 @@
 
 ## 📥 Import the pack
 
+<details>
+<summary><strong>How to import the pack</strong></summary>
+
 1. Install [Obtainium](https://github.com/ImranR98/Obtainium/releases/latest).
 2. Choose your flavour from the **{{ 'releases page'|link(project.url ~ '/releases/latest') }}** and download it to your device. **{{ packs.standard.name|download(packs.standard.url) }}** is recommended for most users.
 3. In Obtainium, go to **Settings** > **Import/export**, tap **Obtainium import** and select the file.
-4. Go to **Settings** > **Appearance** and set **Group by** to **Category**.
-5. In **Apps**, select the pack under **Resources** and tap **Mark installed** to get notified when a new version of the pack is available.
-6. **Optional** - Go to **Settings** > **Updates** and enable **Only check installed and track-only apps for updates**.
+4. In **Apps**, select the pack and tap **Mark installed** to get notified when a new version of the pack is available.
+5. **Optional** - Go to **Settings** > **Updates** and enable **Only check installed and track-only apps for updates**.
+6. **Optional** - Go to **Settings** > **Appearance** and set **Group by** to **Category**. The pack will appear under **Resources**.
+
+</details>
 
 <a name="catalog-top"></a>
 
@@ -73,33 +78,34 @@
 {% endfor %}</p>
 
 {% endif -%}
+<details>
+<summary><strong>About the catalog and icons</strong></summary>
+
+Tap **Add** to import individual apps into Obtainium.
+
 - **Packs** - Lists the packs that include each channel. **Individual only** means the channel is available only through **Add**.
-- {{ icon('alternative-version') }} **Alternative version** - Install this version instead of the regular one. You can't have both installed at the same time.
+- {{ icon('alternative-version') }} **Alternative version** - This version replaces the regular one. You can't have both installed at the same time.
 - {{ icon('track-only') }} **Track only** - Not installable through Obtainium. Update notifications only.
 - {{ icon('archived') }} **Archived** - No longer maintained but still available for download.
 - {{ icon('dual-screen') }} **Dual screen** - Supports dual-screen devices.
 - {{ icon('privileged-access') }} **Privileged access** - Some features can use root, Shizuku or built-in wireless ADB.
 
-<details>
-<summary>About the catalog</summary>
+**Updates and versions**
 
-- Obtainium will notify you of pack updates only if you tap **Mark installed** in **Resources**.
+- Obtainium will notify you of pack updates only if you tap **Mark installed** for the pack in **Apps**.
 - Obtainium updates apps independently of pack releases.
 - Hover over shortened versions to see their full names. All dates are in UTC.
 
 </details>
 
-### VirusTotal
+<details>
+<summary><strong>How VirusTotal reports work</strong></summary>
+
+⚠️ **Zero detections do not guarantee that an app is safe. Always verify the source before installing.**
 
 Click any badge to view the full report.
 
-> [!IMPORTANT]
-> Zero detections do not guarantee that an app is safe. Always verify the source before installing.
-
-<details>
-<summary>How VirusTotal reports work</summary>
-
-- **Detections** - The badge shows how many vendors flagged the file as malicious or suspicious. Counts can change or differ from those shown on VirusTotal. Outages can delay updates.
+- **Detections** - The badge shows how many vendors flagged the file as malicious or suspicious. Counts can change or differ from those shown on VirusTotal.
 - **File** - The report covers the first file that matches the configured filters. APK selection happens before filtering by architecture, so your device may use a different APK.
 - **Analysis date** - The badge shows the date of the VirusTotal analysis in UTC.
 - **SHA-256** - A published hash allows an existing report to be reused without downloading the file. Compare the full hash in the report with the SHA-256 of your download.
