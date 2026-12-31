@@ -1,0 +1,27 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "pocketnt",
+  "name": "PocketNT",
+  "author": "everettjf",
+  "description": "Runs Windows games and applications on ARM64 Android devices using a user-mode NT kernel",
+  "category": "pc-gaming",
+  "tags": ["windows", "dual-screen"],
+  "homepage": "https://pocketnt.com/",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.pocketnt.app",
+      "url": "https://github.com/everettjf/PocketNT",
+      "packs": ["standard", "full"],
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "apkFilterRegEx": "^PocketNT-.*\\.apk$",
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
