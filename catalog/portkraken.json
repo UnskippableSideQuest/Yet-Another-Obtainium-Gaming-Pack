@@ -1,0 +1,30 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "portkraken",
+  "name": "PortKraken",
+  "author": "PrayasJ",
+  "description": "Installs and updates native Android game ports and runs Windows games through Wine",
+  "category": "recomps",
+  "tags": ["multi", "dual-screen"],
+  "homepage": "https://prayasj.github.io/portkraken/",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "io.github.prayasj.portkraken",
+      "url": "https://github.com/PrayasJ/portkraken",
+      "packs": ["standard", "full"],
+      "notes": {
+        "resolution": "Follow the release marked Latest because the repository also publishes Windows helpers separately. Select portkraken.apk and strip the leading v from the tag to match the Android version name."
+      },
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "apkFilterRegEx": "^portkraken\\.apk$",
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
