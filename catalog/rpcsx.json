@@ -40,7 +40,8 @@
         "verifyLatestTag": true,
         "apkFilterRegEx": "^rpcsx-release\\.apk$",
         "versionExtractionRegEx": "^v(.+)$",
-        "matchGroupToUse": "$1"
+        "matchGroupToUse": "$1",
+        "appName": "RPCSX (development)"
       }
     }
   }

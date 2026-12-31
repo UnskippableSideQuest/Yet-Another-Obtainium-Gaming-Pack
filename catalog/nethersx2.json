@@ -35,7 +35,8 @@
       "obtainium": {
         "filterReleaseTitlesByRegEx": "^NetherSX2 Classic v?[0-9]+(?:\\.[0-9]+)+$",
         "versionExtractionRegEx": "^v?(.+)$",
-        "matchGroupToUse": "v$1-3668"
+        "matchGroupToUse": "v$1-3668",
+        "appName": "NetherSX2 (classic)"
       }
     }
   }

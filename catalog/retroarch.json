@@ -48,7 +48,8 @@
         "overrideSource": "HTML",
         "customLinkFilterRegex": "/\\d{4}-\\d{2}-\\d{2}-RetroArch\\.apk$",
         "versionExtractionRegEx": "\\d{4}-\\d{2}-\\d{2}",
-        "versionDetection": false
+        "versionDetection": false,
+        "appName": "RetroArch (nightly)"
       }
     }
   }

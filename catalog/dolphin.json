@@ -39,7 +39,8 @@
         "customLinkFilterRegex": "^https://dl\\.dolphin-emu\\.org/.+/dolphin-[^/]+\\.apk$",
         "matchLinksOutsideATags": true,
         "versionExtractionRegEx": "/dolphin-(?:master-)?([^/]+)\\.apk$",
-        "matchGroupToUse": "$1"
+        "matchGroupToUse": "$1",
+        "appName": "Dolphin (dev)"
       }
     }
   }
