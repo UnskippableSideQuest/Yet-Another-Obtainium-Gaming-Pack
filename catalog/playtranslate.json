@@ -1,0 +1,26 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "playtranslate",
+  "name": "PlayTranslate",
+  "author": "dominostars",
+  "description": "Translates on-screen game text in real time with offline translation, dictionary lookups and Anki integration",
+  "category": "tools",
+  "tags": ["dual-screen"],
+  "homepage": "https://www.playtranslate.com/",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "com.playtranslate",
+      "url": "https://github.com/dominostars/playtranslate",
+      "packs": ["standard", "toolkit", "full"],
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
