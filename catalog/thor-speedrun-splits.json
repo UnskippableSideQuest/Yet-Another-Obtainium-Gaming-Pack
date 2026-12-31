@@ -5,7 +5,7 @@
   "author": "JonJon2005",
   "description": "Times speedruns and tracks splits on the second screen of the AYN Thor and Retroid Pocket Duo",
   "category": "tools",
-  "tags": ["ayn-thor", "dual-screen"],
+  "tags": ["ayn-thor", "retroid-pocket-duo", "dual-screen"],
   "homepage": "https://github.com/JonJon2005/Thor-SpeedrunSplits",
   "channels": {
     "main": {
