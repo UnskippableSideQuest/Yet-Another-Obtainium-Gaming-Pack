@@ -16,7 +16,7 @@
       "mode": "analyze",
       "packageId": "app.nanostack.pixelguide",
       "url": "https://github.com/rexmont/Pixel-Guide-Android",
-      "packs": ["toolkit", "full"],
+      "packs": ["standard", "toolkit", "full"],
       "obtainium": {
         "fallbackToOlderReleases": false,
         "verifyLatestTag": true,

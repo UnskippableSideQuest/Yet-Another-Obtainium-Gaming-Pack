@@ -17,7 +17,7 @@
       "mode": "analyze",
       "packageId": "com.magneticchen.daijishou",
       "url": "https://github.com/TapiocaFox/Daijishou",
-      "packs": ["standard", "full"],
+      "packs": ["full"],
       "notes": {
         "resolution": "Remove the release tag's leading v to match the Android version name."
       },

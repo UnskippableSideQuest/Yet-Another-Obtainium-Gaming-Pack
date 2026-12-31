@@ -14,7 +14,7 @@
       "mode": "analyze",
       "packageId": "io.github.sds100.keymapper",
       "url": "https://github.com/keymapperorg/KeyMapper",
-      "packs": ["toolkit", "full"],
+      "packs": ["standard", "toolkit", "full"],
       "notes": {
         "resolution": "The GitHub release APK appends -foss to the Android version name."
       },

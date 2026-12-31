@@ -14,7 +14,7 @@
       "mode": "analyze",
       "packageId": "com.easywolf.engine",
       "url": "https://github.com/Mysterken/EasyWolf",
-      "packs": ["full"],
+      "packs": ["standard", "full"],
       "obtainium": {
         "fallbackToOlderReleases": false,
         "verifyLatestTag": true,

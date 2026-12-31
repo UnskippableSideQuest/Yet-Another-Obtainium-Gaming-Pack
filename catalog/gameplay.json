@@ -18,7 +18,7 @@
       "mode": "analyze",
       "packageId": "app.gameplay",
       "url": "https://github.com/intercontinentalmassacre/Gameplay",
-      "packs": ["standard", "full"],
+      "packs": ["full"],
       "obtainium": {
         "fallbackToOlderReleases": false,
         "verifyLatestTag": true,

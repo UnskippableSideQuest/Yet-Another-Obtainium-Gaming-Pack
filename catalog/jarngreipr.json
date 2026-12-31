@@ -17,7 +17,7 @@
       "mode": "analyze",
       "packageId": "jr.brian.home",
       "url": "https://github.com/BrianJr03/Jarngreipr",
-      "packs": ["full"],
+      "packs": ["standard", "full"],
       "notes": {
         "resolution": "Select the standard APK and exclude the hidden variant with the h suffix. Strip the tag's leading v to match the Android version name."
       },

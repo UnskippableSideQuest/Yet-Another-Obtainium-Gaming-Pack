@@ -14,7 +14,7 @@
       "mode": "analyze",
       "packageId": "com.recompboy",
       "url": "https://github.com/zmolabs/recomp-boy",
-      "packs": ["full"],
+      "packs": ["standard", "full"],
       "obtainium": {
         "fallbackToOlderReleases": false,
         "verifyLatestTag": true,

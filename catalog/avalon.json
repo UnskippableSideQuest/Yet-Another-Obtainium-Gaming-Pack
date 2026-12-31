@@ -18,7 +18,7 @@
       "mode": "analyze",
       "packageId": "dev.avalon.launcher",
       "url": "https://github.com/adrigm/avalon-releases",
-      "packs": ["standard", "full"],
+      "packs": ["full"],
       "obtainium": {
         "includePrereleases": true,
         "fallbackToOlderReleases": false,

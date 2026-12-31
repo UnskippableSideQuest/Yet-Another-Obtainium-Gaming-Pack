@@ -13,7 +13,7 @@
       "mode": "analyze",
       "packageId": "org.localsend.localsend_app",
       "url": "https://github.com/localsend/localsend",
-      "packs": ["toolkit", "full"],
+      "packs": ["standard", "toolkit", "full"],
       "notes": {
         "resolution": "Keep the three architecture-specific APKs for direct installation. The Google Play build uses a different version code series."
       },

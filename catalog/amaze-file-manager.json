@@ -14,7 +14,7 @@
       "mode": "analyze",
       "packageId": "com.amaze.filemanager",
       "url": "https://github.com/TeamAmaze/AmazeFileManager",
-      "packs": ["toolkit", "full"],
+      "packs": ["standard", "toolkit", "full"],
       "obtainium": {
         "fallbackToOlderReleases": false,
         "verifyLatestTag": true,
