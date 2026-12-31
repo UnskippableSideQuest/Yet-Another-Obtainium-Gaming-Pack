@@ -62,13 +62,13 @@
   "alpine/main": [
     {
       "configHash": "f1ccee1ef7d53487",
-      "filename": "Alpine-test-2.0.959-Thor-Max.apk",
-      "version": "2.0.959",
-      "sha256": "c0e8a6fa3363b82a96c89ccc544e426ecb3c2cb15092aed37599c74753db51ac",
+      "filename": "Alpine-test-2.0.1006-Thor-Max.apk",
+      "version": "2.0.1006",
+      "sha256": "8f48bdddde4f3d73d9eb4cd7bf7654bab3dd1312defa218c8513eb140fbf1611",
       "vt": null,
       "vtAnalysisDate": null,
       "vtSavedDate": null,
-      "size": 55053909
+      "size": 55897766
     }
   ],
   "amaze-file-manager/main": [
@@ -110,13 +110,13 @@
   "argosy-launcher/main": [
     {
       "configHash": "d24d3fb40d21d8da",
-      "filename": "argosy-v3.16.0-arm32.apk",
-      "version": "v3.16.0",
-      "sha256": "a046f32253028ab036ef2434e1134dde52eacb8bf311c900525b2dd71332c5b4",
-      "vt": "0/68",
-      "vtAnalysisDate": 1798627412,
-      "vtSavedDate": 1798631588,
-      "size": 30557667
+      "filename": "argosy-v3.16.2-arm32.apk",
+      "version": "v3.16.2",
+      "sha256": "02f4fcec6ee6d4a5c8e845209a757a4578ca4044cf174538c4c886b03a20b49e",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 30576535
     }
   ],
   "armada/main": [
@@ -173,9 +173,9 @@
       "filename": "ARMSX2-nightly-20261230-dd307bf4df-Android-arm64.apk",
       "version": "1798651034000000",
       "sha256": "c2f3aad9ffdfa8ba4ed6a3b8953acef5f983b6bff736a799097753afc9994fc0",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/67",
+      "vtAnalysisDate": 1798659040,
+      "vtSavedDate": 1798709427,
       "size": 66947405
     }
   ],
@@ -218,13 +218,13 @@
   "avalon/main": [
     {
       "configHash": "9726711caa238185",
-      "filename": "avalon-0.9.0-beta.38.apk",
-      "version": "0.9.0-beta.38",
-      "sha256": "6671d3d542e21d34e56a13cfd4ae88acfc3776f70fcd5f19373842830053aada",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
-      "size": 185560803
+      "filename": "avalon-0.9.0-beta.39.apk",
+      "version": "0.9.0-beta.39",
+      "sha256": "f1b06cc4001d32a5e213c92ea45b51b62c84c6cf5ad49f948254d8ee9ff4fcf9",
+      "vt": "0/59",
+      "vtAnalysisDate": 1798701369,
+      "vtSavedDate": 1798709220,
+      "size": 185610171
     }
   ],
   "aynramscript/main": [
@@ -278,13 +278,13 @@
   "banners-turnip/main": [
     {
       "configHash": "378c5acdd182ab22",
-      "filename": "Turnip-v27.0.0-20261230-r3.zip",
-      "version": "v27.0.0-20261230-r3",
-      "sha256": "c8ab97c6912ec6be169ad4eaa03bd31be7f558fe4abb3a2f082d5152099f8f16",
+      "filename": "Turnip-v27.0.0-20261231-r2.zip",
+      "version": "v27.0.0-20261231-r2",
+      "sha256": "c9fba9530a532409420bfa0239410e7d6d0adcedcf5c06528e4a82d61199bdd4",
       "vt": null,
       "vtAnalysisDate": null,
       "vtSavedDate": null,
-      "size": 2634410
+      "size": 2638147
     }
   ],
   "bettersuspend/main": [
@@ -446,13 +446,13 @@
   "dolphin/dev": [
     {
       "configHash": "28c4a8518eeb460a",
-      "filename": "dolphin-master-2612-108.apk",
-      "version": "2612-108",
-      "sha256": "824b6b6e66853f3df011d1fcacb5e1dc1baa8332a9b3e8bab91ea4bd4df27391",
-      "vt": "0/61",
-      "vtAnalysisDate": 1798582819,
-      "vtSavedDate": 1798601917,
-      "size": 22545495
+      "filename": "dolphin-master-2612-114.apk",
+      "version": "2612-114",
+      "sha256": "76663934d33cf4bf1da523fe08a3a2d5477ef22ef31d93d564031e523c510c9c",
+      "vt": "0/66",
+      "vtAnalysisDate": 1798693746,
+      "vtSavedDate": 1798709027,
+      "size": 22553687
     }
   ],
   "dolphin/main": [
@@ -926,13 +926,13 @@
   "md-companion/main": [
     {
       "configHash": "25d78d04f49231c7",
-      "filename": "MDCompanion-0.71-android.apk",
-      "version": "0.71",
-      "sha256": "6777fb7ef6973dd5e0083cda9da83e7c456f0602ed8478346cdd97b0bd9bfe01",
-      "vt": "0/68",
-      "vtAnalysisDate": 1798424146,
-      "vtSavedDate": 1798451867,
-      "size": 27579063
+      "filename": "MDCompanion-0.72-android.apk",
+      "version": "0.72",
+      "sha256": "3fbb3eda344d6b4e8d360a624f076bc744e1d91fefd743d495b56570a54a5812",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 31306423
     }
   ],
   "melonds/main": [
@@ -1227,12 +1227,12 @@
     {
       "configHash": "73808e101795550e",
       "filename": "app-universal-release.apk",
-      "version": "2.0.3",
-      "sha256": "74707e1971b06eafdaf6daaee87edd7a4a68d8ecbc01b541bf1dc561ebde65b6",
-      "vt": "0/67",
-      "vtAnalysisDate": 1798082243,
-      "vtSavedDate": 1798139010,
-      "size": 85448304
+      "version": "2.1.0",
+      "sha256": "d9ce8856ab5db3dd927b6b1987a9e56893b69c664c0c0efe60ffbb5f688b51a9",
+      "vt": "0/65",
+      "vtAnalysisDate": 1798672679,
+      "vtSavedDate": 1798709283,
+      "size": 85818749
     }
   ],
   "pixel-navigator/main": [
@@ -1274,13 +1274,13 @@
   "pocket-bolts/main": [
     {
       "configHash": "fadeac14698bc270",
-      "filename": "PocketBolts-0.9.12.apk",
-      "version": "0.9.12",
-      "sha256": "92cea380b9cfcf32bed1fd83355a832b8d6198cfa46e4682206220c58afdaac8",
-      "vt": "0/65",
-      "vtAnalysisDate": 1798627440,
-      "vtSavedDate": 1798631604,
-      "size": 6406814
+      "filename": "PocketBolts-0.9.13.apk",
+      "version": "0.9.13",
+      "sha256": "37261a48545ae4e8932d7eafb954830d242066b1560b011c5cd073b8bbf09737",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 6406594
     }
   ],
   "pocket-nuts/main": [
@@ -1311,12 +1311,12 @@
     {
       "configHash": "6e9b383ab0afc049",
       "filename": "pocket-ui-android.apk",
-      "version": "1.0.2-android.2",
-      "sha256": "392f1d6867bee403e99f5acee79c8e2c773347f1b3adedd975d57a0304db323b",
-      "vt": "0/67",
-      "vtAnalysisDate": 1798385331,
-      "vtSavedDate": 1798394083,
-      "size": 78067148
+      "version": "1.0.2-android.3",
+      "sha256": "01d53ed44e8bf66e6995559c65c95d5aaeb30e5fd5c7f80d1a9fcd87204c2318",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 78063052
     }
   ],
   "pokedaisy/main": [
@@ -1430,13 +1430,13 @@
   "retro-tracks/main": [
     {
       "configHash": "f253361ab2d8b9cb",
-      "filename": "RetroTracks-0.8.3.apk",
-      "version": "0.8.3",
-      "sha256": "0c1b41a1a92c03714c4427995e05327eb11af95a3c24c86c2558d37fd1a14874",
-      "vt": "0/68",
-      "vtAnalysisDate": 1798601870,
-      "vtSavedDate": 1798627599,
-      "size": 46783566
+      "filename": "RetroTracks-0.8.4.apk",
+      "version": "0.8.4",
+      "sha256": "767796361b84c3d11c60abf507ce462dce92be1001145089f8d40e8c057b638a",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 47807566
     }
   ],
   "retroarch/main": [
@@ -1454,13 +1454,13 @@
   "retroarch/nightly": [
     {
       "configHash": "0ad7842381b1b29e",
-      "filename": "2026-12-30-RetroArch.apk",
-      "version": "2026-12-30",
-      "sha256": "48991f32899d328649e3c0b6092b59787d592c3f9c9f84e7ccae33917f078b01",
-      "vt": "0/47",
-      "vtAnalysisDate": 1798618494,
-      "vtSavedDate": 1798627359,
-      "size": 231427377
+      "filename": "2026-12-31-RetroArch.apk",
+      "version": "2026-12-31",
+      "sha256": "0d5d1d72f12e74392c8897b53ef5e86a7f1bf8047b8ec868fdc09eda1a2dc509",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 232192438
     }
   ],
   "retrohrai/main": [
@@ -1526,13 +1526,13 @@
   "sleepmanager/main": [
     {
       "configHash": "633280252f4fdd64",
-      "filename": "SleepManager-0.9.1.apk",
-      "version": "0.9.1",
-      "sha256": "d6b34b03a0a22369969fce80470161beb74a9702dd70369a30dafb2602736105",
-      "vt": "0/59",
-      "vtAnalysisDate": 1798078888,
-      "vtSavedDate": 1798139074,
-      "size": 4332946
+      "filename": "SleepManager-1.0.0.apk",
+      "version": "1.0.0",
+      "sha256": "026e4ddcc6cc1f5386a13f9096b649f309f52252aa64c3b446f98f3346428c53",
+      "vt": "0/68",
+      "vtAnalysisDate": 1798699705,
+      "vtSavedDate": 1798709379,
+      "size": 4156521
     }
   ],
   "slot/main": [
@@ -1766,13 +1766,13 @@
   "vita3k/main": [
     {
       "configHash": "b0788960ff626720",
-      "filename": "vita3k-4830-482b41a79-android.apk",
-      "version": "4830",
-      "sha256": "5c85a4d971732811b2a83f082ef707c20c07274df97c1863af96855fa637c223",
-      "vt": "0/68",
-      "vtAnalysisDate": 1798636917,
-      "vtSavedDate": 1798659055,
-      "size": 30437939
+      "filename": "vita3k-4833-987de2e88-android.apk",
+      "version": "4833",
+      "sha256": "fcf3f6a706930fd3cb56562f49497884743b8a9d8df9654c92f552e140ca6654",
+      "vt": "0/66",
+      "vtAnalysisDate": 1798699472,
+      "vtSavedDate": 1798709123,
+      "size": 30438915
     }
   ],
   "voimathor/main": [
