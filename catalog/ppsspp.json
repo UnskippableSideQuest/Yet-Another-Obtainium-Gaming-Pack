@@ -17,7 +17,7 @@
       "mode": "analyze",
       "packageId": "org.ppsspp.ppsspp",
       "url": "https://www.ppsspp.org/download/",
-      "packs": ["standard", "full"],
+      "packs": ["essentials", "standard", "full"],
       "notes": {
         "resolution": "The current Android APK appears before older releases. The page's softwareVersion preserves the dots that the download URL replaces with underscores."
       },

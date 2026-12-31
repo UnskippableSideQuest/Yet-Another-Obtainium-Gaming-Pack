@@ -17,7 +17,7 @@
       "mode": "analyze",
       "packageId": "dev.eden.eden_emulator",
       "url": "https://stable.eden-emu.dev/latest/release.json",
-      "packs": ["standard", "full"],
+      "packs": ["essentials", "standard", "full"],
       "obtainium": {
         "overrideSource": "HTML",
         "customLinkFilterRegex": "^https://stable\\.eden-emu\\.dev/v[^/]+/Eden-Android-[^/]+-standard\\.apk$",
@@ -33,7 +33,7 @@
       "mode": "analyze",
       "packageId": "dev.eden.eden_emulator.nightly",
       "url": "https://nightly.eden-emu.dev/latest/release.json",
-      "packs": ["standard", "full"],
+      "packs": ["essentials", "standard", "full"],
       "obtainium": {
         "overrideSource": "HTML",
         "customLinkFilterRegex": "^https://nightly\\.eden-emu\\.dev/v[^/]+/Eden-Android-[^/]+-standard\\.apk$",

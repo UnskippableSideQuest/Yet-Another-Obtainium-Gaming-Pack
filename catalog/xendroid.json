@@ -14,7 +14,7 @@
       "mode": "analyze",
       "packageId": "xendroid.compose",
       "url": "https://github.com/rfandango/XenDroid",
-      "packs": ["standard", "full"],
+      "packs": ["essentials", "standard", "full"],
       "notes": {
         "resolution": "The Android version name is the short commit hash without the XenDroid- prefix used in release tags."
       },

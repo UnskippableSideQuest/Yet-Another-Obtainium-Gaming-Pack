@@ -14,7 +14,7 @@
       "mode": "analyze",
       "packageId": "info.cemu.cemu.watermelonu",
       "url": "https://github.com/SapphireRhodonite/Cemu",
-      "packs": ["standard", "full"],
+      "packs": ["essentials", "standard", "full"],
       "obtainium": {
         "fallbackToOlderReleases": false,
         "verifyLatestTag": true,

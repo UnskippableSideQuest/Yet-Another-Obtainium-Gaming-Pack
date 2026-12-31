@@ -17,7 +17,7 @@
       "mode": "analyze",
       "packageId": "com.nanodata.armsx",
       "url": "https://github.com/ARMSX2/ARMSX1",
-      "packs": ["standard", "full"],
+      "packs": ["essentials", "standard", "full"],
       "obtainium": {
         "fallbackToOlderReleases": false,
         "verifyLatestTag": true

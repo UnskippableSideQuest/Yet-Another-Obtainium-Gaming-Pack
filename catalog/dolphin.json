@@ -17,7 +17,7 @@
       "mode": "analyze",
       "packageId": "org.dolphinemu.dolphinemu",
       "url": "https://dolphin-emu.org/update/latest/beta",
-      "packs": ["standard", "full"],
+      "packs": ["essentials", "standard", "full"],
       "preferred": true,
       "obtainium": {
         "overrideSource": "HTML",

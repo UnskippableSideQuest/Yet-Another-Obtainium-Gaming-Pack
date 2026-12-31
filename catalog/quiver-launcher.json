@@ -14,7 +14,7 @@
       "mode": "analyze",
       "packageId": "com.quiverlauncher.app",
       "url": "https://github.com/QuiverLauncher/quiver-launcher",
-      "packs": ["standard", "full"],
+      "packs": ["essentials", "standard", "full"],
       "notes": {
         "resolution": "Follow the stable release marked Latest on GitHub and remove the tag's leading v to match the Android version name."
       },

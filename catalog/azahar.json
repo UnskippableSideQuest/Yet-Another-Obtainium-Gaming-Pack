@@ -17,7 +17,7 @@
       "mode": "analyze",
       "packageId": "org.azahar_emu.azahar",
       "url": "https://github.com/azahar-emu/azahar",
-      "packs": ["standard", "full"],
+      "packs": ["essentials", "standard", "full"],
       "obtainium": {
         "fallbackToOlderReleases": false,
         "verifyLatestTag": true,

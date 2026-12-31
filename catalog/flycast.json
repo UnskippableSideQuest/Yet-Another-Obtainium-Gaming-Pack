@@ -17,7 +17,7 @@
       "mode": "analyze",
       "packageId": "com.flycast.emulator",
       "url": "https://github.com/flyinghead/flycast",
-      "packs": ["standard", "full"],
+      "packs": ["essentials", "standard", "full"],
       "notes": {
         "resolution": "Use the release tag for updates because the Android version name can include a commit count and Git hash."
       },

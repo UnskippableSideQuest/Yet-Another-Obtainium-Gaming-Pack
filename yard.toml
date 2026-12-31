@@ -18,19 +18,24 @@ tags = [
 [export.obtainium]
 directory = "dist"
 
+[export.obtainium.packs.essentials]
+name = "Essentials"
+description = "A starter selection of gaming apps and tools. Recommended for most users."
+filename = "obtainium-gaming-pack-essentials.json"
+
 [export.obtainium.packs.standard]
 name = "Standard"
-description = "Recommended selection for most users."
+description = "All emulators, recomps and ports. Selected PC gaming apps and tools. No GPU drivers or add-ons."
 filename = "obtainium-gaming-pack-standard.json"
 
 [export.obtainium.packs.toolkit]
 name = "Toolkit"
-description = "Gaming tools, GPU drivers, and add-ons."
+description = "All gaming tools, GPU drivers, and add-ons."
 filename = "obtainium-gaming-pack-toolkit.json"
 
 [export.obtainium.packs.full]
 name = "Full"
-description = "Extended selection including alternative versions and nightly builds."
+description = "The complete catalog, including alternative versions and nightly builds."
 filename = "obtainium-gaming-pack-full.json"
 
 [templates]

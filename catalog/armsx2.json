@@ -18,7 +18,7 @@
       "mode": "analyze",
       "packageId": "com.armsx2",
       "url": "https://github.com/ARMSX2/ARMSX2",
-      "packs": ["standard", "full"],
+      "packs": ["essentials", "standard", "full"],
       "notes": {
         "general": "Keep all stable APKs available. They share the same ABI but target different Android versions and ARM instruction sets."
       },

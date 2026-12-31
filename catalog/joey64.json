@@ -14,7 +14,7 @@
       "mode": "analyze",
       "packageId": "com.joeysretro.joey64",
       "url": "https://github.com/JoeysRetroHandhelds/Joey64",
-      "packs": ["standard", "full"],
+      "packs": ["essentials", "standard", "full"],
       "obtainium": {
         "fallbackToOlderReleases": false,
         "verifyLatestTag": true

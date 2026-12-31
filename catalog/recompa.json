@@ -14,7 +14,7 @@
       "mode": "analyze",
       "packageId": "io.github.kalasyan.recompa",
       "url": "https://github.com/kalasyan/recompa",
-      "packs": ["standard", "full"],
+      "packs": ["essentials", "standard", "full"],
       "notes": {
         "resolution": "Follow the stable release linked from the official website. Strip the tag's leading v to match the Android version name."
       },

@@ -14,7 +14,7 @@
       "mode": "analyze",
       "packageId": "dev.nxnative.android.peanuts",
       "url": "https://github.com/igawa6/peanuts-native",
-      "packs": ["standard", "full"],
+      "packs": ["essentials", "standard", "full"],
       "notes": {
         "resolution": "The Android version name keeps the optional fourth hotfix number but omits the tag's leading v and trailing build suffix."
       },

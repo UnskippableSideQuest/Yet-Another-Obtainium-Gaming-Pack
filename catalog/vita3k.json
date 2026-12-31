@@ -18,7 +18,7 @@
       "mode": "analyze",
       "packageId": "org.vita3k.emulator",
       "url": "https://github.com/Vita3K/Vita3K-builds",
-      "packs": ["standard", "full"],
+      "packs": ["essentials", "standard", "full"],
       "obtainium": {
         "fallbackToOlderReleases": false,
         "verifyLatestTag": true,

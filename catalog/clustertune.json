@@ -18,7 +18,7 @@
       "mode": "analyze",
       "packageId": "com.aure.clustertune",
       "url": "https://github.com/AurelioB/ClusterTune",
-      "packs": ["standard", "toolkit", "full"],
+      "packs": ["essentials", "standard", "toolkit", "full"],
       "obtainium": {
         "fallbackToOlderReleases": false,
         "verifyLatestTag": true,

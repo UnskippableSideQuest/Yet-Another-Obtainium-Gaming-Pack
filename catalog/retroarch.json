@@ -17,7 +17,7 @@
       "mode": "analyze",
       "packageId": "com.retroarch",
       "url": "https://buildbot.libretro.com/stable/",
-      "packs": ["standard", "full"],
+      "packs": ["essentials", "standard", "full"],
       "preferred": true,
       "obtainium": {
         "overrideSource": "HTML",

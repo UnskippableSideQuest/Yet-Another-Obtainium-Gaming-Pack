@@ -14,7 +14,7 @@
       "mode": "analyze",
       "packageId": "com.pokedaisy.app",
       "url": "https://pokedaisy.com/releases/latest",
-      "packs": ["standard", "full"],
+      "packs": ["essentials", "standard", "full"],
       "obtainium": {
         "overrideSource": "HTML",
         "apkFilterRegEx": "PokeDaisy-[0-9.]+\\.apk$",

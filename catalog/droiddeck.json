@@ -17,7 +17,7 @@
       "mode": "analyze",
       "packageId": "com.droiddeck.launcher",
       "url": "https://github.com/Droid-Deck/DroidDeck",
-      "packs": ["standard", "full"],
+      "packs": ["essentials", "standard", "full"],
       "notes": {
         "resolution": "Select the standard APK because the AnTuTu, Ludashi and PUBG variants use different Android package IDs."
       },

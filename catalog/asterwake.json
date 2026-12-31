@@ -14,7 +14,7 @@
       "mode": "analyze",
       "packageId": "dev.asterwake.android",
       "url": "https://github.com/Link-248/asterwake",
-      "packs": ["standard", "full"],
+      "packs": ["essentials", "standard", "full"],
       "notes": {
         "resolution": "Skip releases of the optional Asterwake NPU package, which the app manages separately. Strip the leading v from the tag to match the Android version name."
       },

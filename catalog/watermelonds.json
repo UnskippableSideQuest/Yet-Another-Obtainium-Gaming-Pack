@@ -14,7 +14,7 @@
       "mode": "analyze",
       "packageId": "me.magnum.melondualds",
       "url": "https://github.com/SapphireRhodonite/WatermelonDS",
-      "packs": ["standard", "full"],
+      "packs": ["essentials", "standard", "full"],
       "notes": {
         "resolution": "WatermelonDS publishes some release candidates as regular GitHub releases. Match only stable APK filenames."
       },
