@@ -1,0 +1,29 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "idroid",
+  "name": "iDroid",
+  "author": "tiann",
+  "description": "Runs iOS, iPadOS and other Apple operating systems on Android with game controller support",
+  "category": "tools",
+  "tags": ["dual-screen", "privileged-access"],
+  "homepage": "https://idroid.run/",
+  "notes": {
+    "general": "iDroid can use Shizuku or root to scan for Wi-Fi networks in iOS and forward keyboard shortcuts to macOS."
+  },
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "dev.idroid.panel",
+      "url": "https://github.com/tiann/iDroid",
+      "packs": ["standard", "toolkit", "full"],
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "versionExtractionRegEx": "^v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
