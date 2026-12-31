@@ -49,9 +49,9 @@ You can add a project directly on GitHub by creating one file in [catalog/](cata
    | Category | Value | Use for | Required tags |
    | --- | --- | --- | --- |
    | Emulators | `emulator` | System emulators | At least one [system](config/tags_systems.json) |
-   | Recomps & Ports | `recomps` | Recompilations, ports and engine reimplementations | At least one [system](config/tags_systems.json) |
-   | Frontends | `frontend` | Game libraries and launchers | - |
+   | Recomps & Ports | `recomps` | Recompilations, ports, engine reimplementations and dedicated launchers | At least one [system](config/tags_systems.json) |
    | PC Gaming | `pc-gaming` | Local PC gaming and operating systems | At least one [operating system](config/tags_os.json) |
+   | Frontends | `frontend` | Game library management and launching games through emulators or shortcuts | - |
    | Streaming | `streaming` | Remote gaming | - |
    | Tools | `tools` | Gaming utilities | - |
    | Drivers | `drivers` | Hardware drivers | At least one [driver tag](config/tags_drivers.json) |

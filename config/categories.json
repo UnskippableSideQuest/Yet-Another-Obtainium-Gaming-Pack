@@ -39,12 +39,6 @@
       "computer"
     ]
   },
-  "frontend": {
-    "name": "Frontends",
-    "allowedTagGroups": [
-      "features"
-    ]
-  },
   "pc-gaming": {
     "name": "PC Gaming",
     "allowedTagGroups": [
@@ -53,6 +47,12 @@
     ],
     "requireAnyTagGroup": [
       "os"
+    ]
+  },
+  "frontend": {
+    "name": "Frontends",
+    "allowedTagGroups": [
+      "features"
     ]
   },
   "streaming": {

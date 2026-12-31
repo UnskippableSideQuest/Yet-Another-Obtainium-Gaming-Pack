@@ -391,8 +391,8 @@
       "enum": [
         "emulator",
         "recomps",
-        "frontend",
         "pc-gaming",
+        "frontend",
         "streaming",
         "tools",
         "drivers",
@@ -1579,27 +1579,6 @@
       "if": {
         "properties": {
           "category": {
-            "const": "frontend"
-          }
-        }
-      },
-      "then": {
-        "properties": {
-          "tags": {
-            "items": {
-              "enum": [
-                "dual-screen",
-                "privileged-access"
-              ]
-            }
-          }
-        }
-      }
-    },
-    {
-      "if": {
-        "properties": {
-          "category": {
             "const": "pc-gaming"
           }
         }
@@ -1626,6 +1605,27 @@
         "required": [
           "tags"
         ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "category": {
+            "const": "frontend"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "tags": {
+            "items": {
+              "enum": [
+                "dual-screen",
+                "privileged-access"
+              ]
+            }
+          }
+        }
       }
     },
     {
