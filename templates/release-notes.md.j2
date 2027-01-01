@@ -27,10 +27,9 @@
 {% for id in ids %}{{ packs[id].name|markdown }}{% if not loop.last %}, {% endif %}{% else %}Individual link only{% endfor %}
 {%- endmacro -%}
 
-{% set star_url = 'https://raw.githubusercontent.com/' ~ project.repository ~ '/refs/tags/' ~ tag ~ '/assets/icons/essentials.svg' -%}
 | Pack | Entries | Description |
 |---|---:|---|{% for pack in packs.values() %}
-| {% if pack.id == 'essentials' %}<picture><img src="{{ star_url|url }}" width="16" height="18" align="absmiddle" alt=""></picture>{% else %}📥{% endif %} **{{ pack.name|download(pack.url) }}** | {{ pack.count }} | {{ pack.description|cell }} |{% endfor %}
+| **{{ pack.name|download(pack.url) }}** | {{ pack.count }} | {{ pack.description|cell }} |{% endfor %}
 
 New to Obtainium? See the {{ 'installation instructions'|link(project.url ~ '#import-the-pack') }}.
 {%- for title, entries in [('Added', added), ('Changed', changed), ('Removed', removed), ('Maintenance', maintenance)] %}

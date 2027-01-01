@@ -58,7 +58,7 @@
 
 | Pack | Entries | Description |
 |---|---:|---|{% for pack in packs.values() %}
-| {% if pack.id == 'essentials' %}{{ icon('essentials') }}{% else %}📥{% endif %} **{{ pack.name|download(pack.url) }}** | {{ pack.count }} | {{ pack.description|cell }} |{% endfor %}
+| **{{ pack.name|download(pack.url) }}** | {{ pack.count }} | {{ pack.description|cell }} |{% endfor %}
 
 </details>
 
