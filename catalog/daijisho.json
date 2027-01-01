@@ -1,7 +1,7 @@
 {
   "$schema": "../catalog.schema.json",
-  "id": "daijisho-legacy",
-  "name": "Daijishō (Legacy)",
+  "id": "daijisho",
+  "name": "Daijishō",
   "author": "TapiocaFox",
   "description": "Retro game launcher for Android (legacy GitHub build)",
   "category": "frontend",
