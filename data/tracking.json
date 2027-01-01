@@ -77,9 +77,9 @@
       "filename": "Alpine-test-2.0.1055-Thor-Max.apk",
       "version": "2.0.1055",
       "sha256": "fdfbdc0346cec89fe50832d0024fb0fbbb1b0e4025c6d2ccfb2c5676b775e35a",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/68",
+      "vtAnalysisDate": 1798824105,
+      "vtSavedDate": 1798833080,
       "size": 58146562
     }
   ],
@@ -182,13 +182,13 @@
   "armsx2/nightly": [
     {
       "configHash": "92bd29f2fa33388d",
-      "filename": "ARMSX2-nightly-20261231-f02f7ba90b-Android-arm64.apk",
-      "version": "1798738383000000",
-      "sha256": "d1a474a434f1ac2d6b0bf867efdfe898a3f507cfde364bb2e9115da8225372bc",
-      "vt": "0/67",
-      "vtAnalysisDate": 1798772084,
-      "vtSavedDate": 1798802865,
-      "size": 67066189
+      "filename": "ARMSX2-nightly-20270101-962e9eb242-Android-arm64.apk",
+      "version": "1798824371000000",
+      "sha256": "a4ed7e0335eecbe39e967233ed7de7443782f270ac09ad193e1bff13eec46cbb",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 67049805
     }
   ],
   "armsx3/main": [
@@ -290,13 +290,13 @@
   "banners-turnip/main": [
     {
       "configHash": "378c5acdd182ab22",
-      "filename": "Turnip-v27.0.0-20270101.zip",
-      "version": "v27.0.0-20270101",
-      "sha256": "75aa979aebc5ee6fecc358e4e826cdc3070bede30104c65c01adddaeab7932fb",
-      "vt": "0/67",
-      "vtAnalysisDate": 1798803362,
-      "vtSavedDate": 1798824359,
-      "size": 2638381
+      "filename": "Turnip-v27.0.0-20270101-r2.zip",
+      "version": "v27.0.0-20270101-r2",
+      "sha256": "64e8917e54e38d3981a9c5a04f1d2eb78fe875f83e08ab4ba73275969a9bc2b3",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 2639132
     }
   ],
   "bettersuspend/main": [
@@ -461,9 +461,9 @@
       "filename": "DirectGames-0.8.9.apk",
       "version": "0.8.9",
       "sha256": "e66a04b6e1a8e8d01744388db486dbf25a2c714c72745f88b005b2c664e4db9f",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "14/63",
+      "vtAnalysisDate": 1798824169,
+      "vtSavedDate": 1798833097,
       "size": 113935524
     }
   ],
@@ -1382,12 +1382,12 @@
   "pocketnt/main": [
     {
       "configHash": "0cb5f729c7c101f0",
-      "filename": "PocketNT-0.6.2.apk",
-      "version": "0.6.2",
-      "sha256": "06885509b89dd9d80a345537bf85908d106870ca2a4145af4ebb343ee6368add",
-      "vt": "9/69",
-      "vtAnalysisDate": 1798823433,
-      "vtSavedDate": 1798824183,
+      "filename": "PocketNT-0.6.3.apk",
+      "version": "0.6.3",
+      "sha256": "264ed3a55f883a4d2e1f97b072c2057396999c386f4b70ec1b93f4e3f475e18d",
+      "vt": "9/67",
+      "vtAnalysisDate": 1798828571,
+      "vtSavedDate": 1798833032,
       "size": 9182142
     }
   ],
@@ -2093,9 +2093,9 @@
       "filename": "ZNeko-Launcher.apk",
       "version": "v0.7.11",
       "sha256": "c5a409cf4384970782ed59f8631b0b8e118e029e37c196b30f0cde014e40ad95",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/67",
+      "vtAnalysisDate": 1798824232,
+      "vtSavedDate": 1798833112,
       "size": 4565119
     }
   ]
