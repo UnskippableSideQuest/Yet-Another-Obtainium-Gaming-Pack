@@ -74,13 +74,13 @@
   "alpine/main": [
     {
       "configHash": "f1ccee1ef7d53487",
-      "filename": "Alpine-test-2.0.1046-Thor-Max.apk",
-      "version": "2.0.1046",
-      "sha256": "08a5b1a396305f7f4fe9611ed8aa9947e5b36d4576837a05ba08ac96341dcd83",
-      "vt": "0/68",
-      "vtAnalysisDate": 1798802903,
-      "vtSavedDate": 1798803041,
-      "size": 57917186
+      "filename": "Alpine-test-2.0.1055-Thor-Max.apk",
+      "version": "2.0.1055",
+      "sha256": "fdfbdc0346cec89fe50832d0024fb0fbbb1b0e4025c6d2ccfb2c5676b775e35a",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 58146562
     }
   ],
   "amaze-file-manager/main": [
@@ -230,13 +230,13 @@
   "avalon/main": [
     {
       "configHash": "9726711caa238185",
-      "filename": "avalon-0.9.0-beta.40.apk",
-      "version": "0.9.0-beta.40",
-      "sha256": "0f3c0a4a1a870a45028c27107ff09ba69e9b9abe977fbb62d70d1d2a2a27ffdd",
-      "vt": "0/63",
-      "vtAnalysisDate": 1798770758,
-      "vtSavedDate": 1798803169,
-      "size": 185612727
+      "filename": "avalon-0.9.0-beta.41.apk",
+      "version": "0.9.0-beta.41",
+      "sha256": "c18e07d4890c9dc2415b73852f94e50f26615c13012b5f61a19f273eb45d41cf",
+      "vt": "0/66",
+      "vtAnalysisDate": 1798816482,
+      "vtSavedDate": 1798824199,
+      "size": 185649988
     }
   ],
   "aynramscript/main": [
@@ -293,9 +293,9 @@
       "filename": "Turnip-v27.0.0-20270101.zip",
       "version": "v27.0.0-20270101",
       "sha256": "75aa979aebc5ee6fecc358e4e826cdc3070bede30104c65c01adddaeab7932fb",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/67",
+      "vtAnalysisDate": 1798803362,
+      "vtSavedDate": 1798824359,
       "size": 2638381
     }
   ],
@@ -458,13 +458,13 @@
   "directgames/main": [
     {
       "configHash": "d5648ae70a7017a3",
-      "filename": "DirectGames-0.8.8.apk",
-      "version": "0.8.8",
-      "sha256": "b00c284d7e8cb1098de4ae90db00be21b72b72723fa915b38ec5bdcde61642f6",
-      "vt": "14/63",
-      "vtAnalysisDate": 1798790321,
-      "vtSavedDate": 1798803105,
-      "size": 113675868
+      "filename": "DirectGames-0.8.9.apk",
+      "version": "0.8.9",
+      "sha256": "e66a04b6e1a8e8d01744388db486dbf25a2c714c72745f88b005b2c664e4db9f",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 113935524
     }
   ],
   "dolphin/dev": [
@@ -557,9 +557,9 @@
       "filename": "duo-presets-1.0.0.apk",
       "version": "1.0.0",
       "sha256": "67a9e8b749b55475329d266a7a8802e4777829264f92553b12664cf7440f3410",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/68",
+      "vtAnalysisDate": 1798803237,
+      "vtSavedDate": 1798824327,
       "size": 23109614
     }
   ],
@@ -569,9 +569,9 @@
       "filename": "easywolf-android.apk",
       "version": "0.2.0",
       "sha256": "7ba6a65f883136d13d797e0f42c8426958afd34c21e1180cca410ea92aec30c9",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/67",
+      "vtAnalysisDate": 1798803077,
+      "vtSavedDate": 1798824311,
       "size": 15697911
     }
   ],
@@ -830,13 +830,13 @@
   "idroid/main": [
     {
       "configHash": "d2e09b439779478f",
-      "filename": "iDroid-v0.15.1.apk",
-      "version": "0.15.1",
-      "sha256": "70450952af10d33b318b9e22bfb71b3aa67a6378235a6089bab0df44dbc9384d",
-      "vt": "0/65",
-      "vtAnalysisDate": 1798791632,
-      "vtSavedDate": 1798803249,
-      "size": 44699164
+      "filename": "iDroid-v0.15.2.apk",
+      "version": "0.15.2",
+      "sha256": "3d123f3dabefcaa2dd514305bf894dc46200836b91f527258bb9d42c387570ff",
+      "vt": "0/59",
+      "vtAnalysisDate": 1798822965,
+      "vtSavedDate": 1798824247,
+      "size": 44698944
     }
   ],
   "iisu/main": [
@@ -1382,13 +1382,13 @@
   "pocketnt/main": [
     {
       "configHash": "0cb5f729c7c101f0",
-      "filename": "PocketNT-0.6.1.apk",
-      "version": "0.6.1",
-      "sha256": "f727fbced0069cc52cdd622987e6b6a47338ebdd0fea23f623c1210a674475cb",
+      "filename": "PocketNT-0.6.2.apk",
+      "version": "0.6.2",
+      "sha256": "06885509b89dd9d80a345537bf85908d106870ca2a4145af4ebb343ee6368add",
       "vt": "9/69",
-      "vtAnalysisDate": 1798803124,
-      "vtSavedDate": 1798803153,
-      "size": 8649389
+      "vtAnalysisDate": 1798823433,
+      "vtSavedDate": 1798824183,
+      "size": 9182142
     }
   ],
   "pokedaisy/main": [
@@ -1407,12 +1407,12 @@
     {
       "configHash": "3459ef80d9c59269",
       "filename": "portkraken.apk",
-      "version": "1.7.3",
-      "sha256": "6cc62264a7ee9a9c0838db6c57e7fcbc5fd3a7d3ef92b135a0b4d70f2704c55d",
-      "vt": "0/68",
-      "vtAnalysisDate": 1798756949,
-      "vtSavedDate": 1798803089,
-      "size": 16421310
+      "version": "1.8.1",
+      "sha256": "63d6c74e2a30f0b88170e1153a84872fa55b6b9b03155249152d6f5f3a86264b",
+      "vt": "0/67",
+      "vtAnalysisDate": 1798810841,
+      "vtSavedDate": 1798824119,
+      "size": 16455360
     }
   ],
   "ppsspp-duo/main": [
@@ -1517,9 +1517,9 @@
       "filename": "RetroTracks-0.8.5.apk",
       "version": "0.8.5",
       "sha256": "08b3d8bdcb4679a1a60f9b40bd3deb1abc4c935eff09d501905689f86949344b",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/66",
+      "vtAnalysisDate": 1798803314,
+      "vtSavedDate": 1798824343,
       "size": 51573206
     }
   ],
@@ -1541,9 +1541,9 @@
       "filename": "2027-01-01-RetroArch.apk",
       "version": "2027-01-01",
       "sha256": "99f352eddd3c2df8da18de0c3bc82ee6bb09d87eac7d3907ec91ac451b7af834",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/49",
+      "vtAnalysisDate": 1798812394,
+      "vtSavedDate": 1798824263,
       "size": 217379494
     }
   ],
@@ -1853,9 +1853,9 @@
       "filename": "vita3k-4849-22790fda3-android.apk",
       "version": "4849",
       "sha256": "b67ab5eb2ef5c54ddfeec36b2be21f43209fa77c565fd050e04b52e68a9d428b",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/67",
+      "vtAnalysisDate": 1798802983,
+      "vtSavedDate": 1798824279,
       "size": 30439183
     }
   ],
@@ -2033,9 +2033,9 @@
       "filename": "obtainium-gaming-pack-full.json",
       "version": "v2027.1.0",
       "sha256": "3068c8d3a303c3ca02d3f4c144475a55bca3fcfa34d3169332edebcbb62392a5",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/59",
+      "vtAnalysisDate": 1798803425,
+      "vtSavedDate": 1798824391,
       "size": 70299
     }
   ],
@@ -2045,9 +2045,9 @@
       "filename": "obtainium-gaming-pack-essentials.json",
       "version": "v2027.1.0",
       "sha256": "e3be87de11bd0b479e876496bfcd046c453555d91b6a5ec905536e9d2becbb3f",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/61",
+      "vtAnalysisDate": 1798803393,
+      "vtSavedDate": 1798824375,
       "size": 12019
     }
   ],
@@ -2057,9 +2057,9 @@
       "filename": "obtainium-gaming-pack-standard.json",
       "version": "v2027.1.0",
       "sha256": "d8f367c208d43ca3d46137979c29309a5f8cf8384d89cf9b7eeefd19bf6f250f",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/61",
+      "vtAnalysisDate": 1798803457,
+      "vtSavedDate": 1798824407,
       "size": 43463
     }
   ],
@@ -2069,9 +2069,9 @@
       "filename": "obtainium-gaming-pack-toolkit.json",
       "version": "v2027.1.0",
       "sha256": "083286a7d49306a3077a07c2369ff276107db790377a65a4812480744093509b",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/56",
+      "vtAnalysisDate": 1798803489,
+      "vtSavedDate": 1798824423,
       "size": 29133
     }
   ],
@@ -2081,9 +2081,9 @@
       "filename": "Zakuroishi-0.12.2.apk",
       "version": "0.12.2",
       "sha256": "4777036425bb1cc1d8c51f8076c00efc4c0202c776e756d2501a41669d553fc3",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/42",
+      "vtAnalysisDate": 1798803027,
+      "vtSavedDate": 1798824295,
       "size": 40513507
     }
   ],
@@ -2091,12 +2091,12 @@
     {
       "configHash": "48eba393f03cfbbc",
       "filename": "ZNeko-Launcher.apk",
-      "version": "v0.7.10",
-      "sha256": "c75afab2debaf1286a12cb7adc9085748feec928aa1a674abf7e2e7d8262a0c4",
-      "vt": "0/67",
-      "vtAnalysisDate": 1798655759,
-      "vtSavedDate": 1798659183,
-      "size": 4761906
+      "version": "v0.7.11",
+      "sha256": "c5a409cf4384970782ed59f8631b0b8e118e029e37c196b30f0cde014e40ad95",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 4565119
     }
   ]
 }
