@@ -1,0 +1,26 @@
+{
+  "$schema": "../catalog.schema.json",
+  "id": "zakuroishi",
+  "name": "Zakuroishi",
+  "author": "Sekyleky",
+  "description": "Nintendo 3DS emulator based on Zakuro",
+  "category": "emulator",
+  "tags": ["3ds", "new3ds", "dual-screen"],
+  "homepage": "https://github.com/Sekyleky/Zakuroishi",
+  "channels": {
+    "main": {
+      "resolver": "obtainium",
+      "artifact": "apk",
+      "mode": "analyze",
+      "packageId": "io.github.zakuro.android",
+      "url": "https://github.com/Sekyleky/Zakuroishi",
+      "packs": ["standard", "full"],
+      "obtainium": {
+        "fallbackToOlderReleases": false,
+        "verifyLatestTag": true,
+        "versionExtractionRegEx": "^android-v(.+)$",
+        "matchGroupToUse": "$1"
+      }
+    }
+  }
+}
