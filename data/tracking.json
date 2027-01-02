@@ -74,13 +74,13 @@
   "alpine/main": [
     {
       "configHash": "f1ccee1ef7d53487",
-      "filename": "Alpine-test-2.0.1070-Thor-Max.apk",
-      "version": "2.0.1070",
-      "sha256": "63d3651f9930fa472f819341bc6bd403178032e56ee92a59fea93e84d28e2498",
+      "filename": "Alpine-test-2.0.1076-Thor-Max.apk",
+      "version": "2.0.1076",
+      "sha256": "4d0462ba6010743eb81bba3ad48d33f7a55521a79f71e9f1662d766a869ffd7d",
       "vt": null,
       "vtAnalysisDate": null,
       "vtSavedDate": null,
-      "size": 58289922
+      "size": 58314498
     }
   ],
   "amaze-file-manager/main": [
@@ -233,9 +233,9 @@
       "filename": "avalon-0.9.0-beta.42.apk",
       "version": "0.9.0-beta.42",
       "sha256": "a68087512732c85ff16c5040eac7bd30776ee1ccc46dd3d65dd1bcd54c74af8a",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/64",
+      "vtAnalysisDate": 1798852628,
+      "vtSavedDate": 1798855885,
       "size": 185667748
     }
   ],
@@ -293,9 +293,9 @@
       "filename": "Turnip-v27.0.0-20270101-r4.zip",
       "version": "v27.0.0-20270101-r4",
       "sha256": "1fde41b1e3802096b5e68491587a83e48474154668ffc5a6769817b88c744fa3",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/67",
+      "vtAnalysisDate": 1798852680,
+      "vtSavedDate": 1798855917,
       "size": 2639748
     }
   ],
@@ -458,13 +458,13 @@
   "directgames/main": [
     {
       "configHash": "d5648ae70a7017a3",
-      "filename": "DirectGames-0.9.0.apk",
-      "version": "0.9.0",
-      "sha256": "98c773c29a107281b30134615376e99860689d60fb1975482486351303094f26",
+      "filename": "DirectGames-0.9.1.apk",
+      "version": "0.9.1",
+      "sha256": "a218dd44fde864e1f29e128f4e2d84f074e7eb0201795053243ccca7415ec56c",
       "vt": null,
       "vtAnalysisDate": null,
       "vtSavedDate": null,
-      "size": 113861869
+      "size": 114099493
     }
   ],
   "dolphin/dev": [
@@ -557,9 +557,9 @@
       "filename": "duo-presets-1.1.0.apk",
       "version": "1.1.0",
       "sha256": "785d677f18dc1d3a8f717c56f6a1df39353179986c968c9ba2f3efd25163c5ec",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/67",
+      "vtAnalysisDate": 1798852651,
+      "vtSavedDate": 1798855901,
       "size": 23265339
     }
   ],
