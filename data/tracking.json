@@ -74,13 +74,13 @@
   "alpine/main": [
     {
       "configHash": "f1ccee1ef7d53487",
-      "filename": "Alpine-test-2.0.1055-Thor-Max.apk",
-      "version": "2.0.1055",
-      "sha256": "fdfbdc0346cec89fe50832d0024fb0fbbb1b0e4025c6d2ccfb2c5676b775e35a",
-      "vt": "0/68",
-      "vtAnalysisDate": 1798824105,
-      "vtSavedDate": 1798833080,
-      "size": 58146562
+      "filename": "Alpine-test-2.0.1070-Thor-Max.apk",
+      "version": "2.0.1070",
+      "sha256": "63d3651f9930fa472f819341bc6bd403178032e56ee92a59fea93e84d28e2498",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 58289922
     }
   ],
   "amaze-file-manager/main": [
@@ -185,9 +185,9 @@
       "filename": "ARMSX2-nightly-20270101-962e9eb242-Android-arm64.apk",
       "version": "1798824371000000",
       "sha256": "a4ed7e0335eecbe39e967233ed7de7443782f270ac09ad193e1bff13eec46cbb",
-      "vt": null,
-      "vtAnalysisDate": null,
-      "vtSavedDate": null,
+      "vt": "0/67",
+      "vtAnalysisDate": 1798833018,
+      "vtSavedDate": 1798852696,
       "size": 67049805
     }
   ],
@@ -230,13 +230,13 @@
   "avalon/main": [
     {
       "configHash": "9726711caa238185",
-      "filename": "avalon-0.9.0-beta.41.apk",
-      "version": "0.9.0-beta.41",
-      "sha256": "c18e07d4890c9dc2415b73852f94e50f26615c13012b5f61a19f273eb45d41cf",
-      "vt": "0/66",
-      "vtAnalysisDate": 1798816482,
-      "vtSavedDate": 1798824199,
-      "size": 185649988
+      "filename": "avalon-0.9.0-beta.42.apk",
+      "version": "0.9.0-beta.42",
+      "sha256": "a68087512732c85ff16c5040eac7bd30776ee1ccc46dd3d65dd1bcd54c74af8a",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 185667748
     }
   ],
   "aynramscript/main": [
@@ -290,13 +290,13 @@
   "banners-turnip/main": [
     {
       "configHash": "378c5acdd182ab22",
-      "filename": "Turnip-v27.0.0-20270101-r2.zip",
-      "version": "v27.0.0-20270101-r2",
-      "sha256": "64e8917e54e38d3981a9c5a04f1d2eb78fe875f83e08ab4ba73275969a9bc2b3",
+      "filename": "Turnip-v27.0.0-20270101-r4.zip",
+      "version": "v27.0.0-20270101-r4",
+      "sha256": "1fde41b1e3802096b5e68491587a83e48474154668ffc5a6769817b88c744fa3",
       "vt": null,
       "vtAnalysisDate": null,
       "vtSavedDate": null,
-      "size": 2639132
+      "size": 2639748
     }
   ],
   "bettersuspend/main": [
@@ -458,13 +458,13 @@
   "directgames/main": [
     {
       "configHash": "d5648ae70a7017a3",
-      "filename": "DirectGames-0.8.9.apk",
-      "version": "0.8.9",
-      "sha256": "e66a04b6e1a8e8d01744388db486dbf25a2c714c72745f88b005b2c664e4db9f",
-      "vt": "14/63",
-      "vtAnalysisDate": 1798824169,
-      "vtSavedDate": 1798833097,
-      "size": 113935524
+      "filename": "DirectGames-0.9.0.apk",
+      "version": "0.9.0",
+      "sha256": "98c773c29a107281b30134615376e99860689d60fb1975482486351303094f26",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 113861869
     }
   ],
   "dolphin/dev": [
@@ -554,13 +554,13 @@
   "duo-presets/main": [
     {
       "configHash": "70cfb767c4823c91",
-      "filename": "duo-presets-1.0.0.apk",
-      "version": "1.0.0",
-      "sha256": "67a9e8b749b55475329d266a7a8802e4777829264f92553b12664cf7440f3410",
-      "vt": "0/68",
-      "vtAnalysisDate": 1798803237,
-      "vtSavedDate": 1798824327,
-      "size": 23109614
+      "filename": "duo-presets-1.1.0.apk",
+      "version": "1.1.0",
+      "sha256": "785d677f18dc1d3a8f717c56f6a1df39353179986c968c9ba2f3efd25163c5ec",
+      "vt": null,
+      "vtAnalysisDate": null,
+      "vtSavedDate": null,
+      "size": 23265339
     }
   ],
   "easywolf/main": [
@@ -866,13 +866,13 @@
   "joey64/main": [
     {
       "configHash": "677d6c8eddd3fce0",
-      "filename": "Joey64-0.3.1.apk",
-      "version": "v0.3.1",
-      "sha256": "07988f24950edcdbb059164302f407190484402888c5794fdb71f8963ce7c5b6",
-      "vt": "0/66",
-      "vtAnalysisDate": 1798595268,
-      "vtSavedDate": 1798601597,
-      "size": 67839316
+      "filename": "Joey64-0.4.0.apk",
+      "version": "v0.4.0",
+      "sha256": "a415e40f3004692be9a85b3896408f3ca15c81588a8142904c3062460e5db334",
+      "vt": "0/65",
+      "vtAnalysisDate": 1798841185,
+      "vtSavedDate": 1798852455,
+      "size": 64050451
     }
   ],
   "key-mapper/main": [
@@ -1850,13 +1850,13 @@
   "vita3k/main": [
     {
       "configHash": "b0788960ff626720",
-      "filename": "vita3k-4849-22790fda3-android.apk",
-      "version": "4849",
-      "sha256": "b67ab5eb2ef5c54ddfeec36b2be21f43209fa77c565fd050e04b52e68a9d428b",
+      "filename": "vita3k-4850-6d4a0a02f-android.apk",
+      "version": "4850",
+      "sha256": "eee47745c0c8246a56ef7885f7d4bc6b776dd512c2efbf77871396ab907b8989",
       "vt": "0/67",
-      "vtAnalysisDate": 1798802983,
-      "vtSavedDate": 1798824279,
-      "size": 30439183
+      "vtAnalysisDate": 1798849546,
+      "vtSavedDate": 1798852471,
+      "size": 30406199
     }
   ],
   "voimathor/main": [
